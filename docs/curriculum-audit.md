@@ -79,3 +79,15 @@ The ratio/rate, trigonometry and algebra lessons now include 48 additional mixed
 - **3.1–3.7:** Added checks for expanding and factorising, sign handling, special products, grouping, cube factorisation and operations with algebraic fractions and restrictions. These are multiple choice, so independently constructed proofs and open-form symbolic equivalence remain open.
 
 All later topic rows in the first-pass tracker remain open as stated above. The new mixed checks give feedback and save correct selections, but do not automatically grade written working or alter the previous definition of lesson completion.
+
+### Third remediation pass
+
+Topics 4–8 now have 64 additional mixed questions, four in each of their 16 lessons, plus 16 further written or drawing activities with model solutions. The activities support self-review; they do not automatically assess a learner's reasoning or drawing.
+
+- **4.1–4.7:** Added parallel-line converse and angle checks, triangle/quadrilateral angle problems, congruence and similarity checks, polygon properties, and proof activities for triangle angle sum, isosceles base angles and parallelogram sides. Additional non-numerical proofs and assessed written reasoning remain open.
+- **5.1–5.6:** Added varied index laws, rational and irrational numbers, recurring decimals, surd operations, rationalisation and exponential equations. Open-form symbolic grading and further irrational-number reasoning remain open.
+- **6.1–6.5:** Added checks on mean, median, outliers, skew, quartiles and box plots, plus a sampling-bias explanation and a frequency-table activity. More histogram interpretation and automatically assessed graph construction remain open.
+- **7.1–7.5:** Added checks on multi-step equations, inequality directions and number-line descriptions, changing the subject and quadratic roots. Further symbolic and graph answer assessment remains open.
+- **8.1–8.7:** Added checks for composite areas, prism/cylinder surface areas, cone and pyramid dimensions, sphere area, composite volume and capacity conversions. Further varied sector/semicircle and composite-solid exercises remain open.
+
+The first three topics remain in the second-pass state. Topics 9–15 remain as recorded in the first-pass tracker. None of the additions changes the existing definition of lesson completion, and the model solutions are self-reviewed.

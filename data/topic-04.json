@@ -144,6 +144,63 @@
             "explanation": "The converse corresponding-angles theorem establishes parallel lines."
           }
         }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Parallel lines are cut by a transversal. One angle is 63°. What is its corresponding angle?",
+          "choices": [
+            "117°",
+            "27°",
+            "127°",
+            "63°"
+          ],
+          "answer": 3,
+          "explanation": "Corresponding angles are equal when lines are parallel."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "One co-interior angle is 112°. What is the other?",
+          "choices": [
+            "78°",
+            "58°",
+            "68°",
+            "112°"
+          ],
+          "answer": 2,
+          "explanation": "Co-interior angles on parallel lines sum to 180°."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "What condition proves two lines cut by a transversal are parallel?",
+          "choices": [
+            "A pair of angles differ",
+            "A pair of alternate angles are equal",
+            "One angle is 90°",
+            "One line is longer"
+          ],
+          "answer": 1,
+          "explanation": "The converse alternate-angles theorem establishes parallel lines."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Two angles on a straight line are x° and 137°. What is x?",
+          "choices": [
+            "43°",
+            "137°",
+            "53°",
+            "223°"
+          ],
+          "answer": 0,
+          "explanation": "Angles on a straight line sum to 180°."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Prove lines are parallel",
+          "prompt": "A transversal crosses lines l and m. A pair of corresponding angles are both 68°. Explain why l and m are parallel, then find the angle adjacent to the 68° angle on line m.",
+          "solution": "Equal corresponding angles imply l ∥ m by the converse corresponding-angles theorem. The adjacent angle forms a straight line with 68°, so it is 180°−68° = 112°."
+        }
       ]
     },
     {
@@ -284,6 +341,63 @@
             "answer": 2,
             "explanation": "The parallel line and each side form alternate-angle pairs."
           }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "A triangle has angles 35° and 75°. Find its third angle.",
+          "choices": [
+            "110°",
+            "60°",
+            "70°",
+            "80°"
+          ],
+          "answer": 2,
+          "explanation": "Interior angles sum to 180°, so 180−35−75=70."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "A triangle has remote interior angles 48° and 67°. Find the exterior angle at the third vertex.",
+          "choices": [
+            "133°",
+            "115°",
+            "65°",
+            "19°"
+          ],
+          "answer": 1,
+          "explanation": "An exterior angle equals the sum of the two remote interior angles."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "A quadrilateral has angles 80°, 95° and 105°. Find the fourth angle.",
+          "choices": [
+            "80°",
+            "90°",
+            "100°",
+            "70°"
+          ],
+          "answer": 0,
+          "explanation": "The angles sum to 360°, leaving 360−280=80°."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "An isosceles triangle has vertex angle 40°. Find each base angle.",
+          "choices": [
+            "40°",
+            "80°",
+            "140°",
+            "70°"
+          ],
+          "answer": 3,
+          "explanation": "The equal base angles share the remaining 140°."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Prove a triangle angle sum",
+          "prompt": "Draw a triangle ABC. Through A draw a line parallel to BC. Use alternate angles to explain why angles A, B and C sum to 180°.",
+          "solution": "The angles at B and C equal the alternate angles at A formed by the parallel line. These two angles and angle A lie on a straight line, so their sum is 180°."
         }
       ]
     },
@@ -432,6 +546,61 @@
           "title": "Write a congruence proof",
           "prompt": "In triangle ABC, AB = AC and D is the midpoint of BC. Prove \\(\\angle BAD=\\angle DAC\\), listing each equality and the congruence test.",
           "solution": "AB = AC (given), BD = DC (midpoint) and AD = AD (common side). Therefore triangles ABD and ACD are congruent by SSS. The angles at A correspond, so they are equal."
+        },
+        {
+          "title": "Prove the base angles of an isosceles triangle",
+          "prompt": "In triangle ABC, AB = AC. D is the midpoint of BC. Prove that angle ABC equals angle BCA and state your congruence test.",
+          "solution": "AB = AC by assumption, BD = DC because D is the midpoint, and AD is common. Triangles ABD and ACD are congruent by SSS. Their corresponding angles at B and C are equal."
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Two right triangles have equal hypotenuses and one corresponding side equal. Which test proves congruence?",
+          "choices": [
+            "Equal area",
+            "RHS",
+            "AAA",
+            "SSA for any triangles"
+          ],
+          "answer": 1,
+          "explanation": "The right-angle, hypotenuse and side condition is RHS."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "If triangle ABC is congruent to triangle DEF in that order, which side corresponds to BC?",
+          "choices": [
+            "EF",
+            "DE",
+            "DF",
+            "ED"
+          ],
+          "answer": 0,
+          "explanation": "The matching vertex order is A↔D, B↔E, C↔F."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Which condition alone establishes similarity but not necessarily congruence?",
+          "choices": [
+            "Three equal corresponding sides",
+            "Two corresponding sides and their included angle equal",
+            "RHS",
+            "Three equal corresponding angles"
+          ],
+          "answer": 3,
+          "explanation": "AAA determines shape but does not determine scale."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "AB = DE, BC = EF and angle ABC = angle DEF. Which congruence test applies?",
+          "choices": [
+            "AAA",
+            "RHS",
+            "SAS",
+            "SSS"
+          ],
+          "answer": 2,
+          "explanation": "The equal angle lies between the two stated pairs of equal sides."
         }
       ]
     },
@@ -595,6 +764,61 @@
           "title": "Prove a quadrilateral is a parallelogram",
           "prompt": "Quadrilateral ABCD has diagonals that bisect at O. Show that AB is parallel to CD and explain how to establish the remaining pair.",
           "solution": "AO = OC and BO = OD. The vertically opposite angles at O are equal, so triangles AOB and COD are congruent by SAS. Corresponding alternate angles are equal, giving AB ∥ CD. Apply the same reasoning to triangles AOD and COB for AD ∥ BC."
+        },
+        {
+          "title": "Prove a parallelogram property",
+          "prompt": "In parallelogram ABCD, prove that opposite sides AB and CD have equal lengths. Draw diagonal AC and justify each angle equality.",
+          "solution": "AB ∥ CD and BC ∥ AD. Therefore ∠BAC = ∠DCA and ∠BCA = ∠DAC by alternate angles. AC is common, so triangles BAC and DCA are congruent by ASA. Corresponding sides AB and CD are equal."
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Find the interior-angle sum of an octagon.",
+          "choices": [
+            "1080°",
+            "1440°",
+            "720°",
+            "900°"
+          ],
+          "answer": 0,
+          "explanation": "Use (n−2)180° with n=8."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Find one exterior angle of a regular nonagon.",
+          "choices": [
+            "45°",
+            "60°",
+            "140°",
+            "40°"
+          ],
+          "answer": 3,
+          "explanation": "The exterior angles total 360°, shared equally among nine vertices."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "What can establish that a quadrilateral is a parallelogram?",
+          "choices": [
+            "Only one angle is 90°",
+            "Its diagonals have equal length alone",
+            "Both pairs of opposite sides are parallel",
+            "One pair of adjacent sides is equal"
+          ],
+          "answer": 2,
+          "explanation": "Two pairs of opposite parallel sides satisfy the definition."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "If two similar triangles have corresponding sides 3 and 9, what is the enlargement factor from the first to the second?",
+          "choices": [
+            "9",
+            "3",
+            "1/3",
+            "6"
+          ],
+          "answer": 1,
+          "explanation": "Divide corresponding lengths: 9/3 = 3."
         }
       ]
     }

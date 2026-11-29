@@ -158,6 +158,63 @@
             "explanation": "A high-value or right-hand tail is positive skew."
           }
         }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Find the median of 2, 3, 4, 5, 26.",
+          "choices": [
+            "3",
+            "4",
+            "8",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "The middle of the five ordered values is 4."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "What is the mean of 2, 3, 4, 5, 26?",
+          "choices": [
+            "8",
+            "4",
+            "6",
+            "10"
+          ],
+          "answer": 0,
+          "explanation": "The sum is 40 and there are five values."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Which statistic is most resistant to an extreme outlier?",
+          "choices": [
+            "Mean",
+            "Range",
+            "Sum",
+            "Median"
+          ],
+          "answer": 3,
+          "explanation": "The median depends on ordered positions rather than the size of an extreme value."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "A distribution has a long tail to the right. How is it described?",
+          "choices": [
+            "Always symmetric",
+            "Uniform",
+            "Positively skewed",
+            "Negatively skewed"
+          ],
+          "answer": 2,
+          "explanation": "A longer tail toward higher values is positive or right skew."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Explain a sampling limitation",
+          "prompt": "A school surveys only students in its chess club about their favourite lunchtime activity and uses the result to describe the whole school. Explain one limitation and suggest a better sampling method.",
+          "solution": "Chess-club members may have preferences different from other students, so the sample is likely biased. Randomly select students across relevant year groups or classes and report how many respond."
+        }
       ]
     },
     {
@@ -325,6 +382,61 @@
           "title": "Read a frequency display",
           "prompt": "A dot plot has values 1, 2, 3 and 4 with frequencies 2, 2, 2 and 2 respectively. Use the median-of-halves convention to find the five-number summary and IQR.",
           "solution": "The ordered data are 1,1,2,2,3,3,4,4. The summary is (1,1.5,2.5,3.5,4), and the IQR is 2. Plot the box from 1.5 to 3.5, with median line 2.5."
+        },
+        {
+          "title": "Read quartiles from a frequency table",
+          "prompt": "The values 1, 2, 3 and 4 occur with frequencies 2, 2, 2 and 2. Using the median-of-halves convention, find the five-number summary and IQR.",
+          "solution": "The ordered values are 1,1,2,2,3,3,4,4. The five-number summary is (1,1.5,2.5,3.5,4), giving IQR 3.5−1.5=2."
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "If Q1=3 and Q3=11, what is the interquartile range?",
+          "choices": [
+            "8",
+            "14",
+            "3",
+            "11"
+          ],
+          "answer": 0,
+          "explanation": "IQR = Q3−Q1 = 11−3."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Which part of a box plot shows the middle half of the data?",
+          "choices": [
+            "The full range",
+            "The median line alone",
+            "Only the upper whisker",
+            "The box between Q1 and Q3"
+          ],
+          "answer": 3,
+          "explanation": "The quartiles bound the middle 50% of observations."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Compare A with Q1=2 and Q3=8 against B with Q1=4 and Q3=7. Which has the greater IQR?",
+          "choices": [
+            "They are equal",
+            "The medians are required",
+            "A",
+            "B"
+          ],
+          "answer": 2,
+          "explanation": "A has IQR 6 while B has IQR 3."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Using median-of-halves quartiles, find the median of 1,2,3,4,5,6,7,8.",
+          "choices": [
+            "3.5",
+            "4.5",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "For eight observations the median is the average of the fourth and fifth values."
         }
       ]
     }
