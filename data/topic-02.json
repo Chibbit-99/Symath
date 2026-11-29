@@ -144,6 +144,56 @@
             "explanation": "Sine is opposite divided by hypotenuse, so inverse sine finds the angle."
           }
         }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Which ratio equals tangent of θ in a right triangle?",
+          "choices": [
+            "hypotenuse ÷ opposite",
+            "opposite ÷ adjacent",
+            "opposite ÷ hypotenuse",
+            "adjacent ÷ hypotenuse"
+          ],
+          "answer": 1,
+          "explanation": "TOA says tan θ = opposite/adjacent."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Opposite is 3 and hypotenuse is 5. Which expression finds θ?",
+          "choices": [
+            "sin⁻¹(3/5)",
+            "cos⁻¹(3/5)",
+            "tan⁻¹(3/5)",
+            "sin(3/5)"
+          ],
+          "answer": 0,
+          "explanation": "Use inverse sine because the known ratio is opposite/hypotenuse."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "For a 3–4–5 triangle, relative to the angle opposite 3, what is cosine?",
+          "choices": [
+            "3/5",
+            "3/4",
+            "5/4",
+            "4/5"
+          ],
+          "answer": 3,
+          "explanation": "Cosine is adjacent/hypotenuse, or 4/5."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "What happens to all corresponding side ratios when a right triangle is enlarged by a scale factor of 2?",
+          "choices": [
+            "They halve",
+            "They become zero",
+            "They remain unchanged",
+            "They double"
+          ],
+          "answer": 2,
+          "explanation": "Both numerator and denominator double, leaving their ratio unchanged."
+        }
       ]
     },
     {
@@ -284,6 +334,56 @@
             "answer": 0,
             "explanation": "Thirty minutes is half a degree."
           }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "What is 28°30′ in decimal degrees?",
+          "choices": [
+            "28.5°",
+            "28.3°",
+            "28.03°",
+            "28.6°"
+          ],
+          "answer": 0,
+          "explanation": "Thirty minutes is half of one degree."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "A 10 m ladder makes 30° with the ground. How high does it reach?",
+          "choices": [
+            "10 m",
+            "8.66 m",
+            "20 m",
+            "5 m"
+          ],
+          "answer": 3,
+          "explanation": "The vertical side is 10 sin 30° = 5 m."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Opposite is 6 and adjacent is 8. Which calculation finds θ?",
+          "choices": [
+            "cos⁻¹(6/8)",
+            "tan(6/8)",
+            "tan⁻¹(6/8)",
+            "sin⁻¹(6/8)"
+          ],
+          "answer": 2,
+          "explanation": "Tangent is opposite/adjacent, and inverse tangent finds the angle."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "An adjacent side is 4 and θ = 60°. What is the hypotenuse?",
+          "choices": [
+            "4",
+            "8",
+            "2",
+            "4√3"
+          ],
+          "answer": 1,
+          "explanation": "cos 60° = 4/h = 1/2, so h = 8."
         }
       ]
     },
@@ -463,6 +563,56 @@
           "prompt": "Build the protractor-and-straw clinometer described above. Check it reads zero when sighting horizontally. Measure a target's horizontal distance and angle of elevation, estimate its height above eye level, then add your eye height. Record your diagram, units and assumptions.",
           "solution": "Example: distance 12 m, angle 30°, eye height 1.5 m. Height is \\(12\\tan30^\\circ+1.5\\approx8.43\\) m. A different real measurement gives a different result."
         }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Which compass bearing equals a true bearing of 225°?",
+          "choices": [
+            "N45°E",
+            "S45°E",
+            "N45°W",
+            "S45°W"
+          ],
+          "answer": 3,
+          "explanation": "225° is 45° west from south."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "A tower is viewed at 45° elevation from 30 m away. What is its height above eye level?",
+          "choices": [
+            "60 m",
+            "30√2 m",
+            "30 m",
+            "15 m"
+          ],
+          "answer": 2,
+          "explanation": "Height = 30 tan 45° = 30 m."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "The angle of depression is measured from which line?",
+          "choices": [
+            "The north direction",
+            "The horizontal at the observer",
+            "The vertical at the observer",
+            "The ground at the target"
+          ],
+          "answer": 1,
+          "explanation": "Depression is measured down from the horizontal line through the observer."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "A true bearing is 050°. What is its reverse bearing?",
+          "choices": [
+            "230°",
+            "130°",
+            "310°",
+            "050°"
+          ],
+          "answer": 0,
+          "explanation": "Add 180° and express the result as a three-digit bearing."
+        }
       ]
     },
     {
@@ -610,6 +760,56 @@
           "title": "A bearing with elevation in three dimensions",
           "prompt": "From a point, a target is 30 m east, 40 m north and 50 m higher. Find the horizontal distance, true bearing and angle of elevation.",
           "solution": "The horizontal distance is \\(\\sqrt{30^2+40^2}=50\\) m. The bearing is \\(\\tan^{-1}(30/40)\\approx036.9^\\circ\\). The angle of elevation is \\(\\tan^{-1}(50/50)=45^\\circ\\). The bearing is measured clockwise from north."
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "A prism has dimensions 3, 4 and 12. What is its space diagonal?",
+          "choices": [
+            "19",
+            "15",
+            "13",
+            "5"
+          ],
+          "answer": 2,
+          "explanation": "The base diagonal is 5, and √(5²+12²)=13."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "A target is 30 m east and 40 m north. What is its horizontal distance?",
+          "choices": [
+            "100 m",
+            "50 m",
+            "70 m",
+            "35 m"
+          ],
+          "answer": 1,
+          "explanation": "Pythagoras gives √(30²+40²)=50."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "A target is 30 m east and 40 m north. What is its approximate true bearing?",
+          "choices": [
+            "037°",
+            "053°",
+            "143°",
+            "323°"
+          ],
+          "answer": 0,
+          "explanation": "Measure clockwise from north: tan⁻¹(30/40) ≈ 36.9°."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "A target is 50 m horizontally away and 50 m higher. What is its angle of elevation?",
+          "choices": [
+            "30°",
+            "60°",
+            "90°",
+            "45°"
+          ],
+          "answer": 3,
+          "explanation": "tan θ = 50/50 = 1, so θ = 45°."
         }
       ]
     }

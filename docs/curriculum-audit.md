@@ -69,3 +69,13 @@ Each of the 40 lessons now has at least one additional worked explanation and mu
 | 15.1–15.3 | Inverse variation, conversion-graph interpretation, a direct/inverse diagram and plotting activity. | Automated graph assessment and additional conversion-graph problems. |
 
 The multiple-choice checks offer targeted feedback but do not grade written reasoning, proofs or drawings. Model-solution activities support those skills through self-review, so the audit should not be marked fully complete on that basis.
+
+### Second remediation pass
+
+The ratio/rate, trigonometry and algebra lessons now include 48 additional mixed questions, four in each of their 12 lessons. These supplement the original 20 questions and have their own saved-answer records, so existing completion and practice progress remains available.
+
+- **1.1–1.12:** Added checks for ratios as fractions, unit conversion, best buys, significant figures, ordering and calculating in scientific notation, patterns, area and range. A fuller NAPLAN-style bank, including diverse spatial and statistical displays, is still needed.
+- **2.1–2.5:** Added checks for ratio selection, inverse functions, degrees and minutes, side lengths, reverse and compass bearings, elevation and 3D distances. More varied questions requiring full working remain open, particularly angles of depression and combined bearing/elevation problems.
+- **3.1–3.7:** Added checks for expanding and factorising, sign handling, special products, grouping, cube factorisation and operations with algebraic fractions and restrictions. These are multiple choice, so independently constructed proofs and open-form symbolic equivalence remain open.
+
+All later topic rows in the first-pass tracker remain open as stated above. The new mixed checks give feedback and save correct selections, but do not automatically grade written working or alter the previous definition of lesson completion.

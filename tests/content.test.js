@@ -22,10 +22,16 @@ for (const meta of manifest) {
       assert.ok(extension.title && extension.text && question.prompt && question.explanation, lesson.title);
       assert.ok(question.choices.length >= 2 && Number.isInteger(question.answer) && question.answer >= 0 && question.answer < question.choices.length, lesson.title);
     }
+    const mixedQuestions = lesson.mixedPractice || [];
+    assert.equal(new Set(mixedQuestions.map(q => q.id)).size, mixedQuestions.length, lesson.title);
+    for (const q of mixedQuestions) {
+      assert.ok(q.id && q.prompt && q.explanation && q.choices.length >= 2, lesson.title);
+      assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.choices.length, lesson.title);
+    }
     for (const q of lesson.practice) {
       assert.ok(q.prompt && q.explanation && Number.isFinite(Number(q.answer)), lesson.title);
     }
-    for (const text of [lesson.formula, lesson.example, ...lesson.details, ...lesson.guidedExample.steps, lesson.check, ...lesson.extensions.flatMap(e => [e.text, e.question.prompt, e.question.explanation, ...e.question.choices]), ...(lesson.activities || []).flatMap(a => [a.prompt, a.solution]), ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
+    for (const text of [lesson.formula, lesson.example, ...lesson.details, ...lesson.guidedExample.steps, lesson.check, ...lesson.extensions.flatMap(e => [e.text, e.question.prompt, e.question.explanation, ...e.question.choices]), ...(lesson.activities || []).flatMap(a => [a.prompt, a.solution]), ...mixedQuestions.flatMap(q => [q.prompt, q.explanation, ...q.choices]), ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
       for (const match of text.matchAll(/\\\((.*?)\\\)/gs)) {
         katex.renderToString(match[1], { throwOnError: true, trust: false });
         count++;
