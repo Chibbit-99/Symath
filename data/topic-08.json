@@ -1,0 +1,57 @@
+{
+  "id": "topic-08",
+  "title": "Surface area & volume",
+  "description": "Measure the space inside and around solids.",
+  "category": "Geometry",
+  "icon": "◫",
+  "lessons": [
+    {
+      "id": "8-1-8-3-areas-nets-and-cylinders",
+      "title": "8.1–8.3 Areas, nets and cylinders",
+      "explanation": "Split composite plane figures into familiar shapes. A net unfolds a solid; add only exposed faces for surface area. A closed cylinder has area 2πr² + 2πrh, including both circular ends.",
+      "example": "For r = 2, h = 3, curved area is 12π and total closed area is 20π.",
+      "question": "For a cylinder with r = 2 and h = 3, what is the coefficient of π in its curved area?",
+      "answer": "12"
+    },
+    {
+      "id": "8-4-pyramids-cones-and-spheres",
+      "title": "8.4 Pyramids, cones and spheres",
+      "explanation": "Distinguish perpendicular height from slant height. Use Pythagoras to find a missing slant height. Cone curved area = πrℓ; sphere area = 4πr². Add the base only when it is exposed.",
+      "example": "A cone with r = 3 and slant height 5 has curved area 15π and total area 24π.",
+      "question": "For a sphere of radius 2, what is the coefficient of π in its surface area?",
+      "answer": "16"
+    },
+    {
+      "id": "8-5-8-7-volumes-and-capacity",
+      "title": "8.5–8.7 Volumes and capacity",
+      "explanation": "A prism has V = area of uniform cross-section × length; a cylinder has V = πr²h. A pyramid or cone has V = one third of base area × perpendicular height; a sphere has V = 4πr³/3. Add or subtract component volumes and convert units: 1 mL = 1 cm³, 1 L = 1000 cm³.",
+      "example": "A cone with r = 3, h = 4 has volume 12π cubic units.",
+      "question": "How many cubic centimetres are in one litre?",
+      "answer": "1000"
+    }
+  ],
+  "review": [
+    {
+      "question": "Volume of a rectangular prism 2 × 3 × 4 cm?",
+      "choices": [
+        "24 cm³",
+        "9 cm³",
+        "18 cm³",
+        "24 cm²"
+      ],
+      "answer": 0,
+      "explanation": "Multiply length, width and height."
+    },
+    {
+      "question": "What is the volume of a cylinder with r = 2 and h = 5?",
+      "choices": [
+        "20π",
+        "10π",
+        "40π",
+        "7π"
+      ],
+      "answer": 0,
+      "explanation": "V = πr²h = π × 4 × 5."
+    }
+  ]
+}

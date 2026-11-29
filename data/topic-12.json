@@ -1,0 +1,41 @@
+{
+  "id": "topic-12",
+  "title": "Quadratic equations",
+  "description": "Factorise and solve quadratic equations.",
+  "category": "Algebra",
+  "icon": "x²",
+  "lessons": [
+    {
+      "id": "12-1-quadratic-methods-and-modelling",
+      "title": "12.1 Quadratic methods and modelling",
+      "explanation": "Use factorisation, completing the square or x = (−b ± √(b²−4ac))/(2a), a ≠ 0. The discriminant b²−4ac tells whether there are two, one or no real roots. Model a context and reject roots that do not fit it.",
+      "example": "x²−5x+6=0 factors to (x−2)(x−3)=0; the roots are 2 and 3.",
+      "question": "What is the discriminant of x² − 5x + 6 = 0?",
+      "answer": "1"
+    }
+  ],
+  "review": [
+    {
+      "question": "Solve (x − 1)(x + 4) = 0.",
+      "choices": [
+        "x = 1 or −4",
+        "x = −1 or 4",
+        "x = 1 only",
+        "x = 4 only"
+      ],
+      "answer": 0,
+      "explanation": "Set each factor equal to zero."
+    },
+    {
+      "question": "Factorise x² + 5x + 6.",
+      "choices": [
+        "(x + 2)(x + 3)",
+        "(x + 1)(x + 6)",
+        "(x − 2)(x − 3)",
+        "(x + 5)(x + 1)"
+      ],
+      "answer": 0,
+      "explanation": "2 and 3 multiply to 6 and add to 5."
+    }
+  ]
+}

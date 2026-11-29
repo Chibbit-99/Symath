@@ -1,0 +1,65 @@
+{
+  "id": "topic-07",
+  "title": "Equations",
+  "description": "Solve and check linear equations.",
+  "category": "Algebra",
+  "icon": "=",
+  "lessons": [
+    {
+      "id": "7-1-7-2-linear-equations-and-modelling",
+      "title": "7.1–7.2 Linear equations and modelling",
+      "explanation": "Use inverse operations on both sides. Clear numerical denominators using the lowest common multiple. Translate words into an equation, solve, check and interpret the result in context.",
+      "example": "(x−1)/3 + 2 = 5 gives x−1 = 9, hence x = 10.",
+      "question": "Solve 3x + 5 = 20. What is x?",
+      "answer": "5"
+    },
+    {
+      "id": "7-3-inequalities",
+      "title": "7.3 Inequalities",
+      "explanation": "Solve like an equation, but reverse the inequality when multiplying or dividing by a negative number. Use an open circle for < or > and a closed circle for ≤ or ≥ on a number line.",
+      "example": "−2x < 6 becomes x > −3.",
+      "question": "Solve −2x < 6. What is the boundary value?",
+      "answer": "−3"
+    },
+    {
+      "id": "7-4-rearranging-formulas",
+      "title": "7.4 Rearranging formulas",
+      "explanation": "To change the subject, isolate the chosen variable using inverse operations, keeping both sides balanced. State restrictions on any divisor.",
+      "example": "From A = πr², r = √(A/π) for a non-negative radius; from v = u + at, t = (v−u)/a if a ≠ 0.",
+      "question": "If v = u + at, u = 2, a = 3 and t = 4, what is v?",
+      "answer": "14"
+    },
+    {
+      "id": "7-5-quadratic-equation-foundations",
+      "title": "7.5 Quadratic equation foundations",
+      "explanation": "For ax² = c, divide by a and take both square roots when c/a > 0. For a factorised equation, each factor may equal zero. Check solutions in the original equation.",
+      "example": "x² = 9 gives x = ±3; x² − 5x + 6 = 0 gives x = 2 or 3.",
+      "question": "What is the positive solution of x² = 16?",
+      "answer": "4"
+    }
+  ],
+  "review": [
+    {
+      "question": "Solve 2x + 3 = 11.",
+      "choices": [
+        "x = 4",
+        "x = 7",
+        "x = 5",
+        "x = 8"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 3, then divide by 2."
+    },
+    {
+      "question": "Solve 5x − 10 = 15.",
+      "choices": [
+        "x = 5",
+        "x = 1",
+        "x = 25",
+        "x = 2"
+      ],
+      "answer": 0,
+      "explanation": "Add 10 and divide by 5."
+    }
+  ]
+}

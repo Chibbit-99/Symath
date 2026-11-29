@@ -1,0 +1,41 @@
+{
+  "id": "topic-11",
+  "title": "Simultaneous equations",
+  "description": "Find values that satisfy two equations.",
+  "category": "Algebra",
+  "icon": "≋",
+  "lessons": [
+    {
+      "id": "11-1-simultaneous-linear-equations",
+      "title": "11.1 Simultaneous linear equations",
+      "explanation": "A solution satisfies both equations and corresponds to an intersection. Use substitution or elimination; parallel distinct lines have no solution, while coincident lines give infinitely many. Translate word problems and check both equations.",
+      "example": "x+y=7 and x−y=1 add to 2x=8, so (x,y)=(4,3).",
+      "question": "For x+y=9 and x−y=3, what is x?",
+      "answer": "6"
+    }
+  ],
+  "review": [
+    {
+      "question": "Solve x + y = 9 and x − y = 3.",
+      "choices": [
+        "x = 6, y = 3",
+        "x = 3, y = 6",
+        "x = 5, y = 4",
+        "x = 9, y = 3"
+      ],
+      "answer": 0,
+      "explanation": "Add equations to get 2x = 12."
+    },
+    {
+      "question": "If y = 2x and x + y = 12, x is:",
+      "choices": [
+        "4",
+        "6",
+        "3",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Substitute y = 2x: 3x = 12."
+    }
+  ]
+}

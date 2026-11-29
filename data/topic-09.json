@@ -1,0 +1,57 @@
+{
+  "id": "topic-09",
+  "title": "Linear relationships",
+  "description": "Connect graphs, gradients and equations.",
+  "category": "Algebra",
+  "icon": "↗",
+  "lessons": [
+    {
+      "id": "9-1-9-4-midpoint-gradient-and-distance",
+      "title": "9.1–9.4 Midpoint, gradient and distance",
+      "explanation": "For points (x₁,y₁), (x₂,y₂), midpoint is ((x₁+x₂)/2,(y₁+y₂)/2), gradient is (y₂−y₁)/(x₂−x₁), and distance is √((x₂−x₁)²+(y₂−y₁)²). A vertical line has undefined gradient.",
+      "example": "Between (0,0) and (3,4), midpoint is (1.5,2), gradient 4/3 and distance 5.",
+      "question": "Find the distance between (0,0) and (6,8).",
+      "answer": "10"
+    },
+    {
+      "id": "9-5-9-7-graphing-straight-lines",
+      "title": "9.5–9.7 Graphing straight lines",
+      "explanation": "Plot coordinate pairs satisfying an equation. In y = mx + b, m is gradient and b is the y-intercept. Horizontal lines have y = c and gradient 0; vertical lines have x = c and undefined gradient. Parallel lines have equal gradients.",
+      "example": "For y = 2x + 3, the line passes through (0,3) and (1,5).",
+      "question": "What is the gradient of y = 4x − 7?",
+      "answer": "4"
+    },
+    {
+      "id": "9-8-9-11-line-equations-and-coordinate-problems",
+      "title": "9.8–9.11 Line equations and coordinate problems",
+      "explanation": "For nonvertical perpendicular lines m₁m₂ = −1. Use y−y₁ = m(x−x₁) or intercept form to find a line. Interpret intersection and distance in context. The distance from (x₀,y₀) to Ax+By+C=0 is abs(Ax₀+By₀+C)/√(A²+B²).",
+      "example": "A line perpendicular to gradient 2 has gradient −1/2; through (0,3) it is y = −x/2 + 3.",
+      "question": "What is the gradient perpendicular to a line with gradient 2?",
+      "answer": "−0.5"
+    }
+  ],
+  "review": [
+    {
+      "question": "What is the gradient of y = 3x − 2?",
+      "choices": [
+        "3",
+        "−2",
+        "2",
+        "−3"
+      ],
+      "answer": 0,
+      "explanation": "The coefficient of x is the gradient."
+    },
+    {
+      "question": "For y = 2x + 1, find y when x = 3.",
+      "choices": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Substitute: 2(3) + 1 = 7."
+    }
+  ]
+}

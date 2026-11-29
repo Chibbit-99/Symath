@@ -1,0 +1,57 @@
+{
+  "id": "topic-03",
+  "title": "Algebraic techniques",
+  "description": "Expand, factorise and simplify expressions.",
+  "category": "Algebra",
+  "icon": "x²",
+  "lessons": [
+    {
+      "id": "3-1-3-3-expansion-and-factorisation",
+      "title": "3.1–3.3 Expansion and factorisation",
+      "explanation": "Distribute every term, collect like terms, and take out the highest common factor. For x² + bx + c, find two numbers with sum b and product c.",
+      "example": "(x + 2)(x + 3) = x² + 5x + 6; 6x + 12 = 6(x + 2).",
+      "question": "In (x + a)(x + 3) = x² + 5x + 6, what is a?",
+      "answer": "2"
+    },
+    {
+      "id": "3-4-special-products-and-grouping",
+      "title": "3.4 Special products and grouping",
+      "explanation": "(a+b)² = a²+2ab+b², (a−b)² = a²−2ab+b², and a²−b² = (a−b)(a+b). Group four terms in pairs; non-monic quadratics may factor by splitting the middle term.",
+      "example": "2x² + 7x + 3 = (2x + 1)(x + 3); x³−8 = (x−2)(x²+2x+4).",
+      "question": "What is the coefficient of x in (x + 4)²?",
+      "answer": "8"
+    },
+    {
+      "id": "3-5-3-7-algebraic-fractions",
+      "title": "3.5–3.7 Algebraic fractions",
+      "explanation": "Add or subtract using a common denominator; multiply numerators and denominators; divide by multiplying by the reciprocal. Factor first to cancel common factors, and state excluded values.",
+      "example": "(x²−9)/(x−3) = x+3 for x ≠ 3. x/2 + x/3 = 5x/6.",
+      "question": "For (x²−9)/(x−3), which value of x is excluded?",
+      "answer": "3"
+    }
+  ],
+  "review": [
+    {
+      "question": "Expand 4(x + 2).",
+      "choices": [
+        "4x + 8",
+        "4x + 2",
+        "x + 8",
+        "4x + 6"
+      ],
+      "answer": 0,
+      "explanation": "Multiply both terms inside by 4."
+    },
+    {
+      "question": "Factorise 6x + 12.",
+      "choices": [
+        "6(x + 2)",
+        "6(x + 12)",
+        "2(3x + 12)",
+        "3(x + 4)"
+      ],
+      "answer": 0,
+      "explanation": "The highest common factor is 6."
+    }
+  ]
+}

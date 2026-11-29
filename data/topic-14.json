@@ -1,0 +1,49 @@
+{
+  "id": "topic-14",
+  "title": "Unit circle & trigonometry",
+  "description": "Extend trigonometry beyond right triangles.",
+  "category": "Geometry",
+  "icon": "◯",
+  "lessons": [
+    {
+      "id": "14-1-unit-circle-and-graphs",
+      "title": "14.1 Unit circle and graphs",
+      "explanation": "On the unit circle (cos θ,sin θ), and tan θ = sin θ/cos θ when cos θ ≠ 0. Sine and cosine have period 360°, tangent has period 180° and vertical asymptotes where cos θ = 0. Use signs by quadrant and allow negative or large angles.",
+      "example": "sin 150° = sin 30° = 1/2; cos 150° = −cos 30° = −√3/2.",
+      "question": "What is sin 150° as a decimal?",
+      "answer": "0.5"
+    },
+    {
+      "id": "14-2-exact-values-and-trig-equations",
+      "title": "14.2 Exact values and trig equations",
+      "explanation": "Use 30°–60°–90° and 45°–45°–90° triangles for exact values. Complementary angles satisfy sin A = cos(90°−A); supplementary angles satisfy sin A = sin(180°−A). Find all solutions in the specified interval.",
+      "example": "sin θ = 1/2 for 0° ≤ θ ≤ 180° gives θ = 30° or 150°.",
+      "question": "Besides 30°, what angle between 0° and 180° has sine 1/2?",
+      "answer": "150"
+    }
+  ],
+  "review": [
+    {
+      "question": "What is sin 90°?",
+      "choices": [
+        "1",
+        "0",
+        "−1",
+        "½"
+      ],
+      "answer": 0,
+      "explanation": "The y-coordinate at 90° is 1."
+    },
+    {
+      "question": "In quadrant II, cosine is:",
+      "choices": [
+        "negative",
+        "positive",
+        "always zero",
+        "always 1"
+      ],
+      "answer": 0,
+      "explanation": "The x-coordinate is negative in quadrant II."
+    }
+  ]
+}

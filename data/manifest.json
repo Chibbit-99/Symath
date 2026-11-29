@@ -1,0 +1,137 @@
+[
+  {
+    "id": "topic-01",
+    "title": "Ratios & rates",
+    "description": "Compare quantities and solve real-world rate problems.",
+    "category": "Number",
+    "icon": "∶",
+    "file": "data/topic-01.json",
+    "count": 5
+  },
+  {
+    "id": "topic-02",
+    "title": "Trigonometry",
+    "description": "Use right triangles to find missing sides and angles.",
+    "category": "Geometry",
+    "icon": "△",
+    "file": "data/topic-02.json",
+    "count": 4
+  },
+  {
+    "id": "topic-03",
+    "title": "Algebraic techniques",
+    "description": "Expand, factorise and simplify expressions.",
+    "category": "Algebra",
+    "icon": "x²",
+    "file": "data/topic-03.json",
+    "count": 3
+  },
+  {
+    "id": "topic-04",
+    "title": "Congruence",
+    "description": "Reason about equal shapes and triangle proofs.",
+    "category": "Geometry",
+    "icon": "≅",
+    "file": "data/topic-04.json",
+    "count": 4
+  },
+  {
+    "id": "topic-05",
+    "title": "Indices & surds",
+    "description": "Work with powers, roots and exact values.",
+    "category": "Number",
+    "icon": "√",
+    "file": "data/topic-05.json",
+    "count": 3
+  },
+  {
+    "id": "topic-06",
+    "title": "Data analysis",
+    "description": "Summarise and compare distributions.",
+    "category": "Statistics",
+    "icon": "▥",
+    "file": "data/topic-06.json",
+    "count": 2
+  },
+  {
+    "id": "topic-07",
+    "title": "Equations",
+    "description": "Solve and check linear equations.",
+    "category": "Algebra",
+    "icon": "=",
+    "file": "data/topic-07.json",
+    "count": 4
+  },
+  {
+    "id": "topic-08",
+    "title": "Surface area & volume",
+    "description": "Measure the space inside and around solids.",
+    "category": "Geometry",
+    "icon": "◫",
+    "file": "data/topic-08.json",
+    "count": 3
+  },
+  {
+    "id": "topic-09",
+    "title": "Linear relationships",
+    "description": "Connect graphs, gradients and equations.",
+    "category": "Algebra",
+    "icon": "↗",
+    "file": "data/topic-09.json",
+    "count": 3
+  },
+  {
+    "id": "topic-10",
+    "title": "Financial mathematics",
+    "description": "Apply percentages and interest to money.",
+    "category": "Number",
+    "icon": "%",
+    "file": "data/topic-10.json",
+    "count": 3
+  },
+  {
+    "id": "topic-11",
+    "title": "Simultaneous equations",
+    "description": "Find values that satisfy two equations.",
+    "category": "Algebra",
+    "icon": "≋",
+    "file": "data/topic-11.json",
+    "count": 1
+  },
+  {
+    "id": "topic-12",
+    "title": "Quadratic equations",
+    "description": "Factorise and solve quadratic equations.",
+    "category": "Algebra",
+    "icon": "x²",
+    "file": "data/topic-12.json",
+    "count": 1
+  },
+  {
+    "id": "topic-13",
+    "title": "Standard deviation",
+    "description": "Understand spread around the mean.",
+    "category": "Statistics",
+    "icon": "σ",
+    "file": "data/topic-13.json",
+    "count": 1
+  },
+  {
+    "id": "topic-14",
+    "title": "Unit circle & trigonometry",
+    "description": "Extend trigonometry beyond right triangles.",
+    "category": "Geometry",
+    "icon": "◯",
+    "file": "data/topic-14.json",
+    "count": 2
+  },
+  {
+    "id": "topic-15",
+    "title": "Variation & rates of change",
+    "description": "Explore proportionality and changing quantities.",
+    "category": "Algebra",
+    "icon": "∝",
+    "file": "data/topic-15.json",
+    "count": 1
+  }
+]

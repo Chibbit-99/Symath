@@ -1,0 +1,73 @@
+{
+  "id": "topic-01",
+  "title": "Ratios & rates",
+  "description": "Compare quantities and solve real-world rate problems.",
+  "category": "Number",
+  "icon": "∶",
+  "lessons": [
+    {
+      "id": "1-1-1-2-ratios-and-sharing",
+      "title": "1.1–1.2 Ratios and sharing",
+      "explanation": "A ratio compares quantities in the same units. Simplify by a common factor; for sharing, divide the total by the sum of the parts and multiply by each part. Convert units before comparing.",
+      "example": "Share $60 in the ratio 2:3: one part is $12, so the shares are $24 and $36.",
+      "question": "Share 40 in the ratio 1:3. What is the larger share?",
+      "answer": "30"
+    },
+    {
+      "id": "1-3-1-4-rates-and-conversions",
+      "title": "1.3–1.4 Rates and conversions",
+      "explanation": "A rate compares different units. Find a unit rate by division; speed = distance/time. Convert units consistently and compare unit prices, journey times or rates of pay.",
+      "example": "180 km in 3 h is 60 km/h. 72 km/h = 20 m/s because 72 ÷ 3.6 = 20.",
+      "question": "A car travels 240 km in 4 hours. Its speed in km/h?",
+      "answer": "60"
+    },
+    {
+      "id": "1-5-estimation-and-rounding",
+      "title": "1.5 Estimation and rounding",
+      "explanation": "Round to decimal places or significant figures by inspecting the next digit. Estimate before calculating, and keep guard digits until the end to limit accumulated error.",
+      "example": "0.004786 to 2 significant figures is 0.0048; 198 × 4.1 is roughly 200 × 4 = 800.",
+      "question": "Round 4.786 to 2 significant figures.",
+      "answer": "4.8"
+    },
+    {
+      "id": "1-6-scientific-notation",
+      "title": "1.6 Scientific notation",
+      "explanation": "Write a number as a × 10ⁿ with 1 ≤ a < 10 and integer n. Moving the decimal left gives a positive exponent; moving it right gives a negative exponent. Apply index laws in calculations.",
+      "example": "0.00032 = 3.2 × 10⁻⁴; (2 × 10³)(3 × 10²) = 6 × 10⁵.",
+      "question": "In 5.4 × 10³, what is the exponent?",
+      "answer": "3"
+    },
+    {
+      "id": "1-7-1-12-numeracy-review",
+      "title": "1.7–1.12 Numeracy review",
+      "explanation": "Use estimation, patterns, fractions, decimals, percentages, ratio, spatial reasoning, statistics and measurement together. Check units, interpret a graph's scale and assess whether an answer makes sense.",
+      "example": "A 25% discount on $80 is $20, so the price is $60; 25% is also 1/4.",
+      "question": "What is 25% of 80?",
+      "answer": "20"
+    }
+  ],
+  "review": [
+    {
+      "question": "Simplify 18:12.",
+      "choices": [
+        "3:2",
+        "2:3",
+        "6:1",
+        "9:4"
+      ],
+      "answer": 0,
+      "explanation": "Divide both terms by 6."
+    },
+    {
+      "question": "A car travels 150 km in 3 hours. What is its average speed?",
+      "choices": [
+        "50 km/h",
+        "45 km/h",
+        "153 km/h",
+        "30 km/h"
+      ],
+      "answer": 0,
+      "explanation": "Average speed = distance ÷ time."
+    }
+  ]
+}
