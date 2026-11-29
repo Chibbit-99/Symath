@@ -9,9 +9,112 @@
       "id": "12-1-quadratic-methods-and-modelling",
       "title": "12.1 Quadratic methods and modelling",
       "explanation": "Use factorisation, completing the square or x = (−b ± √(b²−4ac))/(2a), a ≠ 0. The discriminant b²−4ac tells whether there are two, one or no real roots. Model a context and reject roots that do not fit it.",
-      "example": "x²−5x+6=0 factors to (x−2)(x−3)=0; the roots are 2 and 3.",
+      "example": "\\(x^2-5x+6=0\\) factors to \\((x-2)(x-3)=0\\); the roots are \\(2\\) and \\(3\\).",
       "question": "What is the discriminant of x² − 5x + 6 = 0?",
-      "answer": "1"
+      "answer": "1",
+      "practice": [
+        {
+          "prompt": "Find the discriminant of \\(x^2-4x+3=0\\).",
+          "answer": "4",
+          "explanation": "\\(b^2-4ac=(-4)^2-4(3)=4\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-6x+7=0\\).",
+          "answer": "8",
+          "explanation": "\\(b^2-4ac=(-6)^2-4(7)=8\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-8x+13=0\\).",
+          "answer": "12",
+          "explanation": "\\(b^2-4ac=(-8)^2-4(13)=12\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-10x+21=0\\).",
+          "answer": "16",
+          "explanation": "\\(b^2-4ac=(-10)^2-4(21)=16\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-12x+31=0\\).",
+          "answer": "20",
+          "explanation": "\\(b^2-4ac=(-12)^2-4(31)=20\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-14x+43=0\\).",
+          "answer": "24",
+          "explanation": "\\(b^2-4ac=(-14)^2-4(43)=24\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-16x+57=0\\).",
+          "answer": "28",
+          "explanation": "\\(b^2-4ac=(-16)^2-4(57)=28\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-18x+73=0\\).",
+          "answer": "32",
+          "explanation": "\\(b^2-4ac=(-18)^2-4(73)=32\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-20x+91=0\\).",
+          "answer": "36",
+          "explanation": "\\(b^2-4ac=(-20)^2-4(91)=36\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-22x+111=0\\).",
+          "answer": "40",
+          "explanation": "\\(b^2-4ac=(-22)^2-4(111)=40\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-24x+133=0\\).",
+          "answer": "44",
+          "explanation": "\\(b^2-4ac=(-24)^2-4(133)=44\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-26x+157=0\\).",
+          "answer": "48",
+          "explanation": "\\(b^2-4ac=(-26)^2-4(157)=48\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-28x+183=0\\).",
+          "answer": "52",
+          "explanation": "\\(b^2-4ac=(-28)^2-4(183)=52\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-30x+211=0\\).",
+          "answer": "56",
+          "explanation": "\\(b^2-4ac=(-30)^2-4(211)=56\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-32x+241=0\\).",
+          "answer": "60",
+          "explanation": "\\(b^2-4ac=(-32)^2-4(241)=60\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-34x+273=0\\).",
+          "answer": "64",
+          "explanation": "\\(b^2-4ac=(-34)^2-4(273)=64\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-36x+307=0\\).",
+          "answer": "68",
+          "explanation": "\\(b^2-4ac=(-36)^2-4(307)=68\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-38x+343=0\\).",
+          "answer": "72",
+          "explanation": "\\(b^2-4ac=(-38)^2-4(343)=72\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-40x+381=0\\).",
+          "answer": "76",
+          "explanation": "\\(b^2-4ac=(-40)^2-4(381)=76\\)."
+        },
+        {
+          "prompt": "Find the discriminant of \\(x^2-42x+421=0\\).",
+          "answer": "80",
+          "explanation": "\\(b^2-4ac=(-42)^2-4(421)=80\\)."
+        }
+      ],
+      "formula": "\\(x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\)"
     }
   ],
   "review": [

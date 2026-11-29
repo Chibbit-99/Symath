@@ -1,0 +1,24 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const katex = require('../vendor/katex/katex.min.js');
+const manifest = JSON.parse(fs.readFileSync('data/manifest.json', 'utf8'));
+let count = 0;
+for (const meta of manifest) {
+  const course = JSON.parse(fs.readFileSync(meta.file, 'utf8'));
+  assert.equal(course.lessons.length, meta.count, meta.id);
+  for (const lesson of course.lessons) {
+    assert.ok(lesson.practice.length >= 20, lesson.title);
+    assert.equal(new Set(lesson.practice.map(question => question.prompt)).size, lesson.practice.length, lesson.title);
+    for (const q of lesson.practice) {
+      assert.ok(q.prompt && q.explanation && Number.isFinite(Number(q.answer)), lesson.title);
+    }
+    for (const text of [lesson.formula, lesson.example, ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
+      for (const match of text.matchAll(/\\\((.*?)\\\)/gs)) {
+        katex.renderToString(match[1], { throwOnError: true, trust: false });
+        count++;
+      }
+    }
+  }
+}
+console.log(`Validated ${manifest.length} topics and ${count} LaTeX expressions.`);

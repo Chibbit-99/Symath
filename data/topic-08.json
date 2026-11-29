@@ -9,25 +9,334 @@
       "id": "8-1-8-3-areas-nets-and-cylinders",
       "title": "8.1–8.3 Areas, nets and cylinders",
       "explanation": "Split composite plane figures into familiar shapes. A net unfolds a solid; add only exposed faces for surface area. A closed cylinder has area 2πr² + 2πrh, including both circular ends.",
-      "example": "For r = 2, h = 3, curved area is 12π and total closed area is 20π.",
+      "example": "For \\(r=2\\), \\(h=3\\), curved area is \\(12\\pi\\) and total closed area is \\(20\\pi\\).",
       "question": "For a cylinder with r = 2 and h = 3, what is the coefficient of π in its curved area?",
-      "answer": "12"
+      "answer": "12",
+      "practice": [
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(2\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "6",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(6)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(3\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "8",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(8)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(4\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "10",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(10)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(5\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "12",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(12)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(6\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "14",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(14)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(7\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "16",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(16)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(8\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "18",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(18)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(9\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "20",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(20)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(10\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "22",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(22)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(11\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "24",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(24)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(12\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "26",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(26)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(13\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "28",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(28)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(14\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "30",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(30)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(15\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "32",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(32)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(16\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "34",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(34)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(17\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "36",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(36)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(18\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "38",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(38)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(19\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "40",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(40)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(20\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "42",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(42)\\pi\\)."
+        },
+        {
+          "prompt": "A closed cylinder has radius 1 and height \\(21\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "44",
+          "explanation": "\\(2\\pi r^2+2\\pi rh=(44)\\pi\\)."
+        }
+      ],
+      "formula": "\\(A=2\\pi r^2+2\\pi rh\\)"
     },
     {
       "id": "8-4-pyramids-cones-and-spheres",
       "title": "8.4 Pyramids, cones and spheres",
       "explanation": "Distinguish perpendicular height from slant height. Use Pythagoras to find a missing slant height. Cone curved area = πrℓ; sphere area = 4πr². Add the base only when it is exposed.",
-      "example": "A cone with r = 3 and slant height 5 has curved area 15π and total area 24π.",
+      "example": "A cone with \\(r=3\\) and slant height 5 has curved area \\(15\\pi\\) and total area \\(24\\pi\\).",
       "question": "For a sphere of radius 2, what is the coefficient of π in its surface area?",
-      "answer": "16"
+      "answer": "16",
+      "practice": [
+        {
+          "prompt": "A sphere has radius \\(2\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "16",
+          "explanation": "\\(4\\pi r^2=16\\pi\\), so \\(k=16\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(3\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "36",
+          "explanation": "\\(4\\pi r^2=36\\pi\\), so \\(k=36\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(4\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "64",
+          "explanation": "\\(4\\pi r^2=64\\pi\\), so \\(k=64\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(5\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "100",
+          "explanation": "\\(4\\pi r^2=100\\pi\\), so \\(k=100\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(6\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "144",
+          "explanation": "\\(4\\pi r^2=144\\pi\\), so \\(k=144\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(7\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "196",
+          "explanation": "\\(4\\pi r^2=196\\pi\\), so \\(k=196\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(8\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "256",
+          "explanation": "\\(4\\pi r^2=256\\pi\\), so \\(k=256\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(9\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "324",
+          "explanation": "\\(4\\pi r^2=324\\pi\\), so \\(k=324\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(10\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "400",
+          "explanation": "\\(4\\pi r^2=400\\pi\\), so \\(k=400\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(11\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "484",
+          "explanation": "\\(4\\pi r^2=484\\pi\\), so \\(k=484\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(12\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "576",
+          "explanation": "\\(4\\pi r^2=576\\pi\\), so \\(k=576\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(13\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "676",
+          "explanation": "\\(4\\pi r^2=676\\pi\\), so \\(k=676\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(14\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "784",
+          "explanation": "\\(4\\pi r^2=784\\pi\\), so \\(k=784\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(15\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "900",
+          "explanation": "\\(4\\pi r^2=900\\pi\\), so \\(k=900\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(16\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "1024",
+          "explanation": "\\(4\\pi r^2=1024\\pi\\), so \\(k=1024\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(17\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "1156",
+          "explanation": "\\(4\\pi r^2=1156\\pi\\), so \\(k=1156\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(18\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "1296",
+          "explanation": "\\(4\\pi r^2=1296\\pi\\), so \\(k=1296\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(19\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "1444",
+          "explanation": "\\(4\\pi r^2=1444\\pi\\), so \\(k=1444\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(20\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "1600",
+          "explanation": "\\(4\\pi r^2=1600\\pi\\), so \\(k=1600\\)."
+        },
+        {
+          "prompt": "A sphere has radius \\(21\\). Its surface area is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "1764",
+          "explanation": "\\(4\\pi r^2=1764\\pi\\), so \\(k=1764\\)."
+        }
+      ],
+      "formula": "\\(A_{\\text{cone}}=\\pi r\\ell,\\quad A_{\\text{sphere}}=4\\pi r^2\\)"
     },
     {
       "id": "8-5-8-7-volumes-and-capacity",
       "title": "8.5–8.7 Volumes and capacity",
       "explanation": "A prism has V = area of uniform cross-section × length; a cylinder has V = πr²h. A pyramid or cone has V = one third of base area × perpendicular height; a sphere has V = 4πr³/3. Add or subtract component volumes and convert units: 1 mL = 1 cm³, 1 L = 1000 cm³.",
-      "example": "A cone with r = 3, h = 4 has volume 12π cubic units.",
+      "example": "A cone with \\(r=3\\), \\(h=4\\) has volume \\(12\\pi\\) cubic units.",
       "question": "How many cubic centimetres are in one litre?",
-      "answer": "1000"
+      "answer": "1000",
+      "practice": [
+        {
+          "prompt": "A cone has radius 3 and height \\(2\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "6",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(2)=6\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(3\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "9",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(3)=9\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(4\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "12",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(4)=12\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(5\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "15",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(5)=15\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(6\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "18",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(6)=18\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(7\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "21",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(7)=21\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(8\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "24",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(8)=24\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(9\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "27",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(9)=27\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(10\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "30",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(10)=30\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(11\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "33",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(11)=33\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(12\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "36",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(12)=36\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(13\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "39",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(13)=39\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(14\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "42",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(14)=42\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(15\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "45",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(15)=45\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(16\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "48",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(16)=48\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(17\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "51",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(17)=51\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(18\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "54",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(18)=54\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(19\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "57",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(19)=57\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(20\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "60",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(20)=60\\pi\\)."
+        },
+        {
+          "prompt": "A cone has radius 3 and height \\(21\\). Its volume is \\(k\\pi\\). Find \\(k\\).",
+          "answer": "63",
+          "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(21)=63\\pi\\)."
+        }
+      ],
+      "formula": "\\(V_{\\text{cone}}=\\frac13\\pi r^2h,\\quad V_{\\text{sphere}}=\\frac43\\pi r^3\\)"
     }
   ],
   "review": [

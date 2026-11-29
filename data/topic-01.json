@@ -9,41 +9,556 @@
       "id": "1-1-1-2-ratios-and-sharing",
       "title": "1.1–1.2 Ratios and sharing",
       "explanation": "A ratio compares quantities in the same units. Simplify by a common factor; for sharing, divide the total by the sum of the parts and multiply by each part. Convert units before comparing.",
-      "example": "Share $60 in the ratio 2:3: one part is $12, so the shares are $24 and $36.",
+      "example": "Share $60 in the ratio \\(2:3\\). One part is $12, so the shares are $24 and $36.",
       "question": "Share 40 in the ratio 1:3. What is the larger share?",
-      "answer": "30"
+      "answer": "30",
+      "practice": [
+        {
+          "prompt": "Share \\(6\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "4",
+          "explanation": "There are 3 parts, so each is \\(2\\) and the larger share is \\(2\\times 2=4\\)."
+        },
+        {
+          "prompt": "Share \\(9\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "6",
+          "explanation": "There are 3 parts, so each is \\(3\\) and the larger share is \\(2\\times 3=6\\)."
+        },
+        {
+          "prompt": "Share \\(12\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "8",
+          "explanation": "There are 3 parts, so each is \\(4\\) and the larger share is \\(2\\times 4=8\\)."
+        },
+        {
+          "prompt": "Share \\(15\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "10",
+          "explanation": "There are 3 parts, so each is \\(5\\) and the larger share is \\(2\\times 5=10\\)."
+        },
+        {
+          "prompt": "Share \\(18\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "12",
+          "explanation": "There are 3 parts, so each is \\(6\\) and the larger share is \\(2\\times 6=12\\)."
+        },
+        {
+          "prompt": "Share \\(21\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "14",
+          "explanation": "There are 3 parts, so each is \\(7\\) and the larger share is \\(2\\times 7=14\\)."
+        },
+        {
+          "prompt": "Share \\(24\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "16",
+          "explanation": "There are 3 parts, so each is \\(8\\) and the larger share is \\(2\\times 8=16\\)."
+        },
+        {
+          "prompt": "Share \\(27\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "18",
+          "explanation": "There are 3 parts, so each is \\(9\\) and the larger share is \\(2\\times 9=18\\)."
+        },
+        {
+          "prompt": "Share \\(30\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "20",
+          "explanation": "There are 3 parts, so each is \\(10\\) and the larger share is \\(2\\times 10=20\\)."
+        },
+        {
+          "prompt": "Share \\(33\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "22",
+          "explanation": "There are 3 parts, so each is \\(11\\) and the larger share is \\(2\\times 11=22\\)."
+        },
+        {
+          "prompt": "Share \\(36\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "24",
+          "explanation": "There are 3 parts, so each is \\(12\\) and the larger share is \\(2\\times 12=24\\)."
+        },
+        {
+          "prompt": "Share \\(39\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "26",
+          "explanation": "There are 3 parts, so each is \\(13\\) and the larger share is \\(2\\times 13=26\\)."
+        },
+        {
+          "prompt": "Share \\(42\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "28",
+          "explanation": "There are 3 parts, so each is \\(14\\) and the larger share is \\(2\\times 14=28\\)."
+        },
+        {
+          "prompt": "Share \\(45\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "30",
+          "explanation": "There are 3 parts, so each is \\(15\\) and the larger share is \\(2\\times 15=30\\)."
+        },
+        {
+          "prompt": "Share \\(48\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "32",
+          "explanation": "There are 3 parts, so each is \\(16\\) and the larger share is \\(2\\times 16=32\\)."
+        },
+        {
+          "prompt": "Share \\(51\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "34",
+          "explanation": "There are 3 parts, so each is \\(17\\) and the larger share is \\(2\\times 17=34\\)."
+        },
+        {
+          "prompt": "Share \\(54\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "36",
+          "explanation": "There are 3 parts, so each is \\(18\\) and the larger share is \\(2\\times 18=36\\)."
+        },
+        {
+          "prompt": "Share \\(57\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "38",
+          "explanation": "There are 3 parts, so each is \\(19\\) and the larger share is \\(2\\times 19=38\\)."
+        },
+        {
+          "prompt": "Share \\(60\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "40",
+          "explanation": "There are 3 parts, so each is \\(20\\) and the larger share is \\(2\\times 20=40\\)."
+        },
+        {
+          "prompt": "Share \\(63\\) in the ratio \\(1:2\\). What is the larger share?",
+          "answer": "42",
+          "explanation": "There are 3 parts, so each is \\(21\\) and the larger share is \\(2\\times 21=42\\)."
+        }
+      ],
+      "formula": "\\(a:b=ka:kb\\)"
     },
     {
       "id": "1-3-1-4-rates-and-conversions",
       "title": "1.3–1.4 Rates and conversions",
       "explanation": "A rate compares different units. Find a unit rate by division; speed = distance/time. Convert units consistently and compare unit prices, journey times or rates of pay.",
-      "example": "180 km in 3 h is 60 km/h. 72 km/h = 20 m/s because 72 ÷ 3.6 = 20.",
+      "example": "\\(180\\text{ km}\\) in \\(3\\text{ h}\\) is \\(60\\text{ km/h}\\). Also, \\(72\\div3.6=20\\text{ m/s}\\).",
       "question": "A car travels 240 km in 4 hours. Its speed in km/h?",
-      "answer": "60"
+      "answer": "60",
+      "practice": [
+        {
+          "prompt": "A trip covers \\(10\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "2",
+          "explanation": "Distance divided by time is \\(\\frac{10}{5}=2\\)."
+        },
+        {
+          "prompt": "A trip covers \\(15\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "3",
+          "explanation": "Distance divided by time is \\(\\frac{15}{5}=3\\)."
+        },
+        {
+          "prompt": "A trip covers \\(20\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "4",
+          "explanation": "Distance divided by time is \\(\\frac{20}{5}=4\\)."
+        },
+        {
+          "prompt": "A trip covers \\(25\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "5",
+          "explanation": "Distance divided by time is \\(\\frac{25}{5}=5\\)."
+        },
+        {
+          "prompt": "A trip covers \\(30\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "6",
+          "explanation": "Distance divided by time is \\(\\frac{30}{5}=6\\)."
+        },
+        {
+          "prompt": "A trip covers \\(35\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "7",
+          "explanation": "Distance divided by time is \\(\\frac{35}{5}=7\\)."
+        },
+        {
+          "prompt": "A trip covers \\(40\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "8",
+          "explanation": "Distance divided by time is \\(\\frac{40}{5}=8\\)."
+        },
+        {
+          "prompt": "A trip covers \\(45\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "9",
+          "explanation": "Distance divided by time is \\(\\frac{45}{5}=9\\)."
+        },
+        {
+          "prompt": "A trip covers \\(50\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "10",
+          "explanation": "Distance divided by time is \\(\\frac{50}{5}=10\\)."
+        },
+        {
+          "prompt": "A trip covers \\(55\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "11",
+          "explanation": "Distance divided by time is \\(\\frac{55}{5}=11\\)."
+        },
+        {
+          "prompt": "A trip covers \\(60\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "12",
+          "explanation": "Distance divided by time is \\(\\frac{60}{5}=12\\)."
+        },
+        {
+          "prompt": "A trip covers \\(65\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "13",
+          "explanation": "Distance divided by time is \\(\\frac{65}{5}=13\\)."
+        },
+        {
+          "prompt": "A trip covers \\(70\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "14",
+          "explanation": "Distance divided by time is \\(\\frac{70}{5}=14\\)."
+        },
+        {
+          "prompt": "A trip covers \\(75\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "15",
+          "explanation": "Distance divided by time is \\(\\frac{75}{5}=15\\)."
+        },
+        {
+          "prompt": "A trip covers \\(80\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "16",
+          "explanation": "Distance divided by time is \\(\\frac{80}{5}=16\\)."
+        },
+        {
+          "prompt": "A trip covers \\(85\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "17",
+          "explanation": "Distance divided by time is \\(\\frac{85}{5}=17\\)."
+        },
+        {
+          "prompt": "A trip covers \\(90\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "18",
+          "explanation": "Distance divided by time is \\(\\frac{90}{5}=18\\)."
+        },
+        {
+          "prompt": "A trip covers \\(95\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "19",
+          "explanation": "Distance divided by time is \\(\\frac{95}{5}=19\\)."
+        },
+        {
+          "prompt": "A trip covers \\(100\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "20",
+          "explanation": "Distance divided by time is \\(\\frac{100}{5}=20\\)."
+        },
+        {
+          "prompt": "A trip covers \\(105\\) km in 5 hours. Find the average speed in km/h.",
+          "answer": "21",
+          "explanation": "Distance divided by time is \\(\\frac{105}{5}=21\\)."
+        }
+      ],
+      "formula": "\\(v=\\frac{d}{t}\\)"
     },
     {
       "id": "1-5-estimation-and-rounding",
       "title": "1.5 Estimation and rounding",
       "explanation": "Round to decimal places or significant figures by inspecting the next digit. Estimate before calculating, and keep guard digits until the end to limit accumulated error.",
-      "example": "0.004786 to 2 significant figures is 0.0048; 198 × 4.1 is roughly 200 × 4 = 800.",
+      "example": "\\(0.004786\\) to 2 significant figures is \\(0.0048\\); \\(198\\times4.1\\approx200\\times4=800\\).",
       "question": "Round 4.786 to 2 significant figures.",
-      "answer": "4.8"
+      "answer": "4.8",
+      "practice": [
+        {
+          "prompt": "Round \\(20.46\\) to the nearest whole number.",
+          "answer": "20",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(20\\)."
+        },
+        {
+          "prompt": "Round \\(30.46\\) to the nearest whole number.",
+          "answer": "30",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(30\\)."
+        },
+        {
+          "prompt": "Round \\(40.46\\) to the nearest whole number.",
+          "answer": "40",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(40\\)."
+        },
+        {
+          "prompt": "Round \\(50.46\\) to the nearest whole number.",
+          "answer": "50",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(50\\)."
+        },
+        {
+          "prompt": "Round \\(60.46\\) to the nearest whole number.",
+          "answer": "60",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(60\\)."
+        },
+        {
+          "prompt": "Round \\(70.46\\) to the nearest whole number.",
+          "answer": "70",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(70\\)."
+        },
+        {
+          "prompt": "Round \\(80.46\\) to the nearest whole number.",
+          "answer": "80",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(80\\)."
+        },
+        {
+          "prompt": "Round \\(90.46\\) to the nearest whole number.",
+          "answer": "90",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(90\\)."
+        },
+        {
+          "prompt": "Round \\(100.46\\) to the nearest whole number.",
+          "answer": "100",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(100\\)."
+        },
+        {
+          "prompt": "Round \\(110.46\\) to the nearest whole number.",
+          "answer": "110",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(110\\)."
+        },
+        {
+          "prompt": "Round \\(120.46\\) to the nearest whole number.",
+          "answer": "120",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(120\\)."
+        },
+        {
+          "prompt": "Round \\(130.46\\) to the nearest whole number.",
+          "answer": "130",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(130\\)."
+        },
+        {
+          "prompt": "Round \\(140.46\\) to the nearest whole number.",
+          "answer": "140",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(140\\)."
+        },
+        {
+          "prompt": "Round \\(150.46\\) to the nearest whole number.",
+          "answer": "150",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(150\\)."
+        },
+        {
+          "prompt": "Round \\(160.46\\) to the nearest whole number.",
+          "answer": "160",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(160\\)."
+        },
+        {
+          "prompt": "Round \\(170.46\\) to the nearest whole number.",
+          "answer": "170",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(170\\)."
+        },
+        {
+          "prompt": "Round \\(180.46\\) to the nearest whole number.",
+          "answer": "180",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(180\\)."
+        },
+        {
+          "prompt": "Round \\(190.46\\) to the nearest whole number.",
+          "answer": "190",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(190\\)."
+        },
+        {
+          "prompt": "Round \\(200.46\\) to the nearest whole number.",
+          "answer": "200",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(200\\)."
+        },
+        {
+          "prompt": "Round \\(210.46\\) to the nearest whole number.",
+          "answer": "210",
+          "explanation": "The decimal part is less than \\(0.5\\), so round down to \\(210\\)."
+        }
+      ],
+      "formula": "\\(\\text{estimate}\\approx\\text{rounded inputs}\\)"
     },
     {
       "id": "1-6-scientific-notation",
       "title": "1.6 Scientific notation",
       "explanation": "Write a number as a × 10ⁿ with 1 ≤ a < 10 and integer n. Moving the decimal left gives a positive exponent; moving it right gives a negative exponent. Apply index laws in calculations.",
-      "example": "0.00032 = 3.2 × 10⁻⁴; (2 × 10³)(3 × 10²) = 6 × 10⁵.",
+      "example": "\\(0.00032=3.2\\times10^{-4}\\); \\((2\\times10^3)(3\\times10^2)=6\\times10^5\\).",
       "question": "In 5.4 × 10³, what is the exponent?",
-      "answer": "3"
+      "answer": "3",
+      "practice": [
+        {
+          "prompt": "Write \\(30\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "1",
+          "explanation": "Moving the decimal point left 1 places gives \\(k=1\\)."
+        },
+        {
+          "prompt": "Write \\(300\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "2",
+          "explanation": "Moving the decimal point left 2 places gives \\(k=2\\)."
+        },
+        {
+          "prompt": "Write \\(3000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "3",
+          "explanation": "Moving the decimal point left 3 places gives \\(k=3\\)."
+        },
+        {
+          "prompt": "Write \\(30000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "4",
+          "explanation": "Moving the decimal point left 4 places gives \\(k=4\\)."
+        },
+        {
+          "prompt": "Write \\(300000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "5",
+          "explanation": "Moving the decimal point left 5 places gives \\(k=5\\)."
+        },
+        {
+          "prompt": "Write \\(3000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "6",
+          "explanation": "Moving the decimal point left 6 places gives \\(k=6\\)."
+        },
+        {
+          "prompt": "Write \\(30000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "7",
+          "explanation": "Moving the decimal point left 7 places gives \\(k=7\\)."
+        },
+        {
+          "prompt": "Write \\(300000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "8",
+          "explanation": "Moving the decimal point left 8 places gives \\(k=8\\)."
+        },
+        {
+          "prompt": "Write \\(3000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "9",
+          "explanation": "Moving the decimal point left 9 places gives \\(k=9\\)."
+        },
+        {
+          "prompt": "Write \\(30000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "10",
+          "explanation": "Moving the decimal point left 10 places gives \\(k=10\\)."
+        },
+        {
+          "prompt": "Write \\(300000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "11",
+          "explanation": "Moving the decimal point left 11 places gives \\(k=11\\)."
+        },
+        {
+          "prompt": "Write \\(3000000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "12",
+          "explanation": "Moving the decimal point left 12 places gives \\(k=12\\)."
+        },
+        {
+          "prompt": "Write \\(30000000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "13",
+          "explanation": "Moving the decimal point left 13 places gives \\(k=13\\)."
+        },
+        {
+          "prompt": "Write \\(300000000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "14",
+          "explanation": "Moving the decimal point left 14 places gives \\(k=14\\)."
+        },
+        {
+          "prompt": "Write \\(3000000000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "15",
+          "explanation": "Moving the decimal point left 15 places gives \\(k=15\\)."
+        },
+        {
+          "prompt": "Write \\(30000000000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "16",
+          "explanation": "Moving the decimal point left 16 places gives \\(k=16\\)."
+        },
+        {
+          "prompt": "Write \\(300000000000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "17",
+          "explanation": "Moving the decimal point left 17 places gives \\(k=17\\)."
+        },
+        {
+          "prompt": "Write \\(3000000000000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "18",
+          "explanation": "Moving the decimal point left 18 places gives \\(k=18\\)."
+        },
+        {
+          "prompt": "Write \\(30000000000000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "19",
+          "explanation": "Moving the decimal point left 19 places gives \\(k=19\\)."
+        },
+        {
+          "prompt": "Write \\(300000000000000000000\\) as \\(3\\times10^k\\). Find \\(k\\).",
+          "answer": "20",
+          "explanation": "Moving the decimal point left 20 places gives \\(k=20\\)."
+        }
+      ],
+      "formula": "\\(a\\times 10^n,\\quad 1\\le a<10\\)"
     },
     {
       "id": "1-7-1-12-numeracy-review",
       "title": "1.7–1.12 Numeracy review",
       "explanation": "Use estimation, patterns, fractions, decimals, percentages, ratio, spatial reasoning, statistics and measurement together. Check units, interpret a graph's scale and assess whether an answer makes sense.",
-      "example": "A 25% discount on $80 is $20, so the price is $60; 25% is also 1/4.",
+      "example": "A \\(25\\%\\) discount on $80 is $20, so the price is $60; \\(25\\%=\\frac14\\).",
       "question": "What is 25% of 80?",
-      "answer": "20"
+      "answer": "20",
+      "practice": [
+        {
+          "prompt": "What is \\(25\\%\\) of \\(8\\)?",
+          "answer": "2",
+          "explanation": "One quarter of \\(8\\) is \\(2\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(12\\)?",
+          "answer": "3",
+          "explanation": "One quarter of \\(12\\) is \\(3\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(16\\)?",
+          "answer": "4",
+          "explanation": "One quarter of \\(16\\) is \\(4\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(20\\)?",
+          "answer": "5",
+          "explanation": "One quarter of \\(20\\) is \\(5\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(24\\)?",
+          "answer": "6",
+          "explanation": "One quarter of \\(24\\) is \\(6\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(28\\)?",
+          "answer": "7",
+          "explanation": "One quarter of \\(28\\) is \\(7\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(32\\)?",
+          "answer": "8",
+          "explanation": "One quarter of \\(32\\) is \\(8\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(36\\)?",
+          "answer": "9",
+          "explanation": "One quarter of \\(36\\) is \\(9\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(40\\)?",
+          "answer": "10",
+          "explanation": "One quarter of \\(40\\) is \\(10\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(44\\)?",
+          "answer": "11",
+          "explanation": "One quarter of \\(44\\) is \\(11\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(48\\)?",
+          "answer": "12",
+          "explanation": "One quarter of \\(48\\) is \\(12\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(52\\)?",
+          "answer": "13",
+          "explanation": "One quarter of \\(52\\) is \\(13\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(56\\)?",
+          "answer": "14",
+          "explanation": "One quarter of \\(56\\) is \\(14\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(60\\)?",
+          "answer": "15",
+          "explanation": "One quarter of \\(60\\) is \\(15\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(64\\)?",
+          "answer": "16",
+          "explanation": "One quarter of \\(64\\) is \\(16\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(68\\)?",
+          "answer": "17",
+          "explanation": "One quarter of \\(68\\) is \\(17\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(72\\)?",
+          "answer": "18",
+          "explanation": "One quarter of \\(72\\) is \\(18\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(76\\)?",
+          "answer": "19",
+          "explanation": "One quarter of \\(76\\) is \\(19\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(80\\)?",
+          "answer": "20",
+          "explanation": "One quarter of \\(80\\) is \\(20\\)."
+        },
+        {
+          "prompt": "What is \\(25\\%\\) of \\(84\\)?",
+          "answer": "21",
+          "explanation": "One quarter of \\(84\\) is \\(21\\)."
+        }
+      ],
+      "formula": "\\(25\\%=\\frac14=0.25\\)"
     }
   ],
   "review": [

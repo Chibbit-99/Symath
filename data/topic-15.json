@@ -9,9 +9,112 @@
       "id": "15-1-15-3-variation-and-graphs",
       "title": "15.1–15.3 Variation and graphs",
       "explanation": "Direct variation y = kx is a straight line through the origin with gradient k. Inverse variation y = k/x is a hyperbola, with xy constant and x ≠ 0. Determine k from a known pair, then use the equation; conversion graphs can be read in either direction.",
-      "example": "If y = 12 when x = 3 and y varies directly, k = 4 and y = 4x. If xy = 12, x = 6 gives y = 2.",
+      "example": "If \\(y=12\\) when \\(x=3\\) and \\(y\\) varies directly, \\(k=4\\) and \\(y=4x\\). If \\(xy=12\\), \\(x=6\\) gives \\(y=2\\).",
       "question": "If y varies inversely with x and xy = 24, what is y when x = 6?",
-      "answer": "4"
+      "answer": "4",
+      "practice": [
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=6\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "10",
+          "explanation": "The constant is \\(k=2\\), so \\(y=5k=10\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=9\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "15",
+          "explanation": "The constant is \\(k=3\\), so \\(y=5k=15\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=12\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "20",
+          "explanation": "The constant is \\(k=4\\), so \\(y=5k=20\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=15\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "25",
+          "explanation": "The constant is \\(k=5\\), so \\(y=5k=25\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=18\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "30",
+          "explanation": "The constant is \\(k=6\\), so \\(y=5k=30\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=21\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "35",
+          "explanation": "The constant is \\(k=7\\), so \\(y=5k=35\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=24\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "40",
+          "explanation": "The constant is \\(k=8\\), so \\(y=5k=40\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=27\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "45",
+          "explanation": "The constant is \\(k=9\\), so \\(y=5k=45\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=30\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "50",
+          "explanation": "The constant is \\(k=10\\), so \\(y=5k=50\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=33\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "55",
+          "explanation": "The constant is \\(k=11\\), so \\(y=5k=55\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=36\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "60",
+          "explanation": "The constant is \\(k=12\\), so \\(y=5k=60\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=39\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "65",
+          "explanation": "The constant is \\(k=13\\), so \\(y=5k=65\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=42\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "70",
+          "explanation": "The constant is \\(k=14\\), so \\(y=5k=70\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=45\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "75",
+          "explanation": "The constant is \\(k=15\\), so \\(y=5k=75\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=48\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "80",
+          "explanation": "The constant is \\(k=16\\), so \\(y=5k=80\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=51\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "85",
+          "explanation": "The constant is \\(k=17\\), so \\(y=5k=85\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=54\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "90",
+          "explanation": "The constant is \\(k=18\\), so \\(y=5k=90\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=57\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "95",
+          "explanation": "The constant is \\(k=19\\), so \\(y=5k=95\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=60\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "100",
+          "explanation": "The constant is \\(k=20\\), so \\(y=5k=100\\)."
+        },
+        {
+          "prompt": "If \\(y\\) varies directly with \\(x\\) and \\(y=63\\) when \\(x=3\\), find \\(y\\) when \\(x=5\\).",
+          "answer": "105",
+          "explanation": "The constant is \\(k=21\\), so \\(y=5k=105\\)."
+        }
+      ],
+      "formula": "\\(y=kx,\\qquad y=\\frac{k}{x}\\)"
     }
   ],
   "review": [

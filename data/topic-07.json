@@ -9,33 +9,445 @@
       "id": "7-1-7-2-linear-equations-and-modelling",
       "title": "7.1–7.2 Linear equations and modelling",
       "explanation": "Use inverse operations on both sides. Clear numerical denominators using the lowest common multiple. Translate words into an equation, solve, check and interpret the result in context.",
-      "example": "(x−1)/3 + 2 = 5 gives x−1 = 9, hence x = 10.",
+      "example": "\\(\\frac{x-1}{3}+2=5\\) gives \\(x-1=9\\), hence \\(x=10\\).",
       "question": "Solve 3x + 5 = 20. What is x?",
-      "answer": "5"
+      "answer": "5",
+      "practice": [
+        {
+          "prompt": "Solve \\(3x+5=11\\). Find \\(x\\).",
+          "answer": "2",
+          "explanation": "Subtract 5 and divide by 3: \\(x=2\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=14\\). Find \\(x\\).",
+          "answer": "3",
+          "explanation": "Subtract 5 and divide by 3: \\(x=3\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=17\\). Find \\(x\\).",
+          "answer": "4",
+          "explanation": "Subtract 5 and divide by 3: \\(x=4\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=20\\). Find \\(x\\).",
+          "answer": "5",
+          "explanation": "Subtract 5 and divide by 3: \\(x=5\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=23\\). Find \\(x\\).",
+          "answer": "6",
+          "explanation": "Subtract 5 and divide by 3: \\(x=6\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=26\\). Find \\(x\\).",
+          "answer": "7",
+          "explanation": "Subtract 5 and divide by 3: \\(x=7\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=29\\). Find \\(x\\).",
+          "answer": "8",
+          "explanation": "Subtract 5 and divide by 3: \\(x=8\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=32\\). Find \\(x\\).",
+          "answer": "9",
+          "explanation": "Subtract 5 and divide by 3: \\(x=9\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=35\\). Find \\(x\\).",
+          "answer": "10",
+          "explanation": "Subtract 5 and divide by 3: \\(x=10\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=38\\). Find \\(x\\).",
+          "answer": "11",
+          "explanation": "Subtract 5 and divide by 3: \\(x=11\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=41\\). Find \\(x\\).",
+          "answer": "12",
+          "explanation": "Subtract 5 and divide by 3: \\(x=12\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=44\\). Find \\(x\\).",
+          "answer": "13",
+          "explanation": "Subtract 5 and divide by 3: \\(x=13\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=47\\). Find \\(x\\).",
+          "answer": "14",
+          "explanation": "Subtract 5 and divide by 3: \\(x=14\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=50\\). Find \\(x\\).",
+          "answer": "15",
+          "explanation": "Subtract 5 and divide by 3: \\(x=15\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=53\\). Find \\(x\\).",
+          "answer": "16",
+          "explanation": "Subtract 5 and divide by 3: \\(x=16\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=56\\). Find \\(x\\).",
+          "answer": "17",
+          "explanation": "Subtract 5 and divide by 3: \\(x=17\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=59\\). Find \\(x\\).",
+          "answer": "18",
+          "explanation": "Subtract 5 and divide by 3: \\(x=18\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=62\\). Find \\(x\\).",
+          "answer": "19",
+          "explanation": "Subtract 5 and divide by 3: \\(x=19\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=65\\). Find \\(x\\).",
+          "answer": "20",
+          "explanation": "Subtract 5 and divide by 3: \\(x=20\\)."
+        },
+        {
+          "prompt": "Solve \\(3x+5=68\\). Find \\(x\\).",
+          "answer": "21",
+          "explanation": "Subtract 5 and divide by 3: \\(x=21\\)."
+        }
+      ],
+      "formula": "\\(ax+b=c\\Longrightarrow x=\\frac{c-b}{a}\\)"
     },
     {
       "id": "7-3-inequalities",
       "title": "7.3 Inequalities",
       "explanation": "Solve like an equation, but reverse the inequality when multiplying or dividing by a negative number. Use an open circle for < or > and a closed circle for ≤ or ≥ on a number line.",
-      "example": "−2x < 6 becomes x > −3.",
+      "example": "\\(-2x<6\\) becomes \\(x>-3\\).",
       "question": "Solve −2x < 6. What is the boundary value?",
-      "answer": "−3"
+      "answer": "−3",
+      "practice": [
+        {
+          "prompt": "Solve \\(-2x<4\\). Give the boundary value.",
+          "answer": "-2",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-2\\). The boundary is \\(-2\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<6\\). Give the boundary value.",
+          "answer": "-3",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-3\\). The boundary is \\(-3\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<8\\). Give the boundary value.",
+          "answer": "-4",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-4\\). The boundary is \\(-4\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<10\\). Give the boundary value.",
+          "answer": "-5",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-5\\). The boundary is \\(-5\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<12\\). Give the boundary value.",
+          "answer": "-6",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-6\\). The boundary is \\(-6\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<14\\). Give the boundary value.",
+          "answer": "-7",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-7\\). The boundary is \\(-7\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<16\\). Give the boundary value.",
+          "answer": "-8",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-8\\). The boundary is \\(-8\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<18\\). Give the boundary value.",
+          "answer": "-9",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-9\\). The boundary is \\(-9\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<20\\). Give the boundary value.",
+          "answer": "-10",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-10\\). The boundary is \\(-10\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<22\\). Give the boundary value.",
+          "answer": "-11",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-11\\). The boundary is \\(-11\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<24\\). Give the boundary value.",
+          "answer": "-12",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-12\\). The boundary is \\(-12\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<26\\). Give the boundary value.",
+          "answer": "-13",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-13\\). The boundary is \\(-13\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<28\\). Give the boundary value.",
+          "answer": "-14",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-14\\). The boundary is \\(-14\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<30\\). Give the boundary value.",
+          "answer": "-15",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-15\\). The boundary is \\(-15\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<32\\). Give the boundary value.",
+          "answer": "-16",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-16\\). The boundary is \\(-16\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<34\\). Give the boundary value.",
+          "answer": "-17",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-17\\). The boundary is \\(-17\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<36\\). Give the boundary value.",
+          "answer": "-18",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-18\\). The boundary is \\(-18\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<38\\). Give the boundary value.",
+          "answer": "-19",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-19\\). The boundary is \\(-19\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<40\\). Give the boundary value.",
+          "answer": "-20",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-20\\). The boundary is \\(-20\\)."
+        },
+        {
+          "prompt": "Solve \\(-2x<42\\). Give the boundary value.",
+          "answer": "-21",
+          "explanation": "Divide by \\(-2\\) and reverse the sign: \\(x>-21\\). The boundary is \\(-21\\)."
+        }
+      ],
+      "formula": "\\(-2x<6\\Longrightarrow x>-3\\)"
     },
     {
       "id": "7-4-rearranging-formulas",
       "title": "7.4 Rearranging formulas",
       "explanation": "To change the subject, isolate the chosen variable using inverse operations, keeping both sides balanced. State restrictions on any divisor.",
-      "example": "From A = πr², r = √(A/π) for a non-negative radius; from v = u + at, t = (v−u)/a if a ≠ 0.",
+      "example": "From \\(A=\\pi r^2\\), \\(r=\\sqrt{A/\\pi}\\) for a non-negative radius; from \\(v=u+at\\), \\(t=(v-u)/a\\) if \\(a\\ne0\\).",
       "question": "If v = u + at, u = 2, a = 3 and t = 4, what is v?",
-      "answer": "14"
+      "answer": "14",
+      "practice": [
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=2, a=2, t=3\\). Find \\(v\\).",
+          "answer": "8",
+          "explanation": "\\(v=2+2(3)=8\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=3, a=2, t=3\\). Find \\(v\\).",
+          "answer": "9",
+          "explanation": "\\(v=3+2(3)=9\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=4, a=2, t=3\\). Find \\(v\\).",
+          "answer": "10",
+          "explanation": "\\(v=4+2(3)=10\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=5, a=2, t=3\\). Find \\(v\\).",
+          "answer": "11",
+          "explanation": "\\(v=5+2(3)=11\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=6, a=2, t=3\\). Find \\(v\\).",
+          "answer": "12",
+          "explanation": "\\(v=6+2(3)=12\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=7, a=2, t=3\\). Find \\(v\\).",
+          "answer": "13",
+          "explanation": "\\(v=7+2(3)=13\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=8, a=2, t=3\\). Find \\(v\\).",
+          "answer": "14",
+          "explanation": "\\(v=8+2(3)=14\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=9, a=2, t=3\\). Find \\(v\\).",
+          "answer": "15",
+          "explanation": "\\(v=9+2(3)=15\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=10, a=2, t=3\\). Find \\(v\\).",
+          "answer": "16",
+          "explanation": "\\(v=10+2(3)=16\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=11, a=2, t=3\\). Find \\(v\\).",
+          "answer": "17",
+          "explanation": "\\(v=11+2(3)=17\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=12, a=2, t=3\\). Find \\(v\\).",
+          "answer": "18",
+          "explanation": "\\(v=12+2(3)=18\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=13, a=2, t=3\\). Find \\(v\\).",
+          "answer": "19",
+          "explanation": "\\(v=13+2(3)=19\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=14, a=2, t=3\\). Find \\(v\\).",
+          "answer": "20",
+          "explanation": "\\(v=14+2(3)=20\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=15, a=2, t=3\\). Find \\(v\\).",
+          "answer": "21",
+          "explanation": "\\(v=15+2(3)=21\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=16, a=2, t=3\\). Find \\(v\\).",
+          "answer": "22",
+          "explanation": "\\(v=16+2(3)=22\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=17, a=2, t=3\\). Find \\(v\\).",
+          "answer": "23",
+          "explanation": "\\(v=17+2(3)=23\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=18, a=2, t=3\\). Find \\(v\\).",
+          "answer": "24",
+          "explanation": "\\(v=18+2(3)=24\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=19, a=2, t=3\\). Find \\(v\\).",
+          "answer": "25",
+          "explanation": "\\(v=19+2(3)=25\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=20, a=2, t=3\\). Find \\(v\\).",
+          "answer": "26",
+          "explanation": "\\(v=20+2(3)=26\\)."
+        },
+        {
+          "prompt": "In \\(v=u+at\\), use \\(u=21, a=2, t=3\\). Find \\(v\\).",
+          "answer": "27",
+          "explanation": "\\(v=21+2(3)=27\\)."
+        }
+      ],
+      "formula": "\\(v=u+at\\Longrightarrow t=\\frac{v-u}{a}\\)"
     },
     {
       "id": "7-5-quadratic-equation-foundations",
       "title": "7.5 Quadratic equation foundations",
       "explanation": "For ax² = c, divide by a and take both square roots when c/a > 0. For a factorised equation, each factor may equal zero. Check solutions in the original equation.",
-      "example": "x² = 9 gives x = ±3; x² − 5x + 6 = 0 gives x = 2 or 3.",
+      "example": "\\(x^2=9\\) gives \\(x=\\pm3\\); \\(x^2-5x+6=0\\) gives \\(x=2\\) or \\(3\\).",
       "question": "What is the positive solution of x² = 16?",
-      "answer": "4"
+      "answer": "4",
+      "practice": [
+        {
+          "prompt": "Find the positive solution of \\(x^2=4\\).",
+          "answer": "2",
+          "explanation": "The solutions are \\(\\pm 2\\), so the positive solution is \\(2\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=9\\).",
+          "answer": "3",
+          "explanation": "The solutions are \\(\\pm 3\\), so the positive solution is \\(3\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=16\\).",
+          "answer": "4",
+          "explanation": "The solutions are \\(\\pm 4\\), so the positive solution is \\(4\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=25\\).",
+          "answer": "5",
+          "explanation": "The solutions are \\(\\pm 5\\), so the positive solution is \\(5\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=36\\).",
+          "answer": "6",
+          "explanation": "The solutions are \\(\\pm 6\\), so the positive solution is \\(6\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=49\\).",
+          "answer": "7",
+          "explanation": "The solutions are \\(\\pm 7\\), so the positive solution is \\(7\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=64\\).",
+          "answer": "8",
+          "explanation": "The solutions are \\(\\pm 8\\), so the positive solution is \\(8\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=81\\).",
+          "answer": "9",
+          "explanation": "The solutions are \\(\\pm 9\\), so the positive solution is \\(9\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=100\\).",
+          "answer": "10",
+          "explanation": "The solutions are \\(\\pm 10\\), so the positive solution is \\(10\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=121\\).",
+          "answer": "11",
+          "explanation": "The solutions are \\(\\pm 11\\), so the positive solution is \\(11\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=144\\).",
+          "answer": "12",
+          "explanation": "The solutions are \\(\\pm 12\\), so the positive solution is \\(12\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=169\\).",
+          "answer": "13",
+          "explanation": "The solutions are \\(\\pm 13\\), so the positive solution is \\(13\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=196\\).",
+          "answer": "14",
+          "explanation": "The solutions are \\(\\pm 14\\), so the positive solution is \\(14\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=225\\).",
+          "answer": "15",
+          "explanation": "The solutions are \\(\\pm 15\\), so the positive solution is \\(15\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=256\\).",
+          "answer": "16",
+          "explanation": "The solutions are \\(\\pm 16\\), so the positive solution is \\(16\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=289\\).",
+          "answer": "17",
+          "explanation": "The solutions are \\(\\pm 17\\), so the positive solution is \\(17\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=324\\).",
+          "answer": "18",
+          "explanation": "The solutions are \\(\\pm 18\\), so the positive solution is \\(18\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=361\\).",
+          "answer": "19",
+          "explanation": "The solutions are \\(\\pm 19\\), so the positive solution is \\(19\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=400\\).",
+          "answer": "20",
+          "explanation": "The solutions are \\(\\pm 20\\), so the positive solution is \\(20\\)."
+        },
+        {
+          "prompt": "Find the positive solution of \\(x^2=441\\).",
+          "answer": "21",
+          "explanation": "The solutions are \\(\\pm 21\\), so the positive solution is \\(21\\)."
+        }
+      ],
+      "formula": "\\(x^2=c\\Longrightarrow x=\\pm\\sqrt c\\)"
     }
   ],
   "review": [

@@ -9,9 +9,112 @@
       "id": "13-1-standard-deviation",
       "title": "13.1 Standard deviation",
       "explanation": "Standard deviation measures spread about the mean; compare distributions with their means and standard deviations in context. Population standard deviation is √(sum of squared deviations/n); sample standard deviation uses n−1. Use a calculator's appropriate setting.",
-      "example": "For population 2, 4, 6, mean 4 and population standard deviation √(8/3) ≈ 1.63.",
+      "example": "For population \\(2,4,6\\), mean is \\(4\\) and population standard deviation is \\(\\sqrt{8/3}\\approx1.63\\).",
       "question": "If all values are identical, what is their standard deviation?",
-      "answer": "0"
+      "answer": "0",
+      "practice": [
+        {
+          "prompt": "A population has two values \\(0\\) and \\(4\\). Find its population standard deviation.",
+          "answer": "2",
+          "explanation": "The mean is \\(2\\), both squared deviations are \\(4\\), and their root mean is \\(2\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(6\\). Find its population standard deviation.",
+          "answer": "3",
+          "explanation": "The mean is \\(3\\), both squared deviations are \\(9\\), and their root mean is \\(3\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(8\\). Find its population standard deviation.",
+          "answer": "4",
+          "explanation": "The mean is \\(4\\), both squared deviations are \\(16\\), and their root mean is \\(4\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(10\\). Find its population standard deviation.",
+          "answer": "5",
+          "explanation": "The mean is \\(5\\), both squared deviations are \\(25\\), and their root mean is \\(5\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(12\\). Find its population standard deviation.",
+          "answer": "6",
+          "explanation": "The mean is \\(6\\), both squared deviations are \\(36\\), and their root mean is \\(6\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(14\\). Find its population standard deviation.",
+          "answer": "7",
+          "explanation": "The mean is \\(7\\), both squared deviations are \\(49\\), and their root mean is \\(7\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(16\\). Find its population standard deviation.",
+          "answer": "8",
+          "explanation": "The mean is \\(8\\), both squared deviations are \\(64\\), and their root mean is \\(8\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(18\\). Find its population standard deviation.",
+          "answer": "9",
+          "explanation": "The mean is \\(9\\), both squared deviations are \\(81\\), and their root mean is \\(9\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(20\\). Find its population standard deviation.",
+          "answer": "10",
+          "explanation": "The mean is \\(10\\), both squared deviations are \\(100\\), and their root mean is \\(10\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(22\\). Find its population standard deviation.",
+          "answer": "11",
+          "explanation": "The mean is \\(11\\), both squared deviations are \\(121\\), and their root mean is \\(11\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(24\\). Find its population standard deviation.",
+          "answer": "12",
+          "explanation": "The mean is \\(12\\), both squared deviations are \\(144\\), and their root mean is \\(12\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(26\\). Find its population standard deviation.",
+          "answer": "13",
+          "explanation": "The mean is \\(13\\), both squared deviations are \\(169\\), and their root mean is \\(13\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(28\\). Find its population standard deviation.",
+          "answer": "14",
+          "explanation": "The mean is \\(14\\), both squared deviations are \\(196\\), and their root mean is \\(14\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(30\\). Find its population standard deviation.",
+          "answer": "15",
+          "explanation": "The mean is \\(15\\), both squared deviations are \\(225\\), and their root mean is \\(15\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(32\\). Find its population standard deviation.",
+          "answer": "16",
+          "explanation": "The mean is \\(16\\), both squared deviations are \\(256\\), and their root mean is \\(16\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(34\\). Find its population standard deviation.",
+          "answer": "17",
+          "explanation": "The mean is \\(17\\), both squared deviations are \\(289\\), and their root mean is \\(17\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(36\\). Find its population standard deviation.",
+          "answer": "18",
+          "explanation": "The mean is \\(18\\), both squared deviations are \\(324\\), and their root mean is \\(18\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(38\\). Find its population standard deviation.",
+          "answer": "19",
+          "explanation": "The mean is \\(19\\), both squared deviations are \\(361\\), and their root mean is \\(19\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(40\\). Find its population standard deviation.",
+          "answer": "20",
+          "explanation": "The mean is \\(20\\), both squared deviations are \\(400\\), and their root mean is \\(20\\)."
+        },
+        {
+          "prompt": "A population has two values \\(0\\) and \\(42\\). Find its population standard deviation.",
+          "answer": "21",
+          "explanation": "The mean is \\(21\\), both squared deviations are \\(441\\), and their root mean is \\(21\\)."
+        }
+      ],
+      "formula": "\\(\\sigma=\\sqrt{\\frac{\\sum_{i=1}^n(x_i-\\mu)^2}{n}}\\)"
     }
   ],
   "review": [
