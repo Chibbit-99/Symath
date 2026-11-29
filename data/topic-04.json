@@ -201,6 +201,48 @@
           "prompt": "A transversal crosses lines l and m. A pair of corresponding angles are both 68°. Explain why l and m are parallel, then find the angle adjacent to the 68° angle on line m.",
           "solution": "Equal corresponding angles imply l ∥ m by the converse corresponding-angles theorem. The adjacent angle forms a straight line with 68°, so it is 180°−68° = 112°."
         }
+      ],
+      "proofPractice": [
+        {
+          "id": "parallel-converse",
+          "title": "Prove two lines parallel",
+          "prompt": "A transversal crosses lines l and m. A pair of corresponding angles are both 68°. Prove l ∥ m and find the angle adjacent to the 68° angle on m.",
+          "steps": [
+            {
+              "prompt": "What relationship holds between the given corresponding angles?",
+              "choices": [
+                "They are supplementary but unequal",
+                "They are right angles",
+                "There is no information",
+                "They are equal"
+              ],
+              "answer": 3,
+              "explanation": "Both are given as 68°."
+            },
+            {
+              "prompt": "Which result establishes l ∥ m?",
+              "choices": [
+                "Triangle angle sum",
+                "Pythagoras’ theorem",
+                "Converse corresponding-angles theorem",
+                "Congruent triangles by SSS"
+              ],
+              "answer": 2,
+              "explanation": "Equal corresponding angles imply the two lines are parallel."
+            },
+            {
+              "prompt": "What is the angle adjacent to 68° on line m?",
+              "choices": [
+                "132°",
+                "112°",
+                "68°",
+                "22°"
+              ],
+              "answer": 1,
+              "explanation": "Adjacent angles on a straight line sum to 180°, so 180°−68°=112°."
+            }
+          ]
+        }
       ]
     },
     {
@@ -398,6 +440,48 @@
           "title": "Prove a triangle angle sum",
           "prompt": "Draw a triangle ABC. Through A draw a line parallel to BC. Use alternate angles to explain why angles A, B and C sum to 180°.",
           "solution": "The angles at B and C equal the alternate angles at A formed by the parallel line. These two angles and angle A lie on a straight line, so their sum is 180°."
+        }
+      ],
+      "proofPractice": [
+        {
+          "id": "angle-sum",
+          "title": "Justify the triangle angle sum",
+          "prompt": "In triangle ABC, draw a line through A parallel to BC. Explain why the interior angles total 180°.",
+          "steps": [
+            {
+              "prompt": "What relates the angle at B to an angle at A on the new line?",
+              "choices": [
+                "All angles of any triangle are equal",
+                "Equal opposite sides",
+                "The area formula",
+                "Equal alternate angles on parallel lines"
+              ],
+              "answer": 3,
+              "explanation": "AB is a transversal of the parallel lines, giving equal alternate angles."
+            },
+            {
+              "prompt": "What is the total of the two transferred angles and angle A?",
+              "choices": [
+                "360°",
+                "Depends on side lengths",
+                "180°",
+                "90°"
+              ],
+              "answer": 2,
+              "explanation": "The three angles lie adjacent on the straight line through A."
+            },
+            {
+              "prompt": "What conclusion follows?",
+              "choices": [
+                "AB = AC",
+                "The interior angles A, B and C total 180°",
+                "Every interior angle equals 60°",
+                "The triangle is right-angled"
+              ],
+              "answer": 1,
+              "explanation": "The transferred angles equal B and C, so A+B+C=180°."
+            }
+          ]
         }
       ]
     },
@@ -601,6 +685,59 @@
           ],
           "answer": 2,
           "explanation": "The equal angle lies between the two stated pairs of equal sides."
+        }
+      ],
+      "proofPractice": [
+        {
+          "id": "isosceles-proof",
+          "title": "Prove isosceles base angles equal",
+          "prompt": "In triangle ABC, AB = AC and D is the midpoint of BC. Prove ∠ABC = ∠BCA by comparing triangles ABD and ACD.",
+          "steps": [
+            {
+              "prompt": "What follows from D being the midpoint of BC?",
+              "choices": [
+                "BC = AD",
+                "BD = DC",
+                "AB = AD",
+                "∠BAD = ∠DAC by definition"
+              ],
+              "answer": 1,
+              "explanation": "A midpoint divides a segment into two equal parts."
+            },
+            {
+              "prompt": "Which statement supplies the third pair of equal sides?",
+              "choices": [
+                "AD = AD, a common side",
+                "AB = BC, a given",
+                "BD = AC, a midpoint property",
+                "AB = AD, because D is a midpoint"
+              ],
+              "answer": 0,
+              "explanation": "AD is the same segment in both triangles."
+            },
+            {
+              "prompt": "Which test establishes triangle ABD ≅ triangle ACD?",
+              "choices": [
+                "AAA",
+                "RHS without a right angle",
+                "Equal areas",
+                "SSS"
+              ],
+              "answer": 3,
+              "explanation": "AB=AC, BD=DC and AD=AD establish three equal corresponding sides."
+            },
+            {
+              "prompt": "Why are the base angles equal?",
+              "choices": [
+                "All quadrilaterals have parallel sides",
+                "They are vertically opposite",
+                "They are corresponding angles of congruent triangles",
+                "All triangles have equal angles"
+              ],
+              "answer": 2,
+              "explanation": "With A↔A, B↔C and D↔D, corresponding angles ∠ABC and ∠BCA are equal."
+            }
+          ]
         }
       ]
     },
@@ -819,6 +956,59 @@
           ],
           "answer": 1,
           "explanation": "Divide corresponding lengths: 9/3 = 3."
+        }
+      ],
+      "proofPractice": [
+        {
+          "id": "parallelogram-proof",
+          "title": "Prove opposite sides equal",
+          "prompt": "ABCD is a parallelogram. Draw diagonal AC and compare triangles BAC and DCA to prove AB = CD.",
+          "steps": [
+            {
+              "prompt": "Why is ∠BAC = ∠DCA?",
+              "choices": [
+                "BC = AD was given",
+                "Alternate angles, since AB ∥ CD",
+                "The diagonals are equal",
+                "All angles in a parallelogram are 90°"
+              ],
+              "answer": 1,
+              "explanation": "AC is a transversal of the parallel lines AB and CD."
+            },
+            {
+              "prompt": "Why is ∠BCA = ∠DAC?",
+              "choices": [
+                "Alternate angles, since BC ∥ AD",
+                "The opposite sides are already known equal",
+                "Triangle angle sum alone",
+                "Corresponding sides of unproved congruent triangles"
+              ],
+              "answer": 0,
+              "explanation": "AC is also a transversal of BC and AD."
+            },
+            {
+              "prompt": "Using the common side AC and those angle pairs, which test applies?",
+              "choices": [
+                "SSS using unproved side equalities",
+                "AAA only",
+                "RHS",
+                "ASA"
+              ],
+              "answer": 3,
+              "explanation": "The two equal angles enclose the shared side AC."
+            },
+            {
+              "prompt": "What justifies AB = CD?",
+              "choices": [
+                "All quadrilaterals have equal sides",
+                "Their lengths add to 180°",
+                "Corresponding sides of congruent triangles",
+                "The lines merely look equal"
+              ],
+              "answer": 2,
+              "explanation": "The established congruence matches AB with CD."
+            }
+          ]
         }
       ]
     }

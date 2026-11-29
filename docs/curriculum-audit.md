@@ -116,3 +116,10 @@ The graph and expression checks are additional practice and do not alter the exi
 - **14.1:** Added an interactive sine, cosine and tangent explorer for angles from 0° to 360°. It displays values at the selected angle, separates tangent's branches and marks its vertical asymptotes. Broader trig-equation and curve-drawing assessment remains open.
 
 These activities provide feedback but do not change the existing lesson-completion rules. The audit is **not complete**. Remaining items include broader independently assessed symbolic expressions and proofs, arbitrary graph and curve assessment, additional histogram and topic-specific practice, and a worked PAYG investigation using current official data.
+
+### Seventh remediation pass
+
+- **4.1–4.7:** Added four guided proof activities that automatically check individual choices for a parallel-lines converse, the triangle-angle sum, isosceles base angles and opposite sides of a parallelogram. Each step provides feedback and can be retried. These activities check the supplied proof sequence; they do not evaluate independently written proofs or all valid alternative proofs.
+- **15.1–15.3:** Added an assessed inverse-variation plotting exercise for \\(y=6/x\\), using three distinct integer-coordinate points selected by mouse or entered using the keyboard. The activity checks whether each point satisfies the relation; learners sketch the smooth curve separately, and the app does not assess that sketch.
+
+These activities are additional to existing practice and do not change lesson-completion rules. The audit is **not complete**. Broader independently assessed symbolic expressions and written proofs, arbitrary graph and curve assessment, further histogram and topic-specific practice, and a worked PAYG investigation using current official data remain open.

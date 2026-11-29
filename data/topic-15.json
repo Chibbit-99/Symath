@@ -236,6 +236,14 @@
           "c": 0,
           "explanation": "Both points must satisfy \\(y=2x\\). For example, (0,0) and (2,4)."
         }
+      ],
+      "curvePractice": [
+        {
+          "id": "inverse-six",
+          "prompt": "Plot three distinct integer-coordinate points on \\(y=6/x\\) for positive x. Then sketch a smooth curve through them on paper.",
+          "k": 6,
+          "explanation": "Each selected point must satisfy \\(xy=6\\). Integer points include (1,6), (2,3), (3,2) and (6,1)."
+        }
       ]
     }
   ],
