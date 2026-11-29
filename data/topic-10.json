@@ -118,7 +118,15 @@
       "details": [
         "Gross income is earned before deductions; net income remains after tax and other deductions. Pay may include fixed wages, overtime, piece rates or commission. When comparing goods, convert to a common unit price and consider any fixed fees as well.",
         "At $24 per hour for 10 hours plus $30 commission, gross income is $270. If deductions total $45, net income is $225. For a budget, group regular income and expenses over the same time period before calculating the balance."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Comparing discounts and extra charges",
+        "steps": [
+          "One store lists a $180 item at 15% off with $12 shipping. The discounted item is \\(180(0.85)=153\\), so the final cost is $165.",
+          "Another store charges $160 with free shipping. Compare the final costs, including fees, to see that the second store is cheaper by $5."
+        ]
+      },
+      "check": "A percentage discount applies to its stated base. Check whether other fees are included before applying a multiplier to the total."
     },
     {
       "id": "10-3-10-4-simple-and-compound-interest",
@@ -233,7 +241,15 @@
       "details": [
         "Simple interest is calculated on the original principal each period, giving a constant dollar increase. Compound interest is calculated on the current balance, so each period's interest can itself earn interest. The rate and number of periods must refer to the same unit of time.",
         "On $1000 at 10% annually for two years, simple interest is $200 and the final amount is $1200. Compounding annually gives \\(1000(1.1)^2=1210\\), so the interest is $210. Subtract the original principal when asked for interest alone."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Compounding monthly",
+        "steps": [
+          "Invest $2400 at a nominal annual rate of 6%, compounded monthly for 18 months. The rate per month is \\(0.06/12=0.005\\) and there are 18 compounding periods.",
+          "The final balance is \\(2400(1.005)^{18}\\), about $2625.43. Subtract $2400 to find the interest and round to cents at the end."
+        ]
+      },
+      "check": "The annual rate and the monthly period count cannot be plugged directly into the same formula. Convert both to the same time unit."
     },
     {
       "id": "10-5-10-6-financial-enrichment",
@@ -348,7 +364,15 @@
       "details": [
         "An average tax rate is the total tax paid divided by taxable income; a marginal rate applies to the next dollar in a particular tax bracket. A progressive tax system can therefore have an average rate lower than the highest marginal rate applied.",
         "Compounding more frequently does not mean multiplying by the annual rate each time: divide the annual rate by the number of periods. For $1 at 100% per year compounded twice, the amount is \\((1+1/2)^2=2.25\\); the limiting value approaches \\(e\\)."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Applying a simplified progressive tax",
+        "steps": [
+          "Suppose a tax schedule charges nothing on the first $10,000, then 20% on the next $20,000 and 30% on money above $30,000. For income of $40,000, split the money across those brackets.",
+          "Tax is \\(0+0.20(20000)+0.30(10000)=7000\\). The average rate is \\(7000/40000=17.5\\%\\), and the marginal rate is 30%."
+        ]
+      },
+      "check": "The highest bracket only applies to income in that bracket. Using 30% on the whole $40,000 would overstate the tax in this example."
     }
   ],
   "review": [

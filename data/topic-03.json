@@ -118,7 +118,15 @@
       "details": [
         "Distributing means multiplying every term in a bracket, including its sign. When two brackets are multiplied, each term in the first must multiply each term in the second. Only like terms, with matching variables and powers, can be combined.",
         "For example, \\(2(x-3)+3x=5x-6\\). In reverse, take out a common factor: \\(12x^2-8x=4x(3x-2)\\). Check a factorisation by expanding it back to the original expression."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Checking a factorisation by expansion",
+        "steps": [
+          "For \\(x^2-x-12\\), find two integers with product \\(-12\\) and sum \\(-1\\). They are \\(-4\\) and 3.",
+          "Write \\((x-4)(x+3)\\). Expanding gives \\(x^2+3x-4x-12=x^2-x-12\\), which checks both signs."
+        ]
+      },
+      "check": "When subtracting a whole bracket, distribute the minus sign to every term. For instance, \\(2x-(x-3)=x+3\\)."
     },
     {
       "id": "3-4-special-products-and-grouping",
@@ -233,7 +241,15 @@
       "details": [
         "A square of a binomial contains a middle term: it is not just the sum of the two squares. A difference of squares can be recognised by its two square terms separated by a minus sign. Grouping terms can reveal a common binomial factor.",
         "For a non-monic trinomial, split the middle term into two terms whose product is the product of the leading and constant coefficients. Thus \\(2x^2+7x+3=2x^2+6x+x+3=(2x+1)(x+3)\\). Expand to check."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Using a difference of squares",
+        "steps": [
+          "Rewrite \\(49-4x^2\\) as \\(7^2-(2x)^2\\), then apply \\(a^2-b^2=(a-b)(a+b)\\). This gives \\((7-2x)(7+2x)\\).",
+          "Expand the factors to check. The middle terms \\(14x\\) and \\(-14x\\) cancel, leaving the original expression."
+        ]
+      },
+      "check": "A sum of squares does not factor this way over the reals. Also, \\((a-b)^2\\) includes a middle term of \\(-2ab\\)."
     },
     {
       "id": "3-5-3-7-algebraic-fractions",
@@ -348,7 +364,15 @@
       "details": [
         "An algebraic fraction is undefined when its denominator is zero. Factor the numerator and denominator before cancelling common factors; cancellation is valid for factors, not for individual terms in a sum. Record all excluded values from the original denominator.",
         "To add fractions, use a common denominator: \\(x/2+x/3=3x/6+2x/6=5x/6\\). To divide, multiply by the reciprocal and note any additional values that would make the divisor zero. Substitute an allowed value as a check."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Cancelling with a restriction",
+        "steps": [
+          "Simplify \\(\\frac{x^2+x-6}{x^2-4}\\). The original denominator factors as \\((x-2)(x+2)\\), so exclude both 2 and \\(-2\\).",
+          "Factor the numerator as \\((x+3)(x-2)\\), then cancel the common factor to obtain \\(\\frac{x+3}{x+2}\\) on the original domain."
+        ]
+      },
+      "check": "The simplified expression has a value at \\(x=2\\), but the original expression is still undefined there."
     }
   ],
   "review": [

@@ -118,7 +118,15 @@
       "details": [
         "Standard deviation measures spread around the mean in the original units of the data. Calculate deviations from the mean, square them, average those squares and take a square root. Squaring makes positive and negative deviations contribute rather than cancel.",
         "For a population \\(2,4,6\\), the mean is 4 and the squared deviations sum to 8. Divide by 3 and take the square root: \\(\\sigma=\\sqrt{8/3}\\). A sample standard deviation uses \\(n-1\\) instead; choose the calculator setting appropriate to the data."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Comparing datasets with the same mean",
+        "steps": [
+          "Compare populations \\(2,4,6,8\\) and \\(4,5,5,6\\). Both have mean 5. The first set's squared deviations total 20, while the second set's total is 2.",
+          "The population standard deviations are \\(\\sqrt{20/4}=\\sqrt5\\) and \\(\\sqrt{2/4}=\\sqrt{0.5}\\). The second set is more tightly grouped around the shared mean."
+        ]
+      },
+      "check": "Compare like with like. Choose population or sample standard deviation to match the question, and avoid comparing measurements reported in different units."
     }
   ],
   "review": [

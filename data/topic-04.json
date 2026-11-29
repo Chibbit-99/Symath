@@ -119,7 +119,15 @@
         "A transversal crosses two lines. When the lines are parallel, corresponding angles occupy the same relative position and are equal; alternate angles lie on opposite sides of the transversal and are equal. Co-interior angles on the same side add to 180°.",
         "The converses can establish that lines are parallel: for example, an equal pair of corresponding angles is sufficient. Mark angle pairs on a sketch, use the known relationship, and state the geometric reason rather than simply giving a number."
       ],
-      "diagram": "parallel"
+      "diagram": "parallel",
+      "guidedExample": {
+        "title": "Explaining an angle chain",
+        "steps": [
+          "A transversal forms a \\(68^\\circ\\) angle with the upper of two parallel lines. The lower angle in the same relative position is also \\(68^\\circ\\), because it is corresponding.",
+          "Its adjacent angle along the lower line is \\(180^\\circ-68^\\circ=112^\\circ\\), since angles on a straight line are supplementary."
+        ]
+      },
+      "check": "A pair of angles that looks equal is not evidence by itself. Use the stated parallel lines, a known angle rule, or markings."
     },
     {
       "id": "4-3-triangles-and-quadrilaterals",
@@ -235,7 +243,15 @@
         "A line through a triangle vertex parallel to the opposite side shows that the three interior angles fit on a straight line. The exterior angle at a vertex is supplementary to the adjacent interior angle, so it equals the sum of the two remote interior angles.",
         "A diagonal divides a quadrilateral into two triangles, giving an interior total of 360°. For a triangle with angles \\(42^\\circ\\) and \\(68^\\circ\\), the last angle is \\(180^\\circ-110^\\circ=70^\\circ\\). Always include units and a reason."
       ],
-      "diagram": "triangle-angles"
+      "diagram": "triangle-angles",
+      "guidedExample": {
+        "title": "Using a triangle's exterior angle",
+        "steps": [
+          "A triangle's exterior angle is \\(124^\\circ\\) and one remote interior angle is \\(49^\\circ\\). The other remote interior angle is \\(124^\\circ-49^\\circ=75^\\circ\\).",
+          "The interior angle next to the exterior angle is \\(180^\\circ-124^\\circ=56^\\circ\\). Check that \\(49^\\circ+75^\\circ+56^\\circ=180^\\circ\\)."
+        ]
+      },
+      "check": "Remote angles are the two angles away from the exterior angle's vertex. The adjacent interior angle is supplementary to the exterior angle."
     },
     {
       "id": "4-4-4-6-congruence-and-proof",
@@ -351,7 +367,15 @@
         "Congruent shapes have matching lengths and angles; rotations, reflections and translations preserve both. In a congruence statement the vertex order identifies which sides and angles correspond, so write the matching vertices in the same order.",
         "For triangles, SSS uses three corresponding sides; SAS uses two sides and their included angle; ASA/AAS uses two angles and a corresponding side; RHS applies to right triangles with equal hypotenuse and one corresponding side. AAA shows similarity but not necessarily congruence."
       ],
-      "diagram": "congruence"
+      "diagram": "congruence",
+      "guidedExample": {
+        "title": "Writing a short congruence proof",
+        "steps": [
+          "Suppose \\(AB=DE\\), \\(AC=DF\\) and \\(\\angle BAC=\\angle EDF\\). The stated angle is between the two stated sides in each triangle, so the SAS test applies.",
+          "Write \\(\\triangle ABC\\cong\\triangle DEF\\). The order makes it clear that \\(A\\) matches \\(D\\), \\(B\\) matches \\(E\\), and \\(C\\) matches \\(F\\). In particular, \\(BC=EF\\)."
+        ]
+      },
+      "check": "Two sides and an angle opposite one of those sides generally leave an ambiguity. For SAS the angle must be included."
     },
     {
       "id": "4-7-polygons-and-reasoning",
@@ -467,7 +491,15 @@
         "Draw diagonals from one vertex of a convex polygon to divide it into \\(n-2\\) triangles. Their interior sums give \\((n-2)180^\\circ\\). One exterior angle at each vertex adds to a full turn, 360°, regardless of the number of sides.",
         "For a regular hexagon, the interior sum is 720°, so each interior angle is 120° and each exterior angle is 60°. A property of a special quadrilateral should follow from its definition or a previously established theorem."
       ],
-      "diagram": "polygon"
+      "diagram": "polygon",
+      "guidedExample": {
+        "title": "Finding the number of polygon sides",
+        "steps": [
+          "A regular polygon has an exterior angle of \\(24^\\circ\\). A full circuit turns through \\(360^\\circ\\), so the number of equal turns is \\(360/24=15\\).",
+          "Each interior angle is \\(180^\\circ-24^\\circ=156^\\circ\\). Check the sum using \\(15(156^\\circ)=(15-2)180^\\circ=2340^\\circ\\)."
+        ]
+      },
+      "check": "In an irregular polygon the exterior angles still total \\(360^\\circ\\), but a single exterior angle no longer determines the number of sides."
     }
   ],
   "review": [

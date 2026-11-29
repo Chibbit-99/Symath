@@ -118,7 +118,15 @@
       "details": [
         "Index laws describe repeated multiplication. The same-base rule for multiplication adds exponents, while division subtracts them. A zero or negative exponent introduces a reciprocal and therefore requires a non-zero base where division is involved.",
         "A root is the inverse of a power: \\(a^{1/n}=\\sqrt[n]{a}\\) where the expression is real. For example, \\(27^{2/3}=(\\sqrt[3]{27})^2=9\\). Beware that \\((a+b)^2\\) does not equal \\(a^2+b^2\\)."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Combining negative and fractional powers",
+        "steps": [
+          "Evaluate \\(16^{-3/4}\\). First take the fourth root, \\(\\sqrt[4]{16}=2\\), then raise it to the third power, giving 8.",
+          "The negative sign on the exponent means take the reciprocal, so \\(16^{-3/4}=1/8\\). In algebra, \\(x^5/x^7=x^{-2}=1/x^2\\) for \\(x\\ne0\\)."
+        ]
+      },
+      "check": "A negative exponent does not change the sign of a positive base. It changes a power to its reciprocal."
     },
     {
       "id": "5-3-rational-and-irrational-numbers",
@@ -233,7 +241,15 @@
       "details": [
         "A rational number can be written as a ratio of integers with non-zero denominator; terminating and recurring decimals are rational. An irrational decimal neither terminates nor repeats. Together these form the real numbers, which can be placed on a number line.",
         "The square-root symbol denotes the principal non-negative root: \\(\\sqrt9=3\\), although both 3 and −3 solve \\(x^2=9\\). A negative number has no real square root. Approximate a surd when needed, but retain its exact form in intermediate calculations."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Turning a recurring decimal into a fraction",
+        "steps": [
+          "Let \\(x=0.272727\\ldots\\). The repeating block has two digits, so \\(100x=27.272727\\ldots\\).",
+          "Subtract the original decimal to cancel the repeated tail. This gives \\(99x=27\\), so \\(x=27/99=3/11\\). Divide 3 by 11 to check the repetition."
+        ]
+      },
+      "check": "A calculator displays only a finite approximation. Seeing a short sequence on screen does not prove the exact number has a terminating or repeating decimal."
     },
     {
       "id": "5-4-5-6-surd-operations-and-extensions",
@@ -348,7 +364,15 @@
       "details": [
         "Extract square factors to simplify, then add only like surds. For instance, \\(\\sqrt{18}=3\\sqrt2\\), so \\(\\sqrt{18}+\\sqrt2=4\\sqrt2\\). Roots do not distribute over addition: \\(\\sqrt{a+b}\\) is generally not \\(\\sqrt a+\\sqrt b\\).",
         "To rationalise \\(1/\\sqrt3\\), multiply numerator and denominator by \\(\\sqrt3\\), giving \\(\\sqrt3/3\\). For a denominator with two terms, its conjugate can produce a difference of squares. Simple exponent equations may be solved by rewriting both sides with a common base."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Rationalising a two-term denominator",
+        "steps": [
+          "Simplify \\(1/(2+\\sqrt3)\\). Multiply both numerator and denominator by the conjugate \\(2-\\sqrt3\\); their quotient is unchanged.",
+          "The denominator becomes \\(2^2-(\\sqrt3)^2=1\\), so the exact result is \\(2-\\sqrt3\\). Multiplying by the original denominator checks the result."
+        ]
+      },
+      "check": "To add surds, simplify them first. You can combine \\(2\\sqrt3\\) and \\(5\\sqrt3\\), but \\(\\sqrt2+\\sqrt3\\) stays as written."
     }
   ],
   "review": [
