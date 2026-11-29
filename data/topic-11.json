@@ -114,7 +114,11 @@
           "explanation": "Adding gives \\(2x=44\\), hence \\(x=22\\)."
         }
       ],
-      "formula": "\\(\\begin{cases}x+y=7\\\\x-y=1\\end{cases}\\quad\\Longrightarrow\\quad (x,y)=(4,3)\\)"
+      "formula": "\\(\\begin{cases}x+y=7\\\\x-y=1\\end{cases}\\quad\\Longrightarrow\\quad (x,y)=(4,3)\\)",
+      "details": [
+        "A solution is an ordered pair satisfying both equations at once. Graphically it is their intersection. Substitution is convenient when one variable is already isolated; elimination is convenient when coefficients can be made equal and opposite.",
+        "For \\(x+y=9\\) and \\(x-y=3\\), adding gives \\(2x=12\\), so \\(x=6\\) and \\(y=3\\). Check both equations. Parallel distinct lines have no common solution; coincident lines represent infinitely many solutions."
+      ]
     }
   ],
   "review": [

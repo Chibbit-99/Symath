@@ -114,7 +114,11 @@
           "explanation": "The sum is \\(69\\); divide by 3 to obtain \\(23\\)."
         }
       ],
-      "formula": "\\(\\bar x=\\frac{\\sum x_i}{n},\\quad\\text{range}=\\max-\\min\\)"
+      "formula": "\\(\\bar x=\\frac{\\sum x_i}{n},\\quad\\text{range}=\\max-\\min\\)",
+      "details": [
+        "Sort the data before finding the median. For an even count, average the two middle values. The mean uses every observation and is sensitive to extremes; the median is often more representative when an outlier pulls the mean away from the main cluster.",
+        "Describe a distribution using centre, spread, shape, clusters and outliers, not a single statistic alone. A census measures the whole population; a sample is a subset. A biased sample can lead to misleading conclusions even when its arithmetic is correct."
+      ]
     },
     {
       "id": "6-4-6-5-quartiles-and-box-plots",
@@ -225,7 +229,11 @@
           "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=63-21=42\\)."
         }
       ],
-      "formula": "\\(\\mathrm{IQR}=Q_3-Q_1\\)"
+      "formula": "\\(\\mathrm{IQR}=Q_3-Q_1\\)",
+      "details": [
+        "A five-number summary records minimum, lower quartile, median, upper quartile and maximum. The box spans the middle half of the data, with a line at the median. Whiskers depend on the stated plotting convention, especially when outliers are shown separately.",
+        "Compare box plots using a common scale: describe typical values using medians and spread using interquartile ranges. The IQR ignores the most extreme quarters, whereas the range depends on the two extremes. Different quartile conventions can yield different results for small sets."
+      ]
     }
   ],
   "review": [

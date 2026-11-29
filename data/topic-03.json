@@ -114,7 +114,11 @@
           "explanation": "Divide the constant by \\(21\\): \\(k=22\\)."
         }
       ],
-      "formula": "\\(a(b+c)=ab+ac\\)"
+      "formula": "\\(a(b+c)=ab+ac\\)",
+      "details": [
+        "Distributing means multiplying every term in a bracket, including its sign. When two brackets are multiplied, each term in the first must multiply each term in the second. Only like terms, with matching variables and powers, can be combined.",
+        "For example, \\(2(x-3)+3x=5x-6\\). In reverse, take out a common factor: \\(12x^2-8x=4x(3x-2)\\). Check a factorisation by expanding it back to the original expression."
+      ]
     },
     {
       "id": "3-4-special-products-and-grouping",
@@ -225,7 +229,11 @@
           "explanation": "\\((x+21)^2=x^2+42x+441\\)."
         }
       ],
-      "formula": "\\((a+b)^2=a^2+2ab+b^2\\)"
+      "formula": "\\((a+b)^2=a^2+2ab+b^2\\)",
+      "details": [
+        "A square of a binomial contains a middle term: it is not just the sum of the two squares. A difference of squares can be recognised by its two square terms separated by a minus sign. Grouping terms can reveal a common binomial factor.",
+        "For a non-monic trinomial, split the middle term into two terms whose product is the product of the leading and constant coefficients. Thus \\(2x^2+7x+3=2x^2+6x+x+3=(2x+1)(x+3)\\). Expand to check."
+      ]
     },
     {
       "id": "3-5-3-7-algebraic-fractions",
@@ -336,7 +344,11 @@
           "explanation": "The denominator is zero at \\(x=21\\), which is excluded."
         }
       ],
-      "formula": "\\(\\frac ab+\\frac cd=\\frac{ad+bc}{bd}\\)"
+      "formula": "\\(\\frac ab+\\frac cd=\\frac{ad+bc}{bd}\\)",
+      "details": [
+        "An algebraic fraction is undefined when its denominator is zero. Factor the numerator and denominator before cancelling common factors; cancellation is valid for factors, not for individual terms in a sum. Record all excluded values from the original denominator.",
+        "To add fractions, use a common denominator: \\(x/2+x/3=3x/6+2x/6=5x/6\\). To divide, multiply by the reciprocal and note any additional values that would make the divisor zero. Substitute an allowed value as a check."
+      ]
     }
   ],
   "review": [

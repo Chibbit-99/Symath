@@ -114,7 +114,11 @@
           "explanation": "The constant is \\(k=21\\), so \\(y=5k=105\\)."
         }
       ],
-      "formula": "\\(y=kx,\\qquad y=\\frac{k}{x}\\)"
+      "formula": "\\(y=kx,\\qquad y=\\frac{k}{x}\\)",
+      "details": [
+        "For direct variation, the ratio \\(y/x\\) remains constant for non-zero \\(x\\), and the graph is a straight line through the origin. For inverse variation, the product \\(xy\\) remains constant, and the graph is a curve with excluded zero input.",
+        "If \\(y=15\\) when \\(x=3\\) in direct variation, \\(k=5\\) and \\(y=5x\\). If the same values instead describe inverse variation, \\(k=45\\) and \\(y=45/x\\). Use another known pair to decide which relationship fits."
+      ]
     }
   ],
   "review": [
