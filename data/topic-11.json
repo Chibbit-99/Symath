@@ -164,12 +164,135 @@
         {
           "title": "Graph two simultaneous equations",
           "prompt": "Graph \\(y=x+1\\) and \\(y=-x+5\\) on the same axes. Label their intersection, then solve the system by substitution to verify it.",
-          "solution": "Both lines meet at (2,3). Substitution gives \\(x+1=-x+5\\), so x = 2 and y = 3. A correct graph uses a consistent scale and shows both equations through the intersection."
+          "solution": "Both lines meet at (2,3). Substitution gives \\(x+1=-x+5\\), so x = 2 and y = 3. A correct graph uses a consistent scale and shows both equations through the intersection.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Where do y=x+1 and y=−x+5 intersect?",
+            "choices": [
+              "(0,1)",
+              "(5,0)",
+              "(2,3)",
+              "(3,2)"
+            ],
+            "answer": 2,
+            "explanation": "Both expressions equal 3 when x=2."
+          }
         },
         {
           "title": "No solution or infinitely many",
           "prompt": "Classify \\(y=2x+1\\) with \\(y=2x-3\\), then classify \\(y=2x+1\\) with \\(2y=4x+2\\). Explain using graphs.",
-          "solution": "The first pair has equal gradients but different intercepts, so the parallel lines have no intersection. The second pair simplifies to the same equation, so the lines coincide and every point on the line is a solution."
+          "solution": "The first pair has equal gradients but different intercepts, so the parallel lines have no intersection. The second pair simplifies to the same equation, so the lines coincide and every point on the line is a solution.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "Two lines have the same gradient and different intercepts. How many simultaneous solutions do they have?",
+            "choices": [
+              "Infinitely many",
+              "None",
+              "One",
+              "Two"
+            ],
+            "answer": 1,
+            "explanation": "Distinct parallel lines do not intersect."
+          }
+        },
+        {
+          "title": "Solve by substitution and check",
+          "prompt": "Solve \\(y=2x+1\\) and \\(x+y=10\\) by substitution. Verify your solution in both equations and describe it on a graph.",
+          "solution": "Substitute to get \\(x+2x+1=10\\), so x=3 and y=7. Both equations hold at (3,7), the intersection of the two lines.",
+          "check": {
+            "id": "activity-03",
+            "prompt": "Solve y=2x+1 and x+y=10. What is the ordered pair?",
+            "choices": [
+              "(3,7)",
+              "(7,3)",
+              "(2,5)",
+              "(4,6)"
+            ],
+            "answer": 0,
+            "explanation": "Substitution gives x=3 and then y=7."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Where do y=2x+1 and x+y=10 intersect?",
+          "choices": [
+            "(2,5)",
+            "(4,6)",
+            "(3,7)",
+            "(7,3)"
+          ],
+          "answer": 2,
+          "explanation": "Substitution gives 3x+1=10, so x=3 and y=7."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "What do distinct parallel lines represent in simultaneous equations?",
+          "choices": [
+            "Exactly two solutions",
+            "No solution",
+            "One solution",
+            "Infinitely many solutions"
+          ],
+          "answer": 1,
+          "explanation": "Distinct parallel lines do not intersect."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Solve x+y=9 and x−y=3. What is x?",
+          "choices": [
+            "6",
+            "3",
+            "9",
+            "12"
+          ],
+          "answer": 0,
+          "explanation": "Adding the equations gives 2x=12."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "What do coincident lines represent?",
+          "choices": [
+            "No solutions",
+            "One solution",
+            "Two solutions",
+            "Infinitely many solutions"
+          ],
+          "answer": 3,
+          "explanation": "Every point on the shared line satisfies both equations."
+        }
+      ],
+      "graphPractice": [
+        {
+          "id": "simultaneous-line",
+          "prompt": "Plot \\(y=x+1\\). The line \\(y=-x+5\\) intersects it at (2,3).",
+          "a": -1,
+          "b": 1,
+          "c": 1,
+          "explanation": "Choose two points satisfying \\(y=x+1\\), such as (0,1) and (2,3)."
+        }
+      ],
+      "structuredPractice": [
+        {
+          "id": "substitution-pair",
+          "prompt": "Solve \\(y=2x+1\\) and \\(x+y=10\\). Enter the ordered pair \\((x,y)\\).",
+          "kind": "pair",
+          "answers": [
+            "3",
+            "7"
+          ],
+          "explanation": "Substitution gives \\(3x+1=10\\), so \\(x=3\\) and \\(y=7\\)."
+        },
+        {
+          "id": "elimination-pair",
+          "prompt": "Solve \\(x+y=9\\) and \\(x-y=3\\). Enter the ordered pair \\((x,y)\\).",
+          "kind": "pair",
+          "answers": [
+            "6",
+            "3"
+          ],
+          "explanation": "Adding gives \\(2x=12\\); substituting yields \\(y=3\\)."
         }
       ]
     }

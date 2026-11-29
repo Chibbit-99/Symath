@@ -158,6 +158,75 @@
             "explanation": "A high-value or right-hand tail is positive skew."
           }
         }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Find the median of 2, 3, 4, 5, 26.",
+          "choices": [
+            "3",
+            "4",
+            "8",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "The middle of the five ordered values is 4."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "What is the mean of 2, 3, 4, 5, 26?",
+          "choices": [
+            "8",
+            "4",
+            "6",
+            "10"
+          ],
+          "answer": 0,
+          "explanation": "The sum is 40 and there are five values."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Which statistic is most resistant to an extreme outlier?",
+          "choices": [
+            "Mean",
+            "Range",
+            "Sum",
+            "Median"
+          ],
+          "answer": 3,
+          "explanation": "The median depends on ordered positions rather than the size of an extreme value."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "A distribution has a long tail to the right. How is it described?",
+          "choices": [
+            "Always symmetric",
+            "Uniform",
+            "Positively skewed",
+            "Negatively skewed"
+          ],
+          "answer": 2,
+          "explanation": "A longer tail toward higher values is positive or right skew."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Explain a sampling limitation",
+          "prompt": "A school surveys only students in its chess club about their favourite lunchtime activity and uses the result to describe the whole school. Explain one limitation and suggest a better sampling method.",
+          "solution": "Chess-club members may have preferences different from other students, so the sample is likely biased. Randomly select students across relevant year groups or classes and report how many respond.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Why may a survey only of chess-club members misrepresent the whole school?",
+            "choices": [
+              "Chess preferences determine all students' preferences",
+              "The sample may be biased",
+              "A sample always equals the population",
+              "It guarantees every student responds"
+            ],
+            "answer": 1,
+            "explanation": "Club membership can be associated with preferences, so the sample may not be representative."
+          }
+        }
       ]
     },
     {
@@ -313,18 +382,177 @@
             "explanation": "The two middle observations are 4 and 5."
           },
           "diagram": "box-plot"
+        },
+        {
+          "title": "Reading a histogram of integer values",
+          "text": "The histogram below shows eight observations. Each bar is one unit wide and contains exactly the integer shown at its centre: 1, 2, 3 or 4. Each value occurs twice. Order the observations before finding the median and quartiles. For continuous grouped intervals, exact quartiles generally cannot be recovered from bar counts alone.",
+          "diagram": "integer-histogram",
+          "question": {
+            "prompt": "Using the median-of-halves convention, what is Q1 for the data shown?",
+            "choices": [
+              "1.5",
+              "2.5",
+              "3.5",
+              "1"
+            ],
+            "answer": 0,
+            "explanation": "The lower half is 1,1,2,2, so its median is (1+2)/2=1.5."
+          }
         }
       ],
       "activities": [
         {
           "title": "Draw and compare box plots",
           "prompt": "Using median-of-halves quartiles, draw parallel box plots on one scale for A = 1,2,3,4,5,6,7,8 and B = 2,3,4,4,4,5,6,7. Compare centres and IQRs.",
-          "solution": "A has five-number summary (1,2.5,4.5,6.5,8), IQR 4. B has (2,3.5,4,5.5,7), IQR 2. Draw a box between each Q1 and Q3 with a median line and whiskers to its endpoints. A has a slightly higher median and a wider middle half."
+          "solution": "A has five-number summary (1,2.5,4.5,6.5,8), IQR 4. B has (2,3.5,4,5.5,7), IQR 2. Draw a box between each Q1 and Q3 with a median line and whiskers to its endpoints. A has a slightly higher median and a wider middle half.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "For A, Q1=2.5 and Q3=6.5. What is the IQR?",
+            "choices": [
+              "4",
+              "9",
+              "2.5",
+              "6.5"
+            ],
+            "answer": 0,
+            "explanation": "The interquartile range is Q3−Q1=4."
+          }
         },
         {
           "title": "Read a frequency display",
           "prompt": "A dot plot has values 1, 2, 3 and 4 with frequencies 2, 2, 2 and 2 respectively. Use the median-of-halves convention to find the five-number summary and IQR.",
-          "solution": "The ordered data are 1,1,2,2,3,3,4,4. The summary is (1,1.5,2.5,3.5,4), and the IQR is 2. Plot the box from 1.5 to 3.5, with median line 2.5."
+          "solution": "The ordered data are 1,1,2,2,3,3,4,4. The summary is (1,1.5,2.5,3.5,4), and the IQR is 2. Plot the box from 1.5 to 3.5, with median line 2.5.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "For 1,1,2,2,3,3,4,4, what is the median?",
+            "choices": [
+              "2",
+              "3",
+              "1.5",
+              "2.5"
+            ],
+            "answer": 3,
+            "explanation": "Average the fourth and fifth observations: (2+3)/2."
+          }
+        },
+        {
+          "title": "Read quartiles from a frequency table",
+          "prompt": "The values 1, 2, 3 and 4 occur with frequencies 2, 2, 2 and 2. Using the median-of-halves convention, find the five-number summary and IQR.",
+          "solution": "The ordered values are 1,1,2,2,3,3,4,4. The five-number summary is (1,1.5,2.5,3.5,4), giving IQR 3.5−1.5=2.",
+          "check": {
+            "id": "activity-03",
+            "prompt": "For 1,1,2,2,3,3,4,4 using median-of-halves quartiles, what is Q1?",
+            "choices": [
+              "3.5",
+              "1",
+              "1.5",
+              "2.5"
+            ],
+            "answer": 2,
+            "explanation": "The lower half is 1,1,2,2 and its middle pair averages to 1.5."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "If Q1=3 and Q3=11, what is the interquartile range?",
+          "choices": [
+            "8",
+            "14",
+            "3",
+            "11"
+          ],
+          "answer": 0,
+          "explanation": "IQR = Q3−Q1 = 11−3."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Which part of a box plot shows the middle half of the data?",
+          "choices": [
+            "The full range",
+            "The median line alone",
+            "Only the upper whisker",
+            "The box between Q1 and Q3"
+          ],
+          "answer": 3,
+          "explanation": "The quartiles bound the middle 50% of observations."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Compare A with Q1=2 and Q3=8 against B with Q1=4 and Q3=7. Which has the greater IQR?",
+          "choices": [
+            "They are equal",
+            "The medians are required",
+            "A",
+            "B"
+          ],
+          "answer": 2,
+          "explanation": "A has IQR 6 while B has IQR 3."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Using median-of-halves quartiles, find the median of 1,2,3,4,5,6,7,8.",
+          "choices": [
+            "3.5",
+            "4.5",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "For eight observations the median is the average of the fourth and fifth values."
+        },
+        {
+          "id": "mixed-05",
+          "prompt": "What is the median for 1,1,2,2,3,3,4,4?",
+          "choices": [
+            "2",
+            "3",
+            "1.5",
+            "2.5"
+          ],
+          "answer": 3,
+          "explanation": "Average the fourth and fifth values, 2 and 3."
+        },
+        {
+          "id": "mixed-06",
+          "prompt": "What is Q3 for 1,1,2,2,3,3,4,4 using median-of-halves?",
+          "choices": [
+            "4",
+            "3",
+            "3.5",
+            "2.5"
+          ],
+          "answer": 2,
+          "explanation": "The upper half is 3,3,4,4, whose middle values average to 3.5."
+        },
+        {
+          "id": "mixed-07",
+          "prompt": "What is the IQR for Q1=1.5 and Q3=3.5?",
+          "choices": [
+            "3.5",
+            "2",
+            "5",
+            "1.5"
+          ],
+          "answer": 1,
+          "explanation": "Subtract Q1 from Q3: 3.5−1.5=2."
+        }
+      ],
+      "boxPractice": [
+        {
+          "id": "eight-integers",
+          "prompt": "Use the median-of-halves convention for \\(1,2,3,4,5,6,7,8\\). Enter the five-number summary to construct the box plot.",
+          "min": 0,
+          "max": 10,
+          "answer": [
+            1,
+            2.5,
+            4.5,
+            6.5,
+            8
+          ],
+          "explanation": "The two halves are 1,2,3,4 and 5,6,7,8, so \\(Q_1=2.5\\), median \\(=4.5\\) and \\(Q_3=6.5\\)."
         }
       ]
     }

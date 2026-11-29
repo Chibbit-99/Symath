@@ -148,7 +148,90 @@
         {
           "title": "Factor and check",
           "prompt": "Factor \\(6x^2+11x+3\\), and expand your factors to check the middle term.",
-          "solution": "Split 11x into 9x + 2x: \\(6x^2+9x+2x+3=3x(2x+3)+(2x+3)=(3x+1)(2x+3)\\). Expanding gives \\(6x^2+9x+2x+3\\), as required."
+          "solution": "Split 11x into 9x + 2x: \\(6x^2+9x+2x+3=3x(2x+3)+(2x+3)=(3x+1)(2x+3)\\). Expanding gives \\(6x^2+9x+2x+3\\), as required.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Which factorisation equals 6x²+11x+3?",
+            "choices": [
+              "(6x+1)(x+3)",
+              "(3x+3)(2x+1)",
+              "(3x+1)(2x+3)",
+              "(3x−1)(2x−3)"
+            ],
+            "answer": 2,
+            "explanation": "Expanding the correct factors gives 6x²+9x+2x+3."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Expand (x+2)(x−3).",
+          "choices": [
+            "x²−5x−6",
+            "x²−6",
+            "x²−x−6",
+            "x²+x−6"
+          ],
+          "answer": 2,
+          "explanation": "Multiply each pair of terms, then collect −3x+2x = −x."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Factor 6x²+9x.",
+          "choices": [
+            "x(6x+9x)",
+            "3x(2x+3)",
+            "3(2x²+3)",
+            "6x(x+9)"
+          ],
+          "answer": 1,
+          "explanation": "The highest common factor is 3x."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Factor x²−x−12.",
+          "choices": [
+            "(x−4)(x+3)",
+            "(x+4)(x−3)",
+            "(x−6)(x+2)",
+            "(x−4)(x−3)"
+          ],
+          "answer": 0,
+          "explanation": "The two numbers must multiply to −12 and add to −1."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Simplify 2(x−3)+3x.",
+          "choices": [
+            "5x−3",
+            "5x+6",
+            "x−6",
+            "5x−6"
+          ],
+          "answer": 3,
+          "explanation": "Distribute 2 to both bracket terms, then combine 2x and 3x."
+        }
+      ],
+      "algebraPractice": [
+        {
+          "id": "expand",
+          "prompt": "Expand and simplify \\((x+2)(x+3)\\).",
+          "coefficients": [
+            6,
+            5,
+            1
+          ],
+          "explanation": "\\((x+2)(x+3)=x^2+5x+6\\). Equivalent forms are accepted."
+        },
+        {
+          "id": "factor",
+          "prompt": "Write an expression equivalent to \\(6x+12\\). Try using a common factor.",
+          "coefficients": [
+            12,
+            6
+          ],
+          "explanation": "One factorised form is \\(6(x+2)\\)."
         }
       ]
     },
@@ -310,7 +393,81 @@
         {
           "title": "Prove a special product",
           "prompt": "Expand \\((a-b)^2\\) term by term. Then factor \\(x^3+27\\) and expand the result to verify it.",
-          "solution": "\\((a-b)(a-b)=a^2-ab-ab+b^2=a^2-2ab+b^2\\). Also \\(x^3+27=(x+3)(x^2-3x+9)\\); the mixed terms cancel on expansion."
+          "solution": "\\((a-b)(a-b)=a^2-ab-ab+b^2=a^2-2ab+b^2\\). Also \\(x^3+27=(x+3)(x^2-3x+9)\\); the mixed terms cancel on expansion.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "What is (a−b)²?",
+            "choices": [
+              "a²−ab+b²",
+              "a²−2ab+b²",
+              "a²−b²",
+              "a²+2ab+b²"
+            ],
+            "answer": 1,
+            "explanation": "Multiply both terms in each bracket and collect the two −ab terms."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Expand (x−4)².",
+          "choices": [
+            "x²+8x+16",
+            "x²−8x+16",
+            "x²−16",
+            "x²−4x+16"
+          ],
+          "answer": 1,
+          "explanation": "Use a²−2ab+b² with a=x and b=4."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Factor x²−25.",
+          "choices": [
+            "(x−5)(x+5)",
+            "(x−5)²",
+            "(x+5)²",
+            "(x−25)(x+1)"
+          ],
+          "answer": 0,
+          "explanation": "This is the difference of squares x²−5²."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Factor ax+ay+bx+by.",
+          "choices": [
+            "(a−b)(x+y)",
+            "(a+b)(x−y)",
+            "ab(x+y)",
+            "(a+b)(x+y)"
+          ],
+          "answer": 3,
+          "explanation": "Group as a(x+y)+b(x+y), then factor the common binomial."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Factor x³+8.",
+          "choices": [
+            "(x+2)(x²+2x+4)",
+            "(x+2)³",
+            "(x+2)(x²−2x+4)",
+            "(x−2)(x²+2x+4)"
+          ],
+          "answer": 2,
+          "explanation": "Use a³+b³=(a+b)(a²−ab+b²), with a=x and b=2."
+        }
+      ],
+      "algebraPractice": [
+        {
+          "id": "square",
+          "prompt": "Expand \\((x-4)^2\\).",
+          "coefficients": [
+            16,
+            -8,
+            1
+          ],
+          "explanation": "\\((x-4)^2=x^2-8x+16\\)."
         }
       ]
     },
@@ -472,7 +629,80 @@
         {
           "title": "Work with algebraic fractions",
           "prompt": "Simplify \\(\\frac{x+2}{3}+\\frac{x-1}{2}\\), showing the common denominator. State any restrictions if you then divide by x.",
-          "solution": "The common denominator is 6: \\(\\frac{2x+4+3x-3}{6}=\\frac{5x+1}{6}\\). Dividing by x gives \\(\\frac{5x+1}{6x}\\), with x ≠ 0."
+          "solution": "The common denominator is 6: \\(\\frac{2x+4+3x-3}{6}=\\frac{5x+1}{6}\\). Dividing by x gives \\(\\frac{5x+1}{6x}\\), with x ≠ 0.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "What is (x+2)/3 + (x−1)/2?",
+            "choices": [
+              "(5x+1)/6",
+              "(5x−1)/6",
+              "(x+1)/5",
+              "(x+5)/6"
+            ],
+            "answer": 0,
+            "explanation": "With denominator 6 the numerator is 2x+4+3x−3 = 5x+1."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Simplify (x+1)/2 + (x−1)/3.",
+          "choices": [
+            "(5x+1)/6",
+            "(5x−1)/6",
+            "(x+2)/5",
+            "(x+1)/6"
+          ],
+          "answer": 0,
+          "explanation": "Use denominator 6: (3x+3+2x−2)/6."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Simplify (3x²/4) × (8/9x), where x ≠ 0.",
+          "choices": [
+            "2x²/3",
+            "3x/2",
+            "2/3",
+            "2x/3"
+          ],
+          "answer": 3,
+          "explanation": "Cancel the numerical factors and one factor of x."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Simplify (x²−9)/(x−3), retaining its restriction.",
+          "choices": [
+            "x−3, x≠−3",
+            "x²+3, x≠3",
+            "x+3, x≠3",
+            "x+3 for every x"
+          ],
+          "answer": 2,
+          "explanation": "Factor the numerator and retain the restriction from the original denominator."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Simplify (x/2) ÷ (x/3), where x ≠ 0.",
+          "choices": [
+            "3x/2",
+            "3/2",
+            "2/3",
+            "x/6"
+          ],
+          "answer": 1,
+          "explanation": "Multiply x/2 by the reciprocal 3/x and cancel x."
+        }
+      ],
+      "algebraPractice": [
+        {
+          "id": "fractions",
+          "prompt": "Simplify \\(x/2+x/3\\).",
+          "coefficients": [
+            0,
+            0.8333333333333334
+          ],
+          "explanation": "A common denominator gives \\(3x/6+2x/6=5x/6\\)."
         }
       ]
     }

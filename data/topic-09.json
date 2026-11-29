@@ -149,7 +149,98 @@
         {
           "title": "Coordinate geometry of a quadrilateral",
           "prompt": "For A(0,0), B(4,0), C(5,3), D(1,3), find the gradients of opposite sides and decide whether ABCD is a parallelogram.",
-          "solution": "AB and CD both have gradient 0. BC and AD both have gradient 3. Both pairs of opposite sides are parallel, so ABCD is a parallelogram."
+          "solution": "AB and CD both have gradient 0. BC and AD both have gradient 3. Both pairs of opposite sides are parallel, so ABCD is a parallelogram.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "ABCD has opposite-side gradients AB=CD=0 and AD=BC=3. What type of quadrilateral is it?",
+            "choices": [
+              "Parallelogram",
+              "A quadrilateral with no parallel sides",
+              "Necessarily a square",
+              "Necessarily a rhombus"
+            ],
+            "answer": 0,
+            "explanation": "Both pairs of opposite sides are parallel."
+          }
+        },
+        {
+          "title": "Use coordinates to classify a shape",
+          "prompt": "For A(0,0), B(4,0), C(5,3) and D(1,3), calculate gradients of opposite sides and explain whether ABCD is a parallelogram.",
+          "solution": "AB and DC both have gradient 0. AD and BC both have gradient 3. Both pairs of opposite sides are parallel, so ABCD is a parallelogram.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "For A(0,0), B(4,0), C(5,3), D(1,3), what is the gradient of BC?",
+            "choices": [
+              "0",
+              "1/3",
+              "−3",
+              "3"
+            ],
+            "answer": 3,
+            "explanation": "The rise is 3 and the run is 1."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Find the midpoint of (1,2) and (5,5).",
+          "choices": [
+            "(3, 3.5)",
+            "(4, 3)",
+            "(2, 7)",
+            "(3, 7)"
+          ],
+          "answer": 0,
+          "explanation": "Average each coordinate: ((1+5)/2,(2+5)/2)."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Find the gradient from (−2,5) to (4,2).",
+          "choices": [
+            "1/2",
+            "−2",
+            "2",
+            "−1/2"
+          ],
+          "answer": 3,
+          "explanation": "The rise is −3 and the run is 6, so the gradient is −3/6."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Find the distance from (0,0) to (6,8).",
+          "choices": [
+            "2",
+            "100",
+            "10",
+            "14"
+          ],
+          "answer": 2,
+          "explanation": "Pythagoras gives √(6²+8²)=10."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "What is the gradient of a vertical line?",
+          "choices": [
+            "Always negative",
+            "Undefined",
+            "0",
+            "1"
+          ],
+          "answer": 1,
+          "explanation": "A vertical line has zero run, so its gradient involves division by zero."
+        }
+      ],
+      "structuredPractice": [
+        {
+          "id": "midpoint-pair",
+          "prompt": "Find the midpoint of \\((1,2)\\) and \\((5,5)\\). Enter its coordinates.",
+          "kind": "pair",
+          "answers": [
+            "3",
+            "7/2"
+          ],
+          "explanation": "Average the x and y coordinates separately: \\((3,7/2)\\)."
         }
       ]
     },
@@ -312,7 +403,104 @@
         {
           "title": "Draw a straight-line graph",
           "prompt": "Make a value table and graph \\(y=-2x+4\\). Mark both intercepts and describe how the graph changes if the gradient becomes −1 while the intercept remains 4.",
-          "solution": "Points include (0,4), (1,2), (2,0). The intercepts are (0,4) and (2,0). The line y = −x + 4 keeps the vertical intercept but slopes downward less steeply, with x-intercept (4,0)."
+          "solution": "Points include (0,4), (1,2), (2,0). The intercepts are (0,4) and (2,0). The line y = −x + 4 keeps the vertical intercept but slopes downward less steeply, with x-intercept (4,0).",
+          "check": {
+            "id": "activity-01",
+            "prompt": "What is the x-intercept of y=−2x+4?",
+            "choices": [
+              "(0,4)",
+              "(4,0)",
+              "(0,2)",
+              "(2,0)"
+            ],
+            "answer": 3,
+            "explanation": "Set y=0 and solve −2x+4=0."
+          }
+        },
+        {
+          "title": "Graph using intercepts",
+          "prompt": "Draw \\(2x+3y=12\\) by finding and plotting its intercepts. Then calculate the gradient from those points.",
+          "solution": "When x=0, y=4; when y=0, x=6. Plot (0,4) and (6,0) and join them. The gradient is \\((0-4)/(6-0)=-2/3\\).",
+          "check": {
+            "id": "activity-02",
+            "prompt": "What is the gradient of 2x+3y=12?",
+            "choices": [
+              "−3/2",
+              "3",
+              "−2/3",
+              "2/3"
+            ],
+            "answer": 2,
+            "explanation": "Rearrange to y=−(2/3)x+4."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "What is the y-intercept of y=−2x+4?",
+          "choices": [
+            "(4,0)",
+            "(0,−2)",
+            "(2,0)",
+            "(0,4)"
+          ],
+          "answer": 3,
+          "explanation": "Set x=0 to find the y-intercept."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Which point is on y=−2x+4?",
+          "choices": [
+            "(2,2)",
+            "(0,2)",
+            "(1,2)",
+            "(1,4)"
+          ],
+          "answer": 2,
+          "explanation": "Substituting x=1 gives y=2."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "What is the x-intercept of 2x+3y=12?",
+          "choices": [
+            "(4,0)",
+            "(6,0)",
+            "(0,4)",
+            "(0,6)"
+          ],
+          "answer": 1,
+          "explanation": "Set y=0 to obtain 2x=12."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Which equation represents a vertical line through x=3?",
+          "choices": [
+            "x=3",
+            "y=3",
+            "y=3x",
+            "y=x+3"
+          ],
+          "answer": 0,
+          "explanation": "Every point on this vertical line has x-coordinate 3."
+        }
+      ],
+      "graphPractice": [
+        {
+          "id": "line-negative-gradient",
+          "prompt": "Plot the line \\(y=-2x+4\\) using two distinct integer-coordinate points.",
+          "a": 2,
+          "b": 1,
+          "c": 4,
+          "explanation": "Both points should satisfy \\(2x+y=4\\). For example, (0,4) and (2,0) are on the line."
+        },
+        {
+          "id": "line-vertical",
+          "prompt": "Plot the vertical line \\(x=3\\) using two distinct points.",
+          "a": 1,
+          "b": 0,
+          "c": 3,
+          "explanation": "Both points need x-coordinate 3. For example, (3,0) and (3,2)."
         }
       ]
     },
@@ -468,6 +656,75 @@
             ],
             "answer": 1,
             "explanation": "The gradient is 2 and the y-intercept is 0."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "A non-vertical line has gradient 2. What is the gradient of a perpendicular line?",
+          "choices": [
+            "−2",
+            "2",
+            "−1/2",
+            "1/2"
+          ],
+          "answer": 2,
+          "explanation": "The product of gradients is −1, giving the negative reciprocal."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Which line goes through (1,2) and (3,6)?",
+          "choices": [
+            "y=−2x",
+            "y=2x",
+            "y=x+2",
+            "y=2x+1"
+          ],
+          "answer": 1,
+          "explanation": "The gradient is 2 and both points satisfy y=2x."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "What is the distance from (1,2) to 3x+4y−1=0?",
+          "choices": [
+            "2",
+            "10",
+            "5",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "The numerator is the absolute value of 3+8−1=10 and the denominator is √(3²+4²)=5."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "A line parallel to y=3x−7 passes through (0,2). What is its equation?",
+          "choices": [
+            "y=−3x+2",
+            "y=3x−7",
+            "y=x+2",
+            "y=3x+2"
+          ],
+          "answer": 3,
+          "explanation": "Parallel lines share gradient 3, and the y-intercept is 2."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Find a perpendicular line",
+          "prompt": "Find the equation of the line through (2,3) perpendicular to y=2x−1. Verify the point lies on your line.",
+          "solution": "The perpendicular gradient is −1/2. Point-slope form gives \\(y-3=-\\frac12(x-2)\\), so \\(y=-\\frac12x+4\\). At x=2, y=3.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "What is the line through (2,3) perpendicular to y=2x−1?",
+            "choices": [
+              "y=x/2+2",
+              "y=−2x+7",
+              "y=−x/2+4",
+              "y=2x−1"
+            ],
+            "answer": 2,
+            "explanation": "The perpendicular gradient is −1/2; substituting (2,3) gives intercept 4."
           }
         }
       ]

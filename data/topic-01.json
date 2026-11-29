@@ -143,6 +143,56 @@
             "explanation": "There are five parts in total and three are blue."
           }
         }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Red:blue is 3:5. What fraction of the whole is red?",
+          "choices": [
+            "3/8",
+            "3/5",
+            "5/8",
+            "5/3"
+          ],
+          "answer": 0,
+          "explanation": "There are 8 parts altogether and 3 are red."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Simplify the ratio 1.2 m : 80 cm.",
+          "choices": [
+            "2:3",
+            "12:80",
+            "3:20",
+            "3:2"
+          ],
+          "answer": 3,
+          "explanation": "Convert 1.2 m to 120 cm and divide 120:80 by 40."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Share $90 in the ratio 2:3. What is the smaller share?",
+          "choices": [
+            "$30",
+            "$45",
+            "$36",
+            "$54"
+          ],
+          "answer": 2,
+          "explanation": "Five equal parts total $90, so each part is $18 and two parts are $36."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "A 2:3 mixture has 12 cups of the first ingredient. How much of the second ingredient is needed?",
+          "choices": [
+            "30 cups",
+            "18 cups",
+            "8 cups",
+            "15 cups"
+          ],
+          "answer": 1,
+          "explanation": "Two parts represent 12 cups, so one part is 6 cups and three parts are 18 cups."
+        }
       ]
     },
     {
@@ -283,6 +333,56 @@
             "explanation": "Divide km/h by 3.6 to obtain m/s."
           }
         }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Convert 72 km/h to m/s.",
+          "choices": [
+            "72 m/s",
+            "25 m/s",
+            "200 m/s",
+            "20 m/s"
+          ],
+          "answer": 3,
+          "explanation": "Divide by 3.6 to convert km/h to m/s."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "A 750 g bag costs $6. What is the cost per kilogram?",
+          "choices": [
+            "$6/kg",
+            "$0.80/kg",
+            "$8/kg",
+            "$4.50/kg"
+          ],
+          "answer": 2,
+          "explanation": "750 g is 0.75 kg, so divide $6 by 0.75."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "A car travels 180 km at a constant 60 km/h. How long does the trip take?",
+          "choices": [
+            "120 hours",
+            "3 hours",
+            "2 hours",
+            "4 hours"
+          ],
+          "answer": 1,
+          "explanation": "Time equals distance divided by speed, 180 ÷ 60 = 3."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "A 500 g bag costs $4 and a 1 kg bag costs $7.50. Which is cheaper per kg?",
+          "choices": [
+            "The 1 kg bag",
+            "The 500 g bag",
+            "They cost the same per kg",
+            "Cannot compare without the volume"
+          ],
+          "answer": 0,
+          "explanation": "The 500 g bag costs $8/kg, compared with $7.50/kg."
+        }
       ]
     },
     {
@@ -422,6 +522,56 @@
             "answer": 2,
             "explanation": "The first three significant digits are 3, 7 and 4, and the next digit rounds 4 up."
           }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Round 0.007846 to three significant figures.",
+          "choices": [
+            "0.0078",
+            "0.008",
+            "0.00785",
+            "0.00784"
+          ],
+          "answer": 2,
+          "explanation": "The first three significant figures are 7, 8 and 4; the next digit 6 rounds up."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Round 18.376 to two decimal places.",
+          "choices": [
+            "18.376",
+            "18.38",
+            "18.37",
+            "18.4"
+          ],
+          "answer": 1,
+          "explanation": "The third decimal place is 6, so round the second decimal place up."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Estimate 398 × 19.8 by rounding both factors to one significant figure.",
+          "choices": [
+            "8000",
+            "800",
+            "4000",
+            "80000"
+          ],
+          "answer": 0,
+          "explanation": "398 ≈ 400 and 19.8 ≈ 20, so the estimate is 8000."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Why keep extra digits during a calculation?",
+          "choices": [
+            "To make the exact answer always an integer",
+            "Because estimates cannot be used",
+            "Because significant figures count all leading zeros",
+            "To reduce accumulated rounding error"
+          ],
+          "answer": 3,
+          "explanation": "Repeated rounding can alter later calculations; round the final result as directed."
         }
       ]
     },
@@ -577,6 +727,56 @@
             "answer": 3,
             "explanation": "Their powers of ten are equal, so compare the coefficients."
           }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Which is the largest number?",
+          "choices": [
+            "2 × 10⁻³",
+            "3.1 × 10⁻³",
+            "8 × 10⁻⁴",
+            "9.9 × 10⁻⁵"
+          ],
+          "answer": 1,
+          "explanation": "The exponent −3 is larger than −4 or −5, and 3.1 is greater than 2."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Write 0.000072 in scientific notation.",
+          "choices": [
+            "7.2 × 10⁻⁵",
+            "7.2 × 10⁵",
+            "72 × 10⁻⁵",
+            "0.72 × 10⁻⁴"
+          ],
+          "answer": 0,
+          "explanation": "Moving the decimal 5 places right gives 7.2, so the exponent is −5."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Calculate (2 × 10³)(4 × 10⁻²).",
+          "choices": [
+            "8 × 10⁵",
+            "6 × 10¹",
+            "8 × 10⁻⁶",
+            "8 × 10¹"
+          ],
+          "answer": 3,
+          "explanation": "Multiply coefficients and add exponents: 2×4=8 and 3+(−2)=1."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Calculate (9 × 10⁶) ÷ (3 × 10²).",
+          "choices": [
+            "6 × 10⁴",
+            "3 × 10⁸",
+            "3 × 10⁴",
+            "3 × 10³"
+          ],
+          "answer": 2,
+          "explanation": "Divide coefficients and subtract exponents: 9/3=3 and 6−2=4."
         }
       ]
     },
@@ -738,7 +938,69 @@
         {
           "title": "Interpret a data display",
           "prompt": "A dot plot shows that 1 student read 0 books, 2 students read 1 book, 3 students read 2 books and 2 students read 3 books. Find the number of students and the median number of books, and explain your ordering.",
-          "solution": "There are 8 students. The ordered data are 0,1,1,2,2,2,3,3. The two middle values are 2 and 2, so the median is 2 books. The mode is also 2 books."
+          "solution": "There are 8 students. The ordered data are 0,1,1,2,2,2,3,3. The two middle values are 2 and 2, so the median is 2 books. The mode is also 2 books.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "What is the median number of books in the dot-plot example?",
+            "choices": [
+              "2",
+              "1",
+              "3",
+              "4"
+            ],
+            "answer": 0,
+            "explanation": "Eight values are ordered; the fourth and fifth are both 2."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "What is the next term in 3, 7, 11, 15, …?",
+          "choices": [
+            "19",
+            "18",
+            "20",
+            "21"
+          ],
+          "answer": 0,
+          "explanation": "The common difference is 4."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "A rectangle is 8 cm by 3 cm. What is its area?",
+          "choices": [
+            "22 cm²",
+            "24 cm³",
+            "11 cm²",
+            "24 cm²"
+          ],
+          "answer": 3,
+          "explanation": "Area is length times width, in square units."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Values on a graph are 4, 7 and 10. What is their range?",
+          "choices": [
+            "21",
+            "3",
+            "6",
+            "7"
+          ],
+          "answer": 2,
+          "explanation": "Range is maximum minus minimum, 10−4=6."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "A $80 item is reduced by 25%. What is its sale price?",
+          "choices": [
+            "$75",
+            "$60",
+            "$55",
+            "$20"
+          ],
+          "answer": 1,
+          "explanation": "The discount is $20, so the remaining price is $60."
         }
       ]
     }

@@ -143,6 +143,75 @@
             "explanation": "The fourth root is 3, its cube is 27, then take the reciprocal."
           }
         }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Simplify x⁷/x³ for x ≠ 0.",
+          "choices": [
+            "x⁴",
+            "x¹⁰",
+            "x³",
+            "x²¹"
+          ],
+          "answer": 0,
+          "explanation": "Subtract exponents for division with the same base."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Evaluate 16^(3/4).",
+          "choices": [
+            "12",
+            "4",
+            "2",
+            "8"
+          ],
+          "answer": 3,
+          "explanation": "The fourth root of 16 is 2, and 2³=8."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Evaluate 2⁻³.",
+          "choices": [
+            "8",
+            "−1/8",
+            "1/8",
+            "−8"
+          ],
+          "answer": 2,
+          "explanation": "A negative exponent means take the reciprocal: 1/2³."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Simplify (x²)³.",
+          "choices": [
+            "2x³",
+            "x⁶",
+            "x⁵",
+            "x⁸"
+          ],
+          "answer": 1,
+          "explanation": "Multiply exponents when raising a power to a power."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Simplify an expression with negative indices",
+          "prompt": "Simplify \\(\\frac{6x^{-2}y^3}{3x^2y^{-1}}\\), using positive indices only, and state restrictions on x and y.",
+          "solution": "Divide coefficients and subtract indices: \\(2x^{-4}y^4=\\frac{2y^4}{x^4}\\). The original expression requires x ≠ 0 and y ≠ 0.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Simplify 6x⁻²y³/(3x²y⁻¹), with x and y nonzero.",
+            "choices": [
+              "2y⁴/x⁴",
+              "2y²/x⁴",
+              "2x⁴y⁴",
+              "2y⁴/x²"
+            ],
+            "answer": 0,
+            "explanation": "Divide coefficients and subtract exponents, then use positive indices."
+          }
+        }
       ]
     },
     {
@@ -281,6 +350,75 @@
             ],
             "answer": 3,
             "explanation": "Subtract x from 100x and simplify 27/99."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Which number is irrational?",
+          "choices": [
+            "0.25",
+            "1/3",
+            "0.777…",
+            "√2"
+          ],
+          "answer": 3,
+          "explanation": "√2 cannot be expressed as a ratio of integers."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "What is 0.333… as a fraction?",
+          "choices": [
+            "3/11",
+            "1/9",
+            "1/3",
+            "3/10"
+          ],
+          "answer": 2,
+          "explanation": "A recurring decimal 0.333… equals 1/3."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "What does √9 represent?",
+          "choices": [
+            "No real number",
+            "The non-negative square root 3",
+            "Both −3 and 3",
+            "−3"
+          ],
+          "answer": 1,
+          "explanation": "The radical symbol denotes the principal non-negative square root."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Which statement is true about √(−4) in the real numbers?",
+          "choices": [
+            "It is not defined as a real number",
+            "It equals −2",
+            "It equals 2",
+            "It equals 4"
+          ],
+          "answer": 0,
+          "explanation": "No real number squares to −4."
+        }
+      ],
+      "activities": [
+        {
+          "title": "Convert a recurring decimal",
+          "prompt": "Convert \\(0.\\overline{36}\\) to a fraction in lowest terms. Show the multiplication and subtraction used to cancel the recurring part.",
+          "solution": "Let \\(x=0.363636\\ldots\\). Then \\(100x=36.363636\\ldots\\), so 99x=36 and \\(x=36/99=4/11\\).",
+          "check": {
+            "id": "activity-01",
+            "prompt": "What is 0.363636… as a fraction?",
+            "choices": [
+              "36/100",
+              "3/11",
+              "4/9",
+              "4/11"
+            ],
+            "answer": 3,
+            "explanation": "Subtract x from 100x to obtain 99x=36, then simplify."
           }
         }
       ]
@@ -443,7 +581,86 @@
         {
           "title": "Equate rational and irrational parts",
           "prompt": "Find rational a and b if \\(2/(1+\\sqrt5)=a+b\\sqrt5\\). Show how you rationalise the denominator.",
-          "solution": "Multiply by the conjugate: \\(2(1-\\sqrt5)/(1-5)=(\\sqrt5-1)/2\\). Thus \\(a=-1/2\\) and \\(b=1/2\\)."
+          "solution": "Multiply by the conjugate: \\(2(1-\\sqrt5)/(1-5)=(\\sqrt5-1)/2\\). Thus \\(a=-1/2\\) and \\(b=1/2\\).",
+          "check": {
+            "id": "activity-01",
+            "prompt": "In 2/(1+√5)=a+b√5, with rational a and b, what are a and b?",
+            "choices": [
+              "a=2, b=1",
+              "a=−1, b=1",
+              "a=−1/2, b=1/2",
+              "a=1/2, b=−1/2"
+            ],
+            "answer": 2,
+            "explanation": "Rationalising gives (√5−1)/2."
+          }
+        },
+        {
+          "title": "Simplify and rationalise a surd expression",
+          "prompt": "Simplify \\(\\sqrt{12}+\\sqrt{27}\\), then rationalise \\(\\frac{1}{2+\\sqrt3}\\). Check the second result by multiplication.",
+          "solution": "\\(\\sqrt{12}+\\sqrt{27}=2\\sqrt3+3\\sqrt3=5\\sqrt3\\). Multiply by the conjugate to obtain \\(\\frac{2-\\sqrt3}{4-3}=2-\\sqrt3\\); multiplying by \\(2+\\sqrt3\\) gives 1.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "What is √12 + √27?",
+            "choices": [
+              "5√2",
+              "5√3",
+              "√39",
+              "3√3"
+            ],
+            "answer": 1,
+            "explanation": "The two terms simplify to 2√3 and 3√3."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Simplify √12 + √27.",
+          "choices": [
+            "3√3",
+            "5√2",
+            "5√3",
+            "√39"
+          ],
+          "answer": 2,
+          "explanation": "√12=2√3 and √27=3√3."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Rationalise 1/√2.",
+          "choices": [
+            "1/2",
+            "√2/2",
+            "√2",
+            "2/√2"
+          ],
+          "answer": 1,
+          "explanation": "Multiply numerator and denominator by √2."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Solve 4ˣ=8.",
+          "choices": [
+            "x=3/2",
+            "x=2",
+            "x=3",
+            "x=1/2"
+          ],
+          "answer": 0,
+          "explanation": "Rewrite both sides as powers of 2: 2x=3."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "For rational a and b, if a+b√5=2+3√5, find a and b.",
+          "choices": [
+            "a=3, b=2",
+            "a=5, b=0",
+            "a=0, b=5",
+            "a=2, b=3"
+          ],
+          "answer": 3,
+          "explanation": "Match rational and irrational parts."
         }
       ]
     }

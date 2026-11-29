@@ -176,14 +176,109 @@
       ],
       "activities": [
         {
-          "title": "Research a PAYG withholding example",
-          "prompt": "Use current Australian Taxation Office tax tables or its withholding calculator to find weekly PAYG withholding for a hypothetical wage. Record the tax year, table, assumptions about tax-free threshold and the amount. Explain how withholding differs from final income tax.",
-          "solution": "A valid answer identifies the actual source and tax year, applies the applicable withholding schedule to the hypothetical weekly earnings, and states that final tax liability is assessed using annual circumstances. Rates and thresholds change, so a fixed result should not be assumed."
+          "title": "Worked PAYG withholding example",
+          "prompt": "For the ATO weekly tax table effective from 1 July 2026, a payee earns $563.60 weekly and claims the tax-free threshold. Find the base withholding amount and net pay before any other adjustments.",
+          "solution": "For this dated ATO example, ignore cents for the table lookup and use $563 in column 2. The base amount withheld is $33, so $563.60 − $33 = $530.60 remains before other adjustments. Without a tax-free threshold claim, the example gives $108. PAYG withholding is credited against the final annual assessment, and current tables and individual circumstances must be checked.",
+          "source": {
+            "label": "ATO weekly tax table, effective 1 July 2026",
+            "url": "https://www.ato.gov.au/tax-rates-and-codes/tax-table-weekly"
+          },
+          "check": {
+            "id": "activity-01",
+            "prompt": "In the ATO weekly-table example for 2026–27, earnings are $563.60 and the tax-free threshold is claimed. How much is withheld before additional adjustments?",
+            "choices": [
+              "$563",
+              "$33",
+              "$108",
+              "$50"
+            ],
+            "answer": 1,
+            "explanation": "The ATO example ignores cents for lookup, uses $563 and column 2, and gives $33."
+          }
         },
         {
           "title": "Calculate a royalty",
           "prompt": "An author earns a 6% royalty on the $25 retail price of each of 800 books. Find the royalty income, then express the average weekly amount over 52 weeks.",
-          "solution": "Income is \\(0.06\\times25\\times800=1200\\) dollars. Averaged over 52 weeks it is \\(1200/52\\approx23.08\\) dollars per week. Real contracts may use a different royalty base."
+          "solution": "Income is \\(0.06\\times25\\times800=1200\\) dollars. Averaged over 52 weeks it is \\(1200/52\\approx23.08\\) dollars per week. Real contracts may use a different royalty base.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "A 6% royalty on $25 for each of 800 books totals what?",
+            "choices": [
+              "$1200",
+              "$120",
+              "$2000",
+              "$480"
+            ],
+            "answer": 0,
+            "explanation": "0.06×25×800=$1200."
+          }
+        },
+        {
+          "title": "Compare a repayment plan",
+          "prompt": "A $600 item can be bought with $120 deposit and six $85 repayments. Find the total paid and the additional cost compared with paying $600 upfront.",
+          "solution": "The instalment total is \\(120+6(85)=630\\) dollars. The additional cost is $30, before any other fees or charges.",
+          "check": {
+            "id": "activity-03",
+            "prompt": "A $600 item costs $120 deposit plus six $85 repayments. What is the extra cost compared with $600 upfront?",
+            "choices": [
+              "$0",
+              "$120",
+              "$510",
+              "$30"
+            ],
+            "answer": 3,
+            "explanation": "The repayment total is $630, which is $30 more."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Four overtime hours are paid at time-and-a-half on $25/hour. What is the overtime pay?",
+          "choices": [
+            "$175",
+            "$150",
+            "$100",
+            "$125"
+          ],
+          "answer": 1,
+          "explanation": "4 × $25 × 1.5 = $150."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "What is 17.5% leave loading on eligible pay of $1000?",
+          "choices": [
+            "$175",
+            "$17.50",
+            "$117.50",
+            "$1750"
+          ],
+          "answer": 0,
+          "explanation": "Multiply $1000 by 0.175."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "A $500 purchase has a $100 deposit and four $110 repayments. What is the total paid?",
+          "choices": [
+            "$500",
+            "$440",
+            "$600",
+            "$540"
+          ],
+          "answer": 3,
+          "explanation": "Add the deposit and all four repayments."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "A wage is $52,000 a year, assuming 52 weeks. What is the weekly wage?",
+          "choices": [
+            "$2000",
+            "$1200",
+            "$1000",
+            "$520"
+          ],
+          "answer": 2,
+          "explanation": "Divide the annual wage by 52."
         }
       ]
     },
@@ -330,7 +425,86 @@
         {
           "title": "Graph simple interest",
           "prompt": "Graph the total balance for $500 invested at 4% simple interest over 0, 1, 2 and 3 years. State the gradient and its meaning.",
-          "solution": "Interest is $20 each year. Plot (0,500), (1,520), (2,540), (3,560). The straight line has gradient 20 dollars per year, the annual simple interest."
+          "solution": "Interest is $20 each year. Plot (0,500), (1,520), (2,540), (3,560). The straight line has gradient 20 dollars per year, the annual simple interest.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "For $500 at 4% simple interest, what is the annual increase in balance?",
+            "choices": [
+              "$20",
+              "$4",
+              "$40",
+              "$500"
+            ],
+            "answer": 0,
+            "explanation": "Simple interest each year is 500×0.04=$20."
+          }
+        },
+        {
+          "title": "Compare interest methods",
+          "prompt": "Invest $500 at 4% a year for three years. Calculate the total under simple interest and annual compounding, rounding to cents.",
+          "solution": "Simple interest is \\(500(0.04)(3)=60\\), giving $560. Compounded annually gives \\(500(1.04)^3=562.432\\), which rounds to $562.43.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "What is $500 compounded annually at 4% for three years, rounded to cents?",
+            "choices": [
+              "$560.00",
+              "$512.00",
+              "$564.00",
+              "$562.43"
+            ],
+            "answer": 3,
+            "explanation": "500×1.04³=$562.432, rounded to $562.43."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "What is the simple interest on $1000 at 10% per year for two years?",
+          "choices": [
+            "$200",
+            "$210",
+            "$1200",
+            "$100"
+          ],
+          "answer": 0,
+          "explanation": "I=Prt=1000×0.10×2=$200."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "What is the balance on $1000 compounded annually at 10% for two years?",
+          "choices": [
+            "$1200",
+            "$1100",
+            "$1220",
+            "$1210"
+          ],
+          "answer": 3,
+          "explanation": "The balance is 1000×1.1²=$1210."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "A 6% nominal annual rate is compounded monthly. What is the monthly rate?",
+          "choices": [
+            "2%",
+            "0.06%",
+            "0.5%",
+            "6%"
+          ],
+          "answer": 2,
+          "explanation": "Divide 6% by 12 months."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "What shape does total balance against time take under constant simple interest?",
+          "choices": [
+            "Circle",
+            "Straight line",
+            "Exponential curve",
+            "Horizontal line for positive rate"
+          ],
+          "answer": 1,
+          "explanation": "Simple interest adds the same amount each period."
         }
       ]
     },
@@ -492,7 +666,86 @@
         {
           "title": "Investigate average tax rates",
           "prompt": "Using the hypothetical schedule above, calculate average tax rates for incomes $10,000, $20,000, $30,000 and $40,000. Plot income on the horizontal axis and average tax rate on the vertical axis.",
-          "solution": "The tax amounts are $0, $2000, $4000 and $7000, giving average rates 0%, 10%, approximately 13.33% and 17.5%. Plot (10000,0), (20000,10), (30000,13.33) and (40000,17.5). These are illustrative, not current Australian tax rates."
+          "solution": "The tax amounts are $0, $2000, $4000 and $7000, giving average rates 0%, 10%, approximately 13.33% and 17.5%. Plot (10000,0), (20000,10), (30000,13.33) and (40000,17.5). These are illustrative, not current Australian tax rates.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Under the hypothetical schedule, what is the average tax rate for $40,000 income and $7000 tax?",
+            "choices": [
+              "30%",
+              "7%",
+              "40%",
+              "17.5%"
+            ],
+            "answer": 3,
+            "explanation": "7000/40000×100=17.5%."
+          }
+        },
+        {
+          "title": "Calculate average and marginal rates",
+          "prompt": "Use a hypothetical schedule with no tax on the first $10,000, 20% on the next $20,000 and 30% above $30,000. Find tax, average rate and marginal rate for $35,000 income.",
+          "solution": "Tax is \\(0.20(20000)+0.30(5000)=5500\\). The average rate is \\(5500/35000\\approx15.71\\%\\), and the marginal rate is 30%. These are illustrative rather than current Australian rates.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "Under the hypothetical schedule, income is $35,000 and tax is $5500. What is the approximate average rate?",
+            "choices": [
+              "20%",
+              "55%",
+              "15.71%",
+              "30%"
+            ],
+            "answer": 2,
+            "explanation": "5500/35000×100≈15.71%."
+          }
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "What is the average tax rate when $7000 tax is paid on $40,000 income?",
+          "choices": [
+            "30%",
+            "7%",
+            "40%",
+            "17.5%"
+          ],
+          "answer": 3,
+          "explanation": "Divide 7000 by 40000 and multiply by 100."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "Under a progressive tax schedule, which rate applies to the next dollar earned?",
+          "choices": [
+            "Sales tax rate",
+            "Annual inflation rate",
+            "Marginal rate",
+            "Average rate"
+          ],
+          "answer": 2,
+          "explanation": "The marginal rate applies to the next dollar in the relevant bracket."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "What is (1+1/2)²?",
+          "choices": [
+            "1.5",
+            "2.25",
+            "2",
+            "3"
+          ],
+          "answer": 1,
+          "explanation": "Compounding twice gives 1.5²=2.25."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Federal income tax was introduced in Australia in which year?",
+          "choices": [
+            "1915",
+            "1901",
+            "1942",
+            "2000"
+          ],
+          "answer": 0,
+          "explanation": "Federal income tax began in 1915; 1942 marks a later change to state taxation."
         }
       ]
     }

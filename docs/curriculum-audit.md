@@ -69,3 +69,74 @@ Each of the 40 lessons now has at least one additional worked explanation and mu
 | 15.1–15.3 | Inverse variation, conversion-graph interpretation, a direct/inverse diagram and plotting activity. | Automated graph assessment and additional conversion-graph problems. |
 
 The multiple-choice checks offer targeted feedback but do not grade written reasoning, proofs or drawings. Model-solution activities support those skills through self-review, so the audit should not be marked fully complete on that basis.
+
+### Second remediation pass
+
+The ratio/rate, trigonometry and algebra lessons now include 48 additional mixed questions, four in each of their 12 lessons. These supplement the original 20 questions and have their own saved-answer records, so existing completion and practice progress remains available.
+
+- **1.1–1.12:** Added checks for ratios as fractions, unit conversion, best buys, significant figures, ordering and calculating in scientific notation, patterns, area and range. A fuller NAPLAN-style bank, including diverse spatial and statistical displays, is still needed.
+- **2.1–2.5:** Added checks for ratio selection, inverse functions, degrees and minutes, side lengths, reverse and compass bearings, elevation and 3D distances. More varied questions requiring full working remain open, particularly angles of depression and combined bearing/elevation problems.
+- **3.1–3.7:** Added checks for expanding and factorising, sign handling, special products, grouping, cube factorisation and operations with algebraic fractions and restrictions. These are multiple choice, so independently constructed proofs and open-form symbolic equivalence remain open.
+
+All later topic rows in the first-pass tracker remain open as stated above. The new mixed checks give feedback and save correct selections, but do not automatically grade written working or alter the previous definition of lesson completion.
+
+### Third remediation pass
+
+Topics 4–8 now have 64 additional mixed questions, four in each of their 16 lessons, plus 16 further written or drawing activities with model solutions. The activities support self-review; they do not automatically assess a learner's reasoning or drawing.
+
+- **4.1–4.7:** Added parallel-line converse and angle checks, triangle/quadrilateral angle problems, congruence and similarity checks, polygon properties, and proof activities for triangle angle sum, isosceles base angles and parallelogram sides. Additional non-numerical proofs and assessed written reasoning remain open.
+- **5.1–5.6:** Added varied index laws, rational and irrational numbers, recurring decimals, surd operations, rationalisation and exponential equations. Open-form symbolic grading and further irrational-number reasoning remain open.
+- **6.1–6.5:** Added checks on mean, median, outliers, skew, quartiles and box plots, plus a sampling-bias explanation and a frequency-table activity. More histogram interpretation and automatically assessed graph construction remain open.
+- **7.1–7.5:** Added checks on multi-step equations, inequality directions and number-line descriptions, changing the subject and quadratic roots. Further symbolic and graph answer assessment remains open.
+- **8.1–8.7:** Added checks for composite areas, prism/cylinder surface areas, cone and pyramid dimensions, sphere area, composite volume and capacity conversions. Further varied sector/semicircle and composite-solid exercises remain open.
+
+The first three topics remain in the second-pass state. Topics 9–15 remain as recorded in the first-pass tracker. None of the additions changes the existing definition of lesson completion, and the model solutions are self-reviewed.
+
+### Fourth remediation pass
+
+Topics 9–15 now have 48 additional mixed questions, four in each of their 12 lessons, and 12 further self-reviewed activities. Together with the second and third passes, all 40 lessons now have four mixed questions in addition to their original numeric practice.
+
+- **9.1–9.11:** Added checks for midpoint, gradient, distance, graph points, intercepts, parallel/perpendicular equations and perpendicular distance. Added coordinate-shape, graphing and perpendicular-line activities. Interactive graph assessment remains open.
+- **10.1–10.6:** Added checks on overtime, leave loading, repayments, pay periods, simple/compound interest, average/marginal rates and tax history. Added repayment, interest and hypothetical tax activities. Further current PAYG and allowable-deduction work remains open.
+- **11.1–13.1:** Added checks and worked activities for substitution, solution counts, discriminants, quadratic roots and comparisons of standard deviation. More varied systems, modelling and calculator-based assessment remain open.
+- **14.1–15.3:** Added checks and sketch/plot activities for supplementary-angle identities, exact values, trig equations, inverse variation and conversion graphs. An interactive tangent graph and automated graph assessment remain open.
+
+These multiple-choice checks and self-reviewed model solutions improve breadth, but do not replace automatic assessment of symbolic answers, proofs or drawings. The earlier rows identify other areas requiring deeper coverage.
+
+### Fifth remediation pass
+
+- **3.1–3.7:** Added four automatically checked polynomial-expression exercises covering expansion, an equivalent factorised expression, a special product and addition with numerical denominators. The checker accepts equivalent polynomial forms in x, numeric constants, parentheses, non-negative integer powers up to 6 and division by non-zero constants. It does not check whether a particular form is factored, handle variable denominators, surds or equations, or assess a proof. Comparisons use a numerical coefficient tolerance.
+- **9.5–9.7, 11.1 and 15.1–15.3:** Added four automatically checked straight-line plotting exercises. Learners select two grid points with a pointer or enter integer coordinates using the keyboard. Lines with positive or negative gradients and vertical lines are supported. The checks do not assess arbitrary curves, full simultaneous-equation graphing, drawn proofs or other graph types.
+
+The graph and expression checks are additional practice and do not alter the existing lesson-completion rules. The first-through-fourth-pass rows remain open where they call for wider coverage or forms of assessment not addressed above. In particular, the audit is **not complete**: open-form work beyond this polynomial subset, proof assessment, histograms/box plots, inverse and trigonometric curve assessment, current PAYG research, and broader topic-specific exercises remain to be addressed.
+
+### Sixth remediation pass
+
+- **6.4–6.5:** Added an integer-valued histogram with explicit frequencies, a worked quartile check and three further questions. Added an automatically checked five-number-summary exercise that previews a box plot using the median-of-halves convention. The example explains that exact quartiles cannot generally be recovered from grouped continuous intervals alone. Further varied displays and assessment of arbitrary plot drawings remain open.
+- **14.1:** Added an interactive sine, cosine and tangent explorer for angles from 0° to 360°. It displays values at the selected angle, separates tangent's branches and marks its vertical asymptotes. Broader trig-equation and curve-drawing assessment remains open.
+
+These activities provide feedback but do not change the existing lesson-completion rules. The audit is **not complete**. Remaining items include broader independently assessed symbolic expressions and proofs, arbitrary graph and curve assessment, additional histogram and topic-specific practice, and a worked PAYG investigation using current official data.
+
+### Seventh remediation pass
+
+- **4.1–4.7:** Added four guided proof activities that automatically check individual choices for a parallel-lines converse, the triangle-angle sum, isosceles base angles and opposite sides of a parallelogram. Each step provides feedback and can be retried. These activities check the supplied proof sequence; they do not evaluate independently written proofs or all valid alternative proofs.
+- **15.1–15.3:** Added an assessed inverse-variation plotting exercise for \\(y=6/x\\), using three distinct integer-coordinate points selected by mouse or entered using the keyboard. The activity checks whether each point satisfies the relation; learners sketch the smooth curve separately, and the app does not assess that sketch.
+
+These activities are additional to existing practice and do not change lesson-completion rules. The audit is **not complete**. Broader independently assessed symbolic expressions and written proofs, arbitrary graph and curve assessment, further histogram and topic-specific practice, and a worked PAYG investigation using current official data remain open.
+
+### Eighth remediation pass
+
+- **Automatic checks:** Converted the 58 prior model-solution activities into worked examples with automatically marked follow-up questions. Each follow-up gives feedback, allows retries and saves correct selections separately from existing lesson progress. All existing numeric practice, mixed questions, course reviews, guided proof steps, and expression and graph exercises also give automatic feedback. The checks assess the specific answer requested; a multiple-choice follow-up does not evaluate the learner's entire proof, drawing, or physical clinometer construction.
+- **4.1–4.7:** Guided proofs remain included because the supplied program explicitly lists formal congruence proofs and geometric reasoning. Their supplied proof steps are automatically marked; arbitrary written proofs are not evaluated.
+- **10.1:** Replaced the open-ended PAYG example with a dated worked example from the Australian Taxation Office's weekly table effective 1 July 2026. For weekly earnings of $563.60 and a claimed tax-free threshold, the source's base withholding amount is $33. The worked example links to the ATO and states its assumptions and date; learners should check the applicable official table for other circumstances or later years. Source: https://www.ato.gov.au/tax-rates-and-codes/tax-table-weekly (accessed 29 November 2026).
+- **15.1–15.3:** The inverse-variation activity asks for three points, all automatically checked; it does not ask the learner to submit a curve drawing that the app cannot assess.
+
+The audit is **not complete**. More independently assessed symbolic forms, wider proof reasoning, arbitrary graph/curve assessment, varied data displays, and further topic-specific practice remain open. The automatically marked follow-up questions assess selected concepts, not every part of the associated worked example.
+
+### Ninth remediation pass
+
+- **7.1–7.5:** Added six automatically checked entries for a fraction equation, three inequalities and two full quadratic solution sets. Inequality checks require the correct direction and boundary, including whether equality is included. Two-root exercises accept either order.
+- **9.1–9.4 and 11.1:** Added automatically checked ordered-coordinate entries for a midpoint and two simultaneous-equation intersections. These check x and y in order.
+- **12.1 and 14.2:** Added complete two-value solution checks for two quadratic equations and one trigonometric equation in a stated interval. Fractions and equivalent decimals are accepted within a numeric tolerance.
+
+The 12 questions save correct answers separately and retain the previous lesson-completion rules. They cover numerical answers, ordered pairs, two-value sets and selected inequality relations. They do not assess arbitrary symbolic expressions or full derivations. The audit is **not complete**; the earlier tracker still identifies broader practice, arbitrary proofs and graph/curve assessment as open.
