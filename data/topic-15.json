@@ -170,6 +170,61 @@
           "title": "Use a conversion graph in reverse",
           "prompt": "A line maps miles x to kilometres y by \\(y=1.6x\\). Mark (0,0), (5,8) and (10,16), then use it to convert 12 km to miles.",
           "solution": "From \\(12=1.6x\\), x = 7.5 miles. On the graph, start at 12 on the kilometres axis, move horizontally to the line and then vertically to the miles axis."
+        },
+        {
+          "title": "Plot and compare variation",
+          "prompt": "Plot y=2x and y=12/x for x=1,2,3,4,6. State which graph passes through the origin and what happens to y when x doubles in each relationship.",
+          "solution": "For y=2x the points are (1,2),(2,4),(3,6),(4,8),(6,12); it is a straight line through the origin and y doubles when x doubles. For y=12/x the points are (1,12),(2,6),(3,4),(4,3),(6,2); it is a curve and y halves when x doubles. The inverse formula is undefined at x=0."
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "If y varies inversely with x and y=4 when x=3, what is y when x=6?",
+          "choices": [
+            "6",
+            "4",
+            "2",
+            "8"
+          ],
+          "answer": 2,
+          "explanation": "The product xy remains 12, so y=12/6=2."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "What is the graph of y=kx for non-zero k?",
+          "choices": [
+            "A circle",
+            "A straight line through the origin",
+            "A hyperbola",
+            "A horizontal line not through the origin"
+          ],
+          "answer": 1,
+          "explanation": "Direct variation graphs as a straight line through the origin."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "If 1 inch equals 2.54 cm, how many centimetres are 2 inches?",
+          "choices": [
+            "5.08",
+            "2.54",
+            "1.27",
+            "4.54"
+          ],
+          "answer": 0,
+          "explanation": "Multiply 2 by 2.54."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "For y=12/x, what happens when x doubles?",
+          "choices": [
+            "y doubles",
+            "y stays fixed",
+            "y increases by 12",
+            "y halves"
+          ],
+          "answer": 3,
+          "explanation": "The product xy is constant in inverse variation."
         }
       ]
     }

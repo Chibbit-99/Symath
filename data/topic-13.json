@@ -164,6 +164,61 @@
           "title": "Compare two data sets",
           "prompt": "Find the population means and standard deviations for A = 0, 2, 4 and B = 1, 2, 3. Which is more variable? If using a calculator, record whether you selected σ or s.",
           "solution": "Both means are 2. A has squared-deviation sum 8, so \\(\\sigma_A=\\sqrt{8/3}\\); B has sum 2, so \\(\\sigma_B=\\sqrt{2/3}\\). A is more variable. Use the population setting σ for these complete populations."
+        },
+        {
+          "title": "Compare variability",
+          "prompt": "For populations A=0,2,4 and B=1,2,3, find their means and population standard deviations. Which is more variable?",
+          "solution": "Both means are 2. Population A has \\(\\sigma=\\sqrt{8/3}\\), and B has \\(\\sigma=\\sqrt{2/3}\\). A is more spread out around the same mean."
+        }
+      ],
+      "mixedPractice": [
+        {
+          "id": "mixed-01",
+          "prompt": "Both data sets have mean 4. Which is more spread out, A=2,4,6 or B=3,4,5?",
+          "choices": [
+            "A",
+            "B",
+            "Their spreads are equal",
+            "Their means alone decide"
+          ],
+          "answer": 0,
+          "explanation": "A has larger deviations from the common mean."
+        },
+        {
+          "id": "mixed-02",
+          "prompt": "What is the population standard deviation of 4,4,4?",
+          "choices": [
+            "4",
+            "1",
+            "Undefined",
+            "0"
+          ],
+          "answer": 3,
+          "explanation": "Every deviation from the mean is zero."
+        },
+        {
+          "id": "mixed-03",
+          "prompt": "Which denominator is used in the sample variance formula?",
+          "choices": [
+            "n+1",
+            "The range",
+            "n−1",
+            "n"
+          ],
+          "answer": 2,
+          "explanation": "The sample variance formula divides the sum of squared deviations by n−1."
+        },
+        {
+          "id": "mixed-04",
+          "prompt": "Which measure is in the same units as the original observations?",
+          "choices": [
+            "Sample count",
+            "Standard deviation",
+            "Variance",
+            "Squared deviation"
+          ],
+          "answer": 1,
+          "explanation": "Taking the square root returns standard deviation to the original units."
         }
       ]
     }

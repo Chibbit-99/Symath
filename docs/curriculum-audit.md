@@ -91,3 +91,14 @@ Topics 4–8 now have 64 additional mixed questions, four in each of their 16 le
 - **8.1–8.7:** Added checks for composite areas, prism/cylinder surface areas, cone and pyramid dimensions, sphere area, composite volume and capacity conversions. Further varied sector/semicircle and composite-solid exercises remain open.
 
 The first three topics remain in the second-pass state. Topics 9–15 remain as recorded in the first-pass tracker. None of the additions changes the existing definition of lesson completion, and the model solutions are self-reviewed.
+
+### Fourth remediation pass
+
+Topics 9–15 now have 48 additional mixed questions, four in each of their 12 lessons, and 12 further self-reviewed activities. Together with the second and third passes, all 40 lessons now have four mixed questions in addition to their original numeric practice.
+
+- **9.1–9.11:** Added checks for midpoint, gradient, distance, graph points, intercepts, parallel/perpendicular equations and perpendicular distance. Added coordinate-shape, graphing and perpendicular-line activities. Interactive graph assessment remains open.
+- **10.1–10.6:** Added checks on overtime, leave loading, repayments, pay periods, simple/compound interest, average/marginal rates and tax history. Added repayment, interest and hypothetical tax activities. Further current PAYG and allowable-deduction work remains open.
+- **11.1–13.1:** Added checks and worked activities for substitution, solution counts, discriminants, quadratic roots and comparisons of standard deviation. More varied systems, modelling and calculator-based assessment remain open.
+- **14.1–15.3:** Added checks and sketch/plot activities for supplementary-angle identities, exact values, trig equations, inverse variation and conversion graphs. An interactive tangent graph and automated graph assessment remain open.
+
+These multiple-choice checks and self-reviewed model solutions improve breadth, but do not replace automatic assessment of symbolic answers, proofs or drawings. The earlier rows identify other areas requiring deeper coverage.
