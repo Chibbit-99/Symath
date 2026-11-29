@@ -114,7 +114,12 @@
           "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-51=129\\)."
         }
       ],
-      "formula": "\\(\\alpha+\\beta=180^\\circ\\)"
+      "formula": "\\(\\alpha+\\beta=180^\\circ\\)",
+      "details": [
+        "A transversal crosses two lines. When the lines are parallel, corresponding angles occupy the same relative position and are equal; alternate angles lie on opposite sides of the transversal and are equal. Co-interior angles on the same side add to 180°.",
+        "The converses can establish that lines are parallel: for example, an equal pair of corresponding angles is sufficient. Mark angle pairs on a sketch, use the known relationship, and state the geometric reason rather than simply giving a number."
+      ],
+      "diagram": "parallel"
     },
     {
       "id": "4-3-triangles-and-quadrilaterals",
@@ -225,7 +230,12 @@
           "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-61=79\\)."
         }
       ],
-      "formula": "\\(A+B+C=180^\\circ\\)"
+      "formula": "\\(A+B+C=180^\\circ\\)",
+      "details": [
+        "A line through a triangle vertex parallel to the opposite side shows that the three interior angles fit on a straight line. The exterior angle at a vertex is supplementary to the adjacent interior angle, so it equals the sum of the two remote interior angles.",
+        "A diagonal divides a quadrilateral into two triangles, giving an interior total of 360°. For a triangle with angles \\(42^\\circ\\) and \\(68^\\circ\\), the last angle is \\(180^\\circ-110^\\circ=70^\\circ\\). Always include units and a reason."
+      ],
+      "diagram": "triangle-angles"
     },
     {
       "id": "4-4-4-6-congruence-and-proof",
@@ -336,7 +346,12 @@
           "explanation": "Corresponding sides are equal: \\(2x=42\\), giving \\(x=21\\)."
         }
       ],
-      "formula": "\\(\\triangle ABC\\cong\\triangle DEF\\)"
+      "formula": "\\(\\triangle ABC\\cong\\triangle DEF\\)",
+      "details": [
+        "Congruent shapes have matching lengths and angles; rotations, reflections and translations preserve both. In a congruence statement the vertex order identifies which sides and angles correspond, so write the matching vertices in the same order.",
+        "For triangles, SSS uses three corresponding sides; SAS uses two sides and their included angle; ASA/AAS uses two angles and a corresponding side; RHS applies to right triangles with equal hypotenuse and one corresponding side. AAA shows similarity but not necessarily congruence."
+      ],
+      "diagram": "congruence"
     },
     {
       "id": "4-7-polygons-and-reasoning",
@@ -447,7 +462,12 @@
           "explanation": "Use \\((n-2)180^\\circ=(24-2)180^\\circ=3960^\\circ\\)."
         }
       ],
-      "formula": "\\(\\text{interior sum}=(n-2)180^\\circ\\)"
+      "formula": "\\(\\text{interior sum}=(n-2)180^\\circ\\)",
+      "details": [
+        "Draw diagonals from one vertex of a convex polygon to divide it into \\(n-2\\) triangles. Their interior sums give \\((n-2)180^\\circ\\). One exterior angle at each vertex adds to a full turn, 360°, regardless of the number of sides.",
+        "For a regular hexagon, the interior sum is 720°, so each interior angle is 120° and each exterior angle is 60°. A property of a special quadrilateral should follow from its definition or a previously established theorem."
+      ],
+      "diagram": "polygon"
     }
   ],
   "review": [

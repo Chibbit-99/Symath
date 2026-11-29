@@ -114,7 +114,12 @@
           "explanation": "\\(d=\\sqrt{(63)^2+(84)^2}=105\\)."
         }
       ],
-      "formula": "\\(m=\\frac{y_2-y_1}{x_2-x_1},\\quad d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)"
+      "formula": "\\(m=\\frac{y_2-y_1}{x_2-x_1},\\quad d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)",
+      "details": [
+        "On the Cartesian plane, horizontal change is \\(\\Delta x\\) and vertical change is \\(\\Delta y\\). Gradient is rise divided by run, provided the run is not zero. The midpoint averages the coordinates separately, and the distance formula follows from Pythagoras.",
+        "For points \\((1,2)\\) and \\((5,5)\\), the changes are 4 and 3, so gradient is \\(3/4\\), midpoint is \\((3,3.5)\\), and distance is 5. A vertical interval has zero run and its gradient is undefined."
+      ],
+      "diagram": "coordinates"
     },
     {
       "id": "9-5-9-7-graphing-straight-lines",
@@ -225,7 +230,12 @@
           "explanation": "Substitute: \\(y=21(2)+3=45\\)."
         }
       ],
-      "formula": "\\(y=mx+b\\)"
+      "formula": "\\(y=mx+b\\)",
+      "details": [
+        "In slope-intercept form, the constant is where the graph crosses the vertical axis; the coefficient of \\(x\\) gives the vertical change for each increase of one in \\(x\\). A table of at least two points can be used to draw the line, then a third point can check it.",
+        "For \\(y=-2x+4\\), start at \\((0,4)\\), then move right one and down two to \\((1,2)\\). A horizontal line has equation \\(y=c\\), while a vertical line has equation \\(x=c\\) and cannot be written in slope-intercept form."
+      ],
+      "diagram": "coordinates"
     },
     {
       "id": "9-8-9-11-line-equations-and-coordinate-problems",
@@ -336,7 +346,12 @@
           "explanation": "Parallel lines have equal gradients, so the gradient is \\(21\\)."
         }
       ],
-      "formula": "\\(y-y_1=m(x-x_1),\\quad m_1m_2=-1\\)"
+      "formula": "\\(y-y_1=m(x-x_1),\\quad m_1m_2=-1\\)",
+      "details": [
+        "Parallel non-vertical lines have equal gradients. Perpendicular non-vertical lines have gradients whose product is −1: take the negative reciprocal. Horizontal and vertical lines are perpendicular, but their gradients require special handling.",
+        "To find a line through \\((2,3)\\) with gradient 4, substitute into point-slope form: \\(y-3=4(x-2)\\), giving \\(y=4x-5\\). Verify the point satisfies the resulting equation and interpret the intercept in the context."
+      ],
+      "diagram": "coordinates"
     }
   ],
   "review": [

@@ -114,7 +114,12 @@
           "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(7230^\\circ)=2\\sin30^\\circ=1\\)."
         }
       ],
-      "formula": "\\((x,y)=(\\cos\\theta,\\sin\\theta),\\quad\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}\\)"
+      "formula": "\\((x,y)=(\\cos\\theta,\\sin\\theta),\\quad\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}\\)",
+      "details": [
+        "The unit circle has radius one and is centred at the origin. At an angle measured from the positive horizontal axis, the horizontal coordinate is cosine and the vertical coordinate is sine. Their signs follow the quadrant, and tangent is undefined where cosine is zero.",
+        "Sine and cosine repeat every 360°, while tangent repeats every 180°. For \\(150^\\circ\\), the reference angle is \\(30^\\circ\\): sine is positive and cosine is negative. A graph illustrates periodicity, intercepts and tangent's vertical asymptotes."
+      ],
+      "diagram": "unit-circle"
     },
     {
       "id": "14-2-exact-values-and-trig-equations",
@@ -225,7 +230,12 @@
           "explanation": "The solutions are \\(7230^\\circ\\) and \\(7350^\\circ\\)."
         }
       ],
-      "formula": "\\(\\sin\\theta=\\cos(90^\\circ-\\theta)\\)"
+      "formula": "\\(\\sin\\theta=\\cos(90^\\circ-\\theta)\\)",
+      "details": [
+        "The special triangles provide exact ratios without a calculator. For 30°, 45° and 60°, the sine values are respectively \\(1/2\\), \\(\\sqrt2/2\\) and \\(\\sqrt3/2\\); cosine values appear in reverse order. The tangent ratio is sine divided by cosine.",
+        "A trigonometric equation can have more than one solution in an interval. For \\(\\sin\\theta=1/2\\) between 0° and 180°, the reference angle is 30° and sine is positive in both relevant quadrants, giving 30° and 150°. Include only solutions within the stated interval."
+      ],
+      "diagram": "unit-circle"
     }
   ],
   "review": [

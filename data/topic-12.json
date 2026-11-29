@@ -114,7 +114,11 @@
           "explanation": "\\(b^2-4ac=(-42)^2-4(421)=80\\)."
         }
       ],
-      "formula": "\\(x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\)"
+      "formula": "\\(x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\)",
+      "details": [
+        "Choose a method suited to the equation: factor when factors are apparent, complete the square to expose a squared expression, or use the quadratic formula for any equation with non-zero leading coefficient. The equation must first be expressed as \\(ax^2+bx+c=0\\).",
+        "The discriminant \\(b^2-4ac\\) determines the number of real roots: positive gives two, zero gives one repeated root, and negative gives none. In a context such as length or time, check each algebraic root and reject values that violate the problem's conditions."
+      ]
     }
   ],
   "review": [

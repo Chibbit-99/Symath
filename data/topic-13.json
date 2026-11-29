@@ -114,7 +114,11 @@
           "explanation": "The mean is \\(21\\), both squared deviations are \\(441\\), and their root mean is \\(21\\)."
         }
       ],
-      "formula": "\\(\\sigma=\\sqrt{\\frac{\\sum_{i=1}^n(x_i-\\mu)^2}{n}}\\)"
+      "formula": "\\(\\sigma=\\sqrt{\\frac{\\sum_{i=1}^n(x_i-\\mu)^2}{n}}\\)",
+      "details": [
+        "Standard deviation measures spread around the mean in the original units of the data. Calculate deviations from the mean, square them, average those squares and take a square root. Squaring makes positive and negative deviations contribute rather than cancel.",
+        "For a population \\(2,4,6\\), the mean is 4 and the squared deviations sum to 8. Divide by 3 and take the square root: \\(\\sigma=\\sqrt{8/3}\\). A sample standard deviation uses \\(n-1\\) instead; choose the calculator setting appropriate to the data."
+      ]
     }
   ],
   "review": [

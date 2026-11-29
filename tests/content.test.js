@@ -9,11 +9,12 @@ for (const meta of manifest) {
   assert.equal(course.lessons.length, meta.count, meta.id);
   for (const lesson of course.lessons) {
     assert.ok(lesson.practice.length >= 20, lesson.title);
+    assert.equal(lesson.details.length, 2, lesson.title);
     assert.equal(new Set(lesson.practice.map(question => question.prompt)).size, lesson.practice.length, lesson.title);
     for (const q of lesson.practice) {
       assert.ok(q.prompt && q.explanation && Number.isFinite(Number(q.answer)), lesson.title);
     }
-    for (const text of [lesson.formula, lesson.example, ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
+    for (const text of [lesson.formula, lesson.example, ...lesson.details, ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
       for (const match of text.matchAll(/\\\((.*?)\\\)/gs)) {
         katex.renderToString(match[1], { throwOnError: true, trust: false });
         count++;

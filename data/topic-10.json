@@ -114,7 +114,11 @@
           "explanation": "Gross pay is \\(21\\times20=420\\) dollars."
         }
       ],
-      "formula": "\\(\\text{net pay}=\\text{gross pay}-\\text{deductions}\\)"
+      "formula": "\\(\\text{net pay}=\\text{gross pay}-\\text{deductions}\\)",
+      "details": [
+        "Gross income is earned before deductions; net income remains after tax and other deductions. Pay may include fixed wages, overtime, piece rates or commission. When comparing goods, convert to a common unit price and consider any fixed fees as well.",
+        "At $24 per hour for 10 hours plus $30 commission, gross income is $270. If deductions total $45, net income is $225. For a budget, group regular income and expenses over the same time period before calculating the balance."
+      ]
     },
     {
       "id": "10-3-10-4-simple-and-compound-interest",
@@ -225,7 +229,11 @@
           "explanation": "\\(I=1000\\times\\frac{21}{100}\\times2=420\\)."
         }
       ],
-      "formula": "\\(I=Prn,\\quad A=P(1+r)^n\\)"
+      "formula": "\\(I=Prn,\\quad A=P(1+r)^n\\)",
+      "details": [
+        "Simple interest is calculated on the original principal each period, giving a constant dollar increase. Compound interest is calculated on the current balance, so each period's interest can itself earn interest. The rate and number of periods must refer to the same unit of time.",
+        "On $1000 at 10% annually for two years, simple interest is $200 and the final amount is $1200. Compounding annually gives \\(1000(1.1)^2=1210\\), so the interest is $210. Subtract the original principal when asked for interest alone."
+      ]
     },
     {
       "id": "10-5-10-6-financial-enrichment",
@@ -336,7 +344,11 @@
           "explanation": "\\(1000\\times\\frac{21}{100}=210\\)."
         }
       ],
-      "formula": "\\(\\text{average tax rate}=\\frac{\\text{total tax}}{\\text{taxable income}}\\)"
+      "formula": "\\(\\text{average tax rate}=\\frac{\\text{total tax}}{\\text{taxable income}}\\)",
+      "details": [
+        "An average tax rate is the total tax paid divided by taxable income; a marginal rate applies to the next dollar in a particular tax bracket. A progressive tax system can therefore have an average rate lower than the highest marginal rate applied.",
+        "Compounding more frequently does not mean multiplying by the annual rate each time: divide the annual rate by the number of periods. For $1 at 100% per year compounded twice, the amount is \\((1+1/2)^2=2.25\\); the limiting value approaches \\(e\\)."
+      ]
     }
   ],
   "review": [

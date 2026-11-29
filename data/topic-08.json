@@ -114,7 +114,12 @@
           "explanation": "\\(2\\pi r^2+2\\pi rh=(44)\\pi\\)."
         }
       ],
-      "formula": "\\(A=2\\pi r^2+2\\pi rh\\)"
+      "formula": "\\(A=2\\pi r^2+2\\pi rh\\)",
+      "details": [
+        "A net shows all faces laid flat. For a cylinder, the curved face unrolls into a rectangle whose width is the circumference \\(2\\pi r\\) and whose height is \\(h\\). The two ends are circles of area \\(\\pi r^2\\) each.",
+        "A closed cylinder with radius 2 and height 3 has area \\(2\\pi(2)^2+2\\pi(2)(3)=20\\pi\\). For an open container omit the missing face; in a composite solid omit surfaces hidden where two pieces meet. Area is measured in square units."
+      ],
+      "diagram": "cylinder"
     },
     {
       "id": "8-4-pyramids-cones-and-spheres",
@@ -225,7 +230,12 @@
           "explanation": "\\(4\\pi r^2=1764\\pi\\), so \\(k=1764\\)."
         }
       ],
-      "formula": "\\(A_{\\text{cone}}=\\pi r\\ell,\\quad A_{\\text{sphere}}=4\\pi r^2\\)"
+      "formula": "\\(A_{\\text{cone}}=\\pi r\\ell,\\quad A_{\\text{sphere}}=4\\pi r^2\\)",
+      "details": [
+        "A cone's slant height runs along the curved surface, while its perpendicular height runs from the apex to the centre of the base. These lengths and the radius form a right triangle, so \\(\\ell^2=r^2+h^2\\). ",
+        "For a cone with radius 3 and height 4, the slant height is 5. Its curved area is \\(\\pi(3)(5)=15\\pi\\), or \\(24\\pi\\) including the circular base. A sphere has no base to add: use \\(4\\pi r^2\\)."
+      ],
+      "diagram": "cone"
     },
     {
       "id": "8-5-8-7-volumes-and-capacity",
@@ -336,7 +346,12 @@
           "explanation": "\\(V=\\frac13\\pi r^2h=\\frac13\\pi(9)(21)=63\\pi\\)."
         }
       ],
-      "formula": "\\(V_{\\text{cone}}=\\frac13\\pi r^2h,\\quad V_{\\text{sphere}}=\\frac43\\pi r^3\\)"
+      "formula": "\\(V_{\\text{cone}}=\\frac13\\pi r^2h,\\quad V_{\\text{sphere}}=\\frac43\\pi r^3\\)",
+      "details": [
+        "Volume counts the space inside a solid in cubic units; capacity describes how much it holds. A prism's volume is its constant cross-sectional area multiplied by length. A cone or pyramid with the same base area and perpendicular height has one third of the corresponding prism's volume.",
+        "A cylinder of radius 2 and height 5 has volume \\(\\pi(2)^2(5)=20\\pi\\) cubic units. For composite solids, add non-overlapping pieces or subtract removed pieces. Convert units before combining: one litre equals 1000 cubic centimetres."
+      ],
+      "diagram": "cylinder"
     }
   ],
   "review": [

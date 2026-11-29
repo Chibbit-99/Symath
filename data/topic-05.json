@@ -114,7 +114,11 @@
           "explanation": "Add indices: \\(k=21+2=23\\)."
         }
       ],
-      "formula": "\\(a^ma^n=a^{m+n},\\quad a^{-n}=\\frac1{a^n},\\quad a^{m/n}=\\sqrt[n]{a^m}\\)"
+      "formula": "\\(a^ma^n=a^{m+n},\\quad a^{-n}=\\frac1{a^n},\\quad a^{m/n}=\\sqrt[n]{a^m}\\)",
+      "details": [
+        "Index laws describe repeated multiplication. The same-base rule for multiplication adds exponents, while division subtracts them. A zero or negative exponent introduces a reciprocal and therefore requires a non-zero base where division is involved.",
+        "A root is the inverse of a power: \\(a^{1/n}=\\sqrt[n]{a}\\) where the expression is real. For example, \\(27^{2/3}=(\\sqrt[3]{27})^2=9\\). Beware that \\((a+b)^2\\) does not equal \\(a^2+b^2\\)."
+      ]
     },
     {
       "id": "5-3-rational-and-irrational-numbers",
@@ -225,7 +229,11 @@
           "explanation": "The principal square root is \\(21\\), because \\(21^2=441\\)."
         }
       ],
-      "formula": "\\(\\sqrt{2}\\notin\\mathbb{Q},\\quad \\frac13\\in\\mathbb{Q}\\)"
+      "formula": "\\(\\sqrt{2}\\notin\\mathbb{Q},\\quad \\frac13\\in\\mathbb{Q}\\)",
+      "details": [
+        "A rational number can be written as a ratio of integers with non-zero denominator; terminating and recurring decimals are rational. An irrational decimal neither terminates nor repeats. Together these form the real numbers, which can be placed on a number line.",
+        "The square-root symbol denotes the principal non-negative root: \\(\\sqrt9=3\\), although both 3 and −3 solve \\(x^2=9\\). A negative number has no real square root. Approximate a surd when needed, but retain its exact form in intermediate calculations."
+      ]
     },
     {
       "id": "5-4-5-6-surd-operations-and-extensions",
@@ -336,7 +344,11 @@
           "explanation": "\\(\\sqrt{1764}=42\\)."
         }
       ],
-      "formula": "\\(\\sqrt{ab}=\\sqrt a\\sqrt b,\\quad\\frac1{\\sqrt a}=\\frac{\\sqrt a}{a}\\)"
+      "formula": "\\(\\sqrt{ab}=\\sqrt a\\sqrt b,\\quad\\frac1{\\sqrt a}=\\frac{\\sqrt a}{a}\\)",
+      "details": [
+        "Extract square factors to simplify, then add only like surds. For instance, \\(\\sqrt{18}=3\\sqrt2\\), so \\(\\sqrt{18}+\\sqrt2=4\\sqrt2\\). Roots do not distribute over addition: \\(\\sqrt{a+b}\\) is generally not \\(\\sqrt a+\\sqrt b\\).",
+        "To rationalise \\(1/\\sqrt3\\), multiply numerator and denominator by \\(\\sqrt3\\), giving \\(\\sqrt3/3\\). For a denominator with two terms, its conjugate can produce a difference of squares. Simple exponent equations may be solved by rewriting both sides with a common base."
+      ]
     }
   ],
   "review": [
