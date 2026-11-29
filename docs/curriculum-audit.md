@@ -102,3 +102,10 @@ Topics 9–15 now have 48 additional mixed questions, four in each of their 12 l
 - **14.1–15.3:** Added checks and sketch/plot activities for supplementary-angle identities, exact values, trig equations, inverse variation and conversion graphs. An interactive tangent graph and automated graph assessment remain open.
 
 These multiple-choice checks and self-reviewed model solutions improve breadth, but do not replace automatic assessment of symbolic answers, proofs or drawings. The earlier rows identify other areas requiring deeper coverage.
+
+### Fifth remediation pass
+
+- **3.1–3.7:** Added four automatically checked polynomial-expression exercises covering expansion, an equivalent factorised expression, a special product and addition with numerical denominators. The checker accepts equivalent polynomial forms in x, numeric constants, parentheses, non-negative integer powers up to 6 and division by non-zero constants. It does not check whether a particular form is factored, handle variable denominators, surds or equations, or assess a proof. Comparisons use a numerical coefficient tolerance.
+- **9.5–9.7, 11.1 and 15.1–15.3:** Added four automatically checked straight-line plotting exercises. Learners select two grid points with a pointer or enter integer coordinates using the keyboard. Lines with positive or negative gradients and vertical lines are supported. The checks do not assess arbitrary curves, full simultaneous-equation graphing, drawn proofs or other graph types.
+
+The graph and expression checks are additional practice and do not alter the existing lesson-completion rules. The first-through-fourth-pass rows remain open where they call for wider coverage or forms of assessment not addressed above. In particular, the audit is **not complete**: open-form work beyond this polynomial subset, proof assessment, histograms/box plots, inverse and trigonometric curve assessment, current PAYG research, and broader topic-specific exercises remain to be addressed.

@@ -226,6 +226,16 @@
           "answer": 3,
           "explanation": "The product xy is constant in inverse variation."
         }
+      ],
+      "graphPractice": [
+        {
+          "id": "direct-line",
+          "prompt": "Plot the direct-variation line \\(y=2x\\).",
+          "a": -2,
+          "b": 1,
+          "c": 0,
+          "explanation": "Both points must satisfy \\(y=2x\\). For example, (0,0) and (2,4)."
+        }
       ]
     }
   ],

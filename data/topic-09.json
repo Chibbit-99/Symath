@@ -424,6 +424,24 @@
           "answer": 0,
           "explanation": "Every point on this vertical line has x-coordinate 3."
         }
+      ],
+      "graphPractice": [
+        {
+          "id": "line-negative-gradient",
+          "prompt": "Plot the line \\(y=-2x+4\\) using two distinct integer-coordinate points.",
+          "a": 2,
+          "b": 1,
+          "c": 4,
+          "explanation": "Both points should satisfy \\(2x+y=4\\). For example, (0,4) and (2,0) are on the line."
+        },
+        {
+          "id": "line-vertical",
+          "prompt": "Plot the vertical line \\(x=3\\) using two distinct points.",
+          "a": 1,
+          "b": 0,
+          "c": 3,
+          "explanation": "Both points need x-coordinate 3. For example, (3,0) and (3,2)."
+        }
       ]
     },
     {

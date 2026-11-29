@@ -226,6 +226,16 @@
           "answer": 3,
           "explanation": "Every point on the shared line satisfies both equations."
         }
+      ],
+      "graphPractice": [
+        {
+          "id": "simultaneous-line",
+          "prompt": "Plot \\(y=x+1\\). The line \\(y=-x+5\\) intersects it at (2,3).",
+          "a": -1,
+          "b": 1,
+          "c": 1,
+          "explanation": "Choose two points satisfying \\(y=x+1\\), such as (0,1) and (2,3)."
+        }
       ]
     }
   ],

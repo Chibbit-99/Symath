@@ -200,6 +200,27 @@
           "answer": 3,
           "explanation": "Distribute 2 to both bracket terms, then combine 2x and 3x."
         }
+      ],
+      "algebraPractice": [
+        {
+          "id": "expand",
+          "prompt": "Expand and simplify \\((x+2)(x+3)\\).",
+          "coefficients": [
+            6,
+            5,
+            1
+          ],
+          "explanation": "\\((x+2)(x+3)=x^2+5x+6\\). Equivalent forms are accepted."
+        },
+        {
+          "id": "factor",
+          "prompt": "Write an expression equivalent to \\(6x+12\\). Try using a common factor.",
+          "coefficients": [
+            12,
+            6
+          ],
+          "explanation": "One factorised form is \\(6(x+2)\\)."
+        }
       ]
     },
     {
@@ -412,6 +433,18 @@
           "answer": 2,
           "explanation": "Use a³+b³=(a+b)(a²−ab+b²), with a=x and b=2."
         }
+      ],
+      "algebraPractice": [
+        {
+          "id": "square",
+          "prompt": "Expand \\((x-4)^2\\).",
+          "coefficients": [
+            16,
+            -8,
+            1
+          ],
+          "explanation": "\\((x-4)^2=x^2-8x+16\\)."
+        }
       ]
     },
     {
@@ -623,6 +656,17 @@
           ],
           "answer": 1,
           "explanation": "Multiply x/2 by the reciprocal 3/x and cancel x."
+        }
+      ],
+      "algebraPractice": [
+        {
+          "id": "fractions",
+          "prompt": "Simplify \\(x/2+x/3\\).",
+          "coefficients": [
+            0,
+            0.8333333333333334
+          ],
+          "explanation": "A common denominator gives \\(3x/6+2x/6=5x/6\\)."
         }
       ]
     }
