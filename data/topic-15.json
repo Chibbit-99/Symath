@@ -1,0 +1,41 @@
+{
+  "id": "topic-15",
+  "title": "Variation & rates of change",
+  "description": "Explore proportionality and changing quantities.",
+  "category": "Algebra",
+  "icon": "∝",
+  "lessons": [
+    {
+      "id": "15-1-15-3-variation-and-graphs",
+      "title": "15.1–15.3 Variation and graphs",
+      "explanation": "Direct variation y = kx is a straight line through the origin with gradient k. Inverse variation y = k/x is a hyperbola, with xy constant and x ≠ 0. Determine k from a known pair, then use the equation; conversion graphs can be read in either direction.",
+      "example": "If y = 12 when x = 3 and y varies directly, k = 4 and y = 4x. If xy = 12, x = 6 gives y = 2.",
+      "question": "If y varies inversely with x and xy = 24, what is y when x = 6?",
+      "answer": "4"
+    }
+  ],
+  "review": [
+    {
+      "question": "If y = 4x, what is y when x = 5?",
+      "choices": [
+        "20",
+        "9",
+        "1.25",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Substitute x = 5 into y = 4x."
+    },
+    {
+      "question": "If y = 12/x, what happens to y when x doubles?",
+      "choices": [
+        "It halves",
+        "It doubles",
+        "It stays the same",
+        "It increases by 12"
+      ],
+      "answer": 0,
+      "explanation": "For inverse variation, the product xy stays constant."
+    }
+  ]
+}

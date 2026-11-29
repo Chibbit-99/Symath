@@ -1,0 +1,49 @@
+{
+  "id": "topic-06",
+  "title": "Data analysis",
+  "description": "Summarise and compare distributions.",
+  "category": "Statistics",
+  "icon": "▥",
+  "lessons": [
+    {
+      "id": "6-1-6-3-centre-spread-and-distributions",
+      "title": "6.1–6.3 Centre, spread and distributions",
+      "explanation": "Mean is sum/count, median is the middle of ordered data, mode is most frequent and range is max−min. Describe clusters, gaps, outliers and skew. Compare distributions and choose a robust median when extreme values distort the mean. A census measures a population; a sample measures a subset.",
+      "example": "For 1, 2, 2, 7 the mean is 3, median 2, mode 2 and range 6.",
+      "question": "What is the mode of 1, 2, 2, 7?",
+      "answer": "2"
+    },
+    {
+      "id": "6-4-6-5-quartiles-and-box-plots",
+      "title": "6.4–6.5 Quartiles and box plots",
+      "explanation": "The five-number summary is minimum, Q1, median, Q3, maximum. IQR = Q3−Q1 describes the middle 50%. Compare parallel box plots on the same scale, discussing centre, spread and skew. Quartile conventions can differ, so state the method.",
+      "example": "For 1, 2, 3, 4, 5, 6, 7, 8, using medians of halves gives Q1 = 2.5, Q3 = 6.5 and IQR = 4.",
+      "question": "If Q1 = 3 and Q3 = 11, what is the IQR?",
+      "answer": "8"
+    }
+  ],
+  "review": [
+    {
+      "question": "What is the median of 2, 4, 5, 9, 10?",
+      "choices": [
+        "5",
+        "6",
+        "4",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "The middle of the five ordered values is 5."
+    },
+    {
+      "question": "What is the range of 3, 6, 9, 12?",
+      "choices": [
+        "9",
+        "12",
+        "6",
+        "30"
+      ],
+      "answer": 0,
+      "explanation": "12 − 3 = 9."
+    }
+  ]
+}

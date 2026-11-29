@@ -1,0 +1,57 @@
+{
+  "id": "topic-05",
+  "title": "Indices & surds",
+  "description": "Work with powers, roots and exact values.",
+  "category": "Number",
+  "icon": "√",
+  "lessons": [
+    {
+      "id": "5-1-5-2-index-laws",
+      "title": "5.1–5.2 Index laws",
+      "explanation": "For nonzero a, aᵐaⁿ = aᵐ⁺ⁿ, aᵐ/aⁿ = aᵐ⁻ⁿ, a⁰ = 1 and a⁻ⁿ = 1/aⁿ. Fractional indices express roots: aᵐ/ⁿ = ⁿ√(aᵐ), when defined over the reals.",
+      "example": "16³/⁴ = (⁴√16)³ = 2³ = 8.",
+      "question": "What is 2⁻³ as a decimal?",
+      "answer": "0.125"
+    },
+    {
+      "id": "5-3-rational-and-irrational-numbers",
+      "title": "5.3 Rational and irrational numbers",
+      "explanation": "Real numbers include rational numbers expressible as fractions and irrational numbers such as √2. Recurring decimals are rational. A surd is an irrational root written exactly; √x denotes the non-negative root when x ≥ 0.",
+      "example": "Let x = 0.333…; 10x − x = 3, so x = 1/3. √2 ≈ 1.414 but remains exact as √2.",
+      "question": "What is the denominator of 0.333… written as a fraction in lowest terms?",
+      "answer": "3"
+    },
+    {
+      "id": "5-4-5-6-surd-operations-and-extensions",
+      "title": "5.4–5.6 Surd operations and extensions",
+      "explanation": "Extract square factors, combine like surds and rationalise denominators. Conjugates help remove binomial surds; equate rational and irrational parts where applicable. Solve simple exponential equations by expressing both sides with the same base.",
+      "example": "√12 = 2√3; 1/√2 = √2/2; 2ˣ = 8 gives x = 3.",
+      "question": "If 2ˣ = 16, what is x?",
+      "answer": "4"
+    }
+  ],
+  "review": [
+    {
+      "question": "Simplify x⁴ × x³.",
+      "choices": [
+        "x⁷",
+        "x¹²",
+        "x",
+        "2x⁷"
+      ],
+      "answer": 0,
+      "explanation": "Add the exponents for the same base."
+    },
+    {
+      "question": "Simplify √18.",
+      "choices": [
+        "3√2",
+        "9√2",
+        "2√3",
+        "√9 + √2"
+      ],
+      "answer": 0,
+      "explanation": "√18 = √(9 × 2) = 3√2."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "topic-04",
+  "title": "Congruence",
+  "description": "Reason about equal shapes and triangle proofs.",
+  "category": "Geometry",
+  "icon": "≅",
+  "lessons": [
+    {
+      "id": "4-1-4-2-angles-and-parallel-lines",
+      "title": "4.1–4.2 Angles and parallel lines",
+      "explanation": "For parallel lines cut by a transversal, corresponding and alternate angles are equal; co-interior angles sum to 180°. Angles on a line sum to 180° and around a point to 360°. The converse tests establish parallel lines.",
+      "example": "A co-interior angle paired with 65° is 115°.",
+      "question": "What is the co-interior angle paired with 70°?",
+      "answer": "110"
+    },
+    {
+      "id": "4-3-triangles-and-quadrilaterals",
+      "title": "4.3 Triangles and quadrilaterals",
+      "explanation": "Triangle interior angles sum to 180°, and an exterior angle equals the sum of its two remote interior angles. A quadrilateral splits into two triangles, so its interior angles sum to 360°.",
+      "example": "A triangle with angles 50° and 60° has third angle 70°.",
+      "question": "A triangle has angles 45° and 65°. What is its third angle?",
+      "answer": "70"
+    },
+    {
+      "id": "4-4-4-6-congruence-and-proof",
+      "title": "4.4–4.6 Congruence and proof",
+      "explanation": "Congruent figures match under rigid transformations. Use SSS, SAS, ASA/AAS or RHS for triangles; equal radii establish congruent circles. Write corresponding vertices in order and justify each step of a proof.",
+      "example": "If AB = DE, BC = EF and AC = DF, triangles ABC and DEF are congruent by SSS.",
+      "question": "How many corresponding sides are used in the SSS test?",
+      "answer": "3"
+    },
+    {
+      "id": "4-7-polygons-and-reasoning",
+      "title": "4.7 Polygons and reasoning",
+      "explanation": "A convex n-gon has interior sum (n−2) × 180° and exterior sum 360°. Use definitions and proven properties of isosceles triangles, parallelograms, rectangles, rhombi and other quadrilaterals to justify conclusions.",
+      "example": "A pentagon has interior sum 3 × 180° = 540°; each exterior angle of a regular pentagon is 72°.",
+      "question": "What is the interior-angle sum of a quadrilateral?",
+      "answer": "360"
+    }
+  ],
+  "review": [
+    {
+      "question": "Which condition proves triangle congruence?",
+      "choices": [
+        "Three corresponding sides equal",
+        "Three corresponding angles equal",
+        "One side equal",
+        "Same area"
+      ],
+      "answer": 0,
+      "explanation": "SSS proves congruence; equal angles alone prove similarity."
+    },
+    {
+      "question": "What does congruent mean?",
+      "choices": [
+        "Same shape and size",
+        "Same shape only",
+        "Same perimeter only",
+        "Same area only"
+      ],
+      "answer": 0,
+      "explanation": "Corresponding lengths and angles must match."
+    }
+  ]
+}

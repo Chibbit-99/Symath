@@ -1,0 +1,57 @@
+{
+  "id": "topic-10",
+  "title": "Financial mathematics",
+  "description": "Apply percentages and interest to money.",
+  "category": "Number",
+  "icon": "%",
+  "lessons": [
+    {
+      "id": "10-1-10-2-earning-and-spending",
+      "title": "10.1–10.2 Earning and spending",
+      "explanation": "Compare wages, salaries, commission, overtime, taxation, discounts and unit prices. Calculate gross pay before deductions and net pay after deductions. Work with a budget and compare credit costs and payment schedules.",
+      "example": "A $30 hourly rate for 8 hours gives gross pay $240; after a $40 deduction, net pay is $200.",
+      "question": "What is gross pay for 6 hours at $25 per hour?",
+      "answer": "150"
+    },
+    {
+      "id": "10-3-10-4-simple-and-compound-interest",
+      "title": "10.3–10.4 Simple and compound interest",
+      "explanation": "Simple interest is I = Prn and total A = P(1+rn); compound value is A = P(1+r)ⁿ, with r per period and n matching periods. Compare totals and subtract principal to find interest.",
+      "example": "$1000 at 10% for two years becomes $1200 simple or $1210 compounded annually.",
+      "question": "What is $100 compounded annually at 10% for two years?",
+      "answer": "121"
+    },
+    {
+      "id": "10-5-10-6-financial-enrichment",
+      "title": "10.5–10.6 Financial enrichment",
+      "explanation": "Increasing compounding frequency with fixed annual rate leads to the limit (1+1/n)ⁿ → e for a $1 investment at 100% for one year. Average tax rate is total tax divided by taxable income; marginal tax rate applies to the next dollar.",
+      "example": "If tax is $12,000 on income $60,000, average tax rate is 20%.",
+      "question": "What is the average tax rate as a percentage if tax is 12000 on income 60000?",
+      "answer": "20"
+    }
+  ],
+  "review": [
+    {
+      "question": "A $80 item is discounted by 25%. What is the sale price?",
+      "choices": [
+        "$60",
+        "$20",
+        "$55",
+        "$75"
+      ],
+      "answer": 0,
+      "explanation": "25% of $80 is $20; subtract it."
+    },
+    {
+      "question": "Simple interest on $1000 at 5% per year for 2 years?",
+      "choices": [
+        "$100",
+        "$50",
+        "$105",
+        "$200"
+      ],
+      "answer": 0,
+      "explanation": "I = 1000 × 0.05 × 2 = 100."
+    }
+  ]
+}

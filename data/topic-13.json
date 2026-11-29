@@ -1,0 +1,41 @@
+{
+  "id": "topic-13",
+  "title": "Standard deviation",
+  "description": "Understand spread around the mean.",
+  "category": "Statistics",
+  "icon": "σ",
+  "lessons": [
+    {
+      "id": "13-1-standard-deviation",
+      "title": "13.1 Standard deviation",
+      "explanation": "Standard deviation measures spread about the mean; compare distributions with their means and standard deviations in context. Population standard deviation is √(sum of squared deviations/n); sample standard deviation uses n−1. Use a calculator's appropriate setting.",
+      "example": "For population 2, 4, 6, mean 4 and population standard deviation √(8/3) ≈ 1.63.",
+      "question": "If all values are identical, what is their standard deviation?",
+      "answer": "0"
+    }
+  ],
+  "review": [
+    {
+      "question": "Which set has greater spread?",
+      "choices": [
+        "1, 5, 9",
+        "4, 5, 6",
+        "5, 5, 5",
+        "All have equal spread"
+      ],
+      "answer": 0,
+      "explanation": "The first set lies farther from its mean."
+    },
+    {
+      "question": "If every value is identical, the standard deviation is:",
+      "choices": [
+        "0",
+        "1",
+        "the mean",
+        "undefined"
+      ],
+      "answer": 0,
+      "explanation": "Every deviation from the mean is zero."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "topic-02",
+  "title": "Trigonometry",
+  "description": "Use right triangles to find missing sides and angles.",
+  "category": "Geometry",
+  "icon": "△",
+  "lessons": [
+    {
+      "id": "2-1-trigonometric-ratios",
+      "title": "2.1 Trigonometric ratios",
+      "explanation": "In similar right triangles, corresponding side ratios are constant for the same angle. Relative to θ, SOH CAH TOA means sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent.",
+      "example": "If opposite = 3 and hypotenuse = 5, sin θ = 0.6 and θ ≈ 36.87° using inverse sine in degree mode.",
+      "question": "If opposite is 6 and hypotenuse is 10, what is sin θ?",
+      "answer": "0.6"
+    },
+    {
+      "id": "2-2-solving-right-triangles",
+      "title": "2.2 Solving right triangles",
+      "explanation": "Choose a ratio containing the known side and unknown side, rearrange, and calculate in degree mode. Use inverse trig for angles. Degrees and minutes use 60 minutes per degree.",
+      "example": "If hypotenuse is 10 and θ = 30°, opposite = 10 sin 30° = 5.",
+      "question": "What is the opposite side when hypotenuse is 20 and angle is 30°?",
+      "answer": "10"
+    },
+    {
+      "id": "2-3-2-4-elevation-depression-and-bearings",
+      "title": "2.3–2.4 Elevation, depression and bearings",
+      "explanation": "Elevation and depression are measured from the horizontal. True bearings are clockwise from north using three digits; compass bearings use north or south, an angle, then east or west. Draw and label a triangle.",
+      "example": "A 45° elevation from 20 m away gives height 20 tan 45° = 20 m. N30°E is true bearing 030°.",
+      "question": "What is the true bearing in degrees for east?",
+      "answer": "90"
+    },
+    {
+      "id": "2-5-three-dimensional-problems",
+      "title": "2.5 Three-dimensional problems",
+      "explanation": "Use Pythagoras on one face, then use that diagonal with the remaining dimension; apply trigonometry to the resulting right triangle. Identify the horizontal plane and vertical height.",
+      "example": "For a 3 × 4 × 12 prism, the base diagonal is 5 and space diagonal is √(5² + 12²) = 13.",
+      "question": "Find the space diagonal of a 3 by 4 by 12 prism.",
+      "answer": "13"
+    }
+  ],
+  "review": [
+    {
+      "question": "Which ratio is opposite ÷ hypotenuse?",
+      "choices": [
+        "sine",
+        "cosine",
+        "tangent",
+        "gradient"
+      ],
+      "answer": 0,
+      "explanation": "SOH: sine = opposite ÷ hypotenuse."
+    },
+    {
+      "question": "If opposite = 6 and adjacent = 8, tan θ is:",
+      "choices": [
+        "0.75",
+        "1.33",
+        "0.6",
+        "14"
+      ],
+      "answer": 0,
+      "explanation": "tan θ = 6 ÷ 8 = 0.75."
+    }
+  ]
+}
