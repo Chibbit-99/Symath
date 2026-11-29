@@ -28,6 +28,15 @@ for (const meta of manifest) {
       assert.ok(check.id && check.prompt && check.explanation && check.choices.length >= 2, lesson.title);
       assert.ok(Number.isInteger(check.answer) && check.answer >= 0 && check.answer < check.choices.length, lesson.title);
     }
+    const structured = lesson.structuredPractice || [];
+    assert.equal(new Set(structured.map(task => task.id)).size, structured.length, lesson.title);
+    for (const task of structured) {
+      assert.ok(task.id && task.prompt && task.explanation, lesson.title);
+      assert.ok(['number','inequality','set','pair'].includes(task.kind), lesson.title);
+      assert.equal(task.answers.length, ['set','pair'].includes(task.kind) ? 2 : 1, lesson.title);
+      assert.ok(task.answers.every(value => /^-?\d+(?:\/\d+)?$/.test(value) && Number(value.split('/')[1] || 1) !== 0), lesson.title);
+      if (task.kind === 'inequality') assert.ok(['<','<=','>','>='].includes(task.relation), lesson.title);
+    }
     for (const proof of lesson.proofPractice || []) {
       assert.ok(proof.id && proof.title && proof.prompt && proof.steps.length > 0, lesson.title);
       for (const step of proof.steps) {
@@ -63,7 +72,7 @@ for (const meta of manifest) {
     for (const q of lesson.practice) {
       assert.ok(q.prompt && q.explanation && Number.isFinite(Number(q.answer)), lesson.title);
     }
-    for (const text of [lesson.formula, lesson.example, ...lesson.details, ...lesson.guidedExample.steps, lesson.check, ...lesson.extensions.flatMap(e => [e.text, e.question.prompt, e.question.explanation, ...e.question.choices]), ...(lesson.activities || []).flatMap(a => [a.prompt, a.solution, a.check.prompt, a.check.explanation, ...a.check.choices]), ...mixedQuestions.flatMap(q => [q.prompt, q.explanation, ...q.choices]), ...graphs.flatMap(g => [g.prompt, g.explanation]), ...(lesson.boxPractice || []).flatMap(b => [b.prompt, b.explanation]), ...(lesson.curvePractice || []).flatMap(b => [b.prompt, b.explanation]), ...(lesson.proofPractice || []).flatMap(p => [p.prompt, ...p.steps.flatMap(s => [s.prompt, s.explanation, ...s.choices])]), ...algebra.flatMap(a => [a.prompt, a.explanation]), ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
+    for (const text of [lesson.formula, lesson.example, ...lesson.details, ...lesson.guidedExample.steps, lesson.check, ...lesson.extensions.flatMap(e => [e.text, e.question.prompt, e.question.explanation, ...e.question.choices]), ...(lesson.activities || []).flatMap(a => [a.prompt, a.solution, a.check.prompt, a.check.explanation, ...a.check.choices]), ...mixedQuestions.flatMap(q => [q.prompt, q.explanation, ...q.choices]), ...graphs.flatMap(g => [g.prompt, g.explanation]), ...(lesson.boxPractice || []).flatMap(b => [b.prompt, b.explanation]), ...(lesson.curvePractice || []).flatMap(b => [b.prompt, b.explanation]), ...structured.flatMap(t => [t.prompt, t.explanation]), ...(lesson.proofPractice || []).flatMap(p => [p.prompt, ...p.steps.flatMap(s => [s.prompt, s.explanation, ...s.choices])]), ...algebra.flatMap(a => [a.prompt, a.explanation]), ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
       for (const match of text.matchAll(/\\\((.*?)\\\)/gs)) {
         katex.renderToString(match[1], { throwOnError: true, trust: false });
         count++;

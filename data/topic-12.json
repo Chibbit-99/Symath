@@ -261,6 +261,28 @@
           "answer": 0,
           "explanation": "Factor as (x−2)(x−3)=0."
         }
+      ],
+      "structuredPractice": [
+        {
+          "id": "nonmonic-roots",
+          "prompt": "Solve \\(2x^2+x-3=0\\). Enter both real solutions.",
+          "kind": "set",
+          "answers": [
+            "1",
+            "-3/2"
+          ],
+          "explanation": "The quadratic formula gives \\(x=(-1\\pm5)/4\\), so \\(x=1\\) or \\(x=-3/2\\)."
+        },
+        {
+          "id": "completed-square-roots",
+          "prompt": "Solve \\(x^2+6x-7=0\\). Enter both solutions.",
+          "kind": "set",
+          "answers": [
+            "1",
+            "-7"
+          ],
+          "explanation": "Completing the square gives \\((x+3)^2=16\\), so the solutions are \\(1\\) and \\(-7\\)."
+        }
       ]
     }
   ],

@@ -227,6 +227,17 @@
             "explanation": "Multiplying by 4 gives 3x+1=20."
           }
         }
+      ],
+      "structuredPractice": [
+        {
+          "id": "fraction-equation",
+          "prompt": "Solve \\(\\frac{x+1}{2}+\\frac{x-1}{3}=5\\). Enter the value of x.",
+          "kind": "number",
+          "answers": [
+            "29/5"
+          ],
+          "explanation": "Multiply every term by 6 to get \\(3(x+1)+2(x-1)=30\\), so \\(5x+1=30\\)."
+        }
       ]
     },
     {
@@ -452,6 +463,38 @@
           ],
           "answer": 2,
           "explanation": "Substituting −4 gives 19≥16."
+        }
+      ],
+      "structuredPractice": [
+        {
+          "id": "negative-divisor",
+          "prompt": "Solve \\(-2x<6\\). Select the relation and enter the boundary.",
+          "kind": "inequality",
+          "answers": [
+            "-3"
+          ],
+          "explanation": "Dividing by −2 reverses the inequality, giving \\(x>-3\\).",
+          "relation": ">"
+        },
+        {
+          "id": "inclusive-boundary",
+          "prompt": "Solve \\(7-3x\\ge16\\). Select the relation and enter the boundary.",
+          "kind": "inequality",
+          "answers": [
+            "-3"
+          ],
+          "explanation": "Subtract 7 and divide by −3, reversing the inequality: \\(x\\le-3\\).",
+          "relation": "<="
+        },
+        {
+          "id": "positive-divisor",
+          "prompt": "Solve \\(3x+2\\ge11\\). Select the relation and enter the boundary.",
+          "kind": "inequality",
+          "answers": [
+            "3"
+          ],
+          "explanation": "Subtract 2 and divide by 3 to obtain \\(x\\ge3\\).",
+          "relation": ">="
         }
       ]
     },
@@ -887,6 +930,28 @@
             "answer": 3,
             "explanation": "The equation factors as (x+8)(x−5)=0; lengths must be positive."
           }
+        }
+      ],
+      "structuredPractice": [
+        {
+          "id": "square-roots",
+          "prompt": "Solve \\(x^2=49\\). Enter both real solutions.",
+          "kind": "set",
+          "answers": [
+            "-7",
+            "7"
+          ],
+          "explanation": "Both \\((-7)^2\\) and \\(7^2\\) equal 49."
+        },
+        {
+          "id": "factored-roots",
+          "prompt": "Solve \\((x-2)(x-3)=0\\). Enter both solutions.",
+          "kind": "set",
+          "answers": [
+            "2",
+            "3"
+          ],
+          "explanation": "Each factor can be zero, so \\(x=2\\) or \\(x=3\\)."
         }
       ]
     }

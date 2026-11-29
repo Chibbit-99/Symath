@@ -132,3 +132,11 @@ These activities are additional to existing practice and do not change lesson-co
 - **15.1–15.3:** The inverse-variation activity asks for three points, all automatically checked; it does not ask the learner to submit a curve drawing that the app cannot assess.
 
 The audit is **not complete**. More independently assessed symbolic forms, wider proof reasoning, arbitrary graph/curve assessment, varied data displays, and further topic-specific practice remain open. The automatically marked follow-up questions assess selected concepts, not every part of the associated worked example.
+
+### Ninth remediation pass
+
+- **7.1–7.5:** Added six automatically checked entries for a fraction equation, three inequalities and two full quadratic solution sets. Inequality checks require the correct direction and boundary, including whether equality is included. Two-root exercises accept either order.
+- **9.1–9.4 and 11.1:** Added automatically checked ordered-coordinate entries for a midpoint and two simultaneous-equation intersections. These check x and y in order.
+- **12.1 and 14.2:** Added complete two-value solution checks for two quadratic equations and one trigonometric equation in a stated interval. Fractions and equivalent decimals are accepted within a numeric tolerance.
+
+The 12 questions save correct answers separately and retain the previous lesson-completion rules. They cover numerical answers, ordered pairs, two-value sets and selected inequality relations. They do not assess arbitrary symbolic expressions or full derivations. The audit is **not complete**; the earlier tracker still identifies broader practice, arbitrary proofs and graph/curve assessment as open.

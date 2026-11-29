@@ -230,6 +230,18 @@
           "answer": 1,
           "explanation": "A vertical line has zero run, so its gradient involves division by zero."
         }
+      ],
+      "structuredPractice": [
+        {
+          "id": "midpoint-pair",
+          "prompt": "Find the midpoint of \\((1,2)\\) and \\((5,5)\\). Enter its coordinates.",
+          "kind": "pair",
+          "answers": [
+            "3",
+            "7/2"
+          ],
+          "explanation": "Average the x and y coordinates separately: \\((3,7/2)\\)."
+        }
       ]
     },
     {

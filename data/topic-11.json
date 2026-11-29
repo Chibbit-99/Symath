@@ -272,6 +272,28 @@
           "c": 1,
           "explanation": "Choose two points satisfying \\(y=x+1\\), such as (0,1) and (2,3)."
         }
+      ],
+      "structuredPractice": [
+        {
+          "id": "substitution-pair",
+          "prompt": "Solve \\(y=2x+1\\) and \\(x+y=10\\). Enter the ordered pair \\((x,y)\\).",
+          "kind": "pair",
+          "answers": [
+            "3",
+            "7"
+          ],
+          "explanation": "Substitution gives \\(3x+1=10\\), so \\(x=3\\) and \\(y=7\\)."
+        },
+        {
+          "id": "elimination-pair",
+          "prompt": "Solve \\(x+y=9\\) and \\(x-y=3\\). Enter the ordered pair \\((x,y)\\).",
+          "kind": "pair",
+          "answers": [
+            "6",
+            "3"
+          ],
+          "explanation": "Adding gives \\(2x=12\\); substituting yields \\(y=3\\)."
+        }
       ]
     }
   ],

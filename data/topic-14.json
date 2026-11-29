@@ -474,6 +474,18 @@
           "answer": 1,
           "explanation": "Sine and cosine of complementary angles are equal."
         }
+      ],
+      "structuredPractice": [
+        {
+          "id": "sine-solutions",
+          "prompt": "Solve \\(\\sin\\theta=1/2\\) for \\(0^\\circ\\le\\theta\\le180^\\circ\\). Enter both angles in degrees.",
+          "kind": "set",
+          "answers": [
+            "30",
+            "150"
+          ],
+          "explanation": "Sine is positive in quadrants I and II. The reference angle is \\(30^\\circ\\), giving \\(30^\\circ\\) and \\(150^\\circ\\)."
+        }
       ]
     }
   ],
