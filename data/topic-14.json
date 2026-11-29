@@ -127,7 +127,47 @@
           "Hence \\(\\cos240^\\circ=-1/2\\) and \\(\\sin240^\\circ=-\\sqrt3/2\\). Their ratio is \\(\\tan240^\\circ=\\sqrt3\\). On the unit circle, look for the matching point below and to the left of the origin."
         ]
       },
-      "check": "The reference angle determines the magnitudes. Use the quadrant of the original angle to choose each sign."
+      "check": "The reference angle determines the magnitudes. Use the quadrant of the original angle to choose each sign.",
+      "extensions": [
+        {
+          "title": "Trig graphs and supplementary angles",
+          "text": "Sine and cosine graphs repeat every 360°; tangent repeats every 180° and is undefined at 90° + 180°k. For an acute A, \\(\\sin(180^\\circ-A)=\\sin A\\), \\(\\cos(180^\\circ-A)=-\\cos A\\), and \\(\\tan(180^\\circ-A)=-\\tan A\\).",
+          "question": {
+            "prompt": "If cos 30° = √3/2, what is cos 150°?",
+            "choices": [
+              "−1/2",
+              "−√3/2",
+              "√3/2",
+              "1/2"
+            ],
+            "answer": 1,
+            "explanation": "150° = 180° − 30°, and cosine changes sign in quadrant II."
+          }
+        },
+        {
+          "title": "Reading trig graphs",
+          "text": "For \\(0^\\circ\\le x\\le360^\\circ\\), sin x is 0 at 0°, 180° and 360° and reaches 1 at 90°. Cos x begins at 1, crosses 0 at 90° and 270°, and reaches −1 at 180°. Tan x is undefined at 90° and 270°.",
+          "question": {
+            "prompt": "At which angle in 0°–180° does cos x equal zero?",
+            "choices": [
+              "45°",
+              "180°",
+              "90°",
+              "0°"
+            ],
+            "answer": 2,
+            "explanation": "On the unit circle the x-coordinate is zero at 90°."
+          },
+          "diagram": "trig-graphs"
+        }
+      ],
+      "activities": [
+        {
+          "title": "Sketch trig graphs",
+          "prompt": "On axes from 0° to 360°, sketch sine and cosine using their intercepts and extrema. Separately sketch tangent, marking where it is undefined and describing its period.",
+          "solution": "Sine passes through (0°,0), (90°,1), (180°,0), (270°,−1), (360°,0). Cosine passes through (0°,1), (90°,0), (180°,−1), (270°,0), (360°,1). Tangent has vertical asymptotes at 90° and 270° and period 180°."
+        }
+      ]
     },
     {
       "id": "14-2-exact-values-and-trig-equations",
@@ -251,7 +291,31 @@
           "Cosine is negative in quadrants two and three, so the solutions are \\(180^\\circ-45^\\circ=135^\\circ\\) and \\(180^\\circ+45^\\circ=225^\\circ\\). Both are in the requested interval."
         ]
       },
-      "check": "An inverse trig function returns one principal value. Use the sign and unit circle to check for other angles in the given interval."
+      "check": "An inverse trig function returns one principal value. Use the sign and unit circle to check for other angles in the given interval.",
+      "extensions": [
+        {
+          "title": "Deriving exact values",
+          "text": "Halving an equilateral triangle of side 2 creates a 30°–60°–90° triangle with sides 1, √3, 2. Thus \\(\\tan30^\\circ=1/\\sqrt3=\\sqrt3/3\\) and \\(\\tan60^\\circ=\\sqrt3\\). A unit square's diagonal gives \\(\\tan45^\\circ=1\\).",
+          "question": {
+            "prompt": "What is the exact value of tan 30°?",
+            "choices": [
+              "√3/3",
+              "√3",
+              "1/2",
+              "1"
+            ],
+            "answer": 0,
+            "explanation": "Opposite is 1 and adjacent is √3, so rationalise 1/√3."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Derive exact trigonometric values",
+          "prompt": "Draw an equilateral triangle of side 2, bisect it, and find the sides of the resulting right triangle. Use them to calculate sine, cosine and tangent of 30°.",
+          "solution": "The hypotenuse is 2, the short side is 1 and the remaining side is \\(\\sqrt{2^2-1^2}=\\sqrt3\\). For 30°, \\(\\sin=1/2\\), \\(\\cos=\\sqrt3/2\\) and \\(\\tan=1/\\sqrt3=\\sqrt3/3\\)."
+        }
+      ]
     }
   ],
   "review": [

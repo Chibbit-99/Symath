@@ -126,7 +126,46 @@
           "The population standard deviations are \\(\\sqrt{20/4}=\\sqrt5\\) and \\(\\sqrt{2/4}=\\sqrt{0.5}\\). The second set is more tightly grouped around the shared mean."
         ]
       },
-      "check": "Compare like with like. Choose population or sample standard deviation to match the question, and avoid comparing measurements reported in different units."
+      "check": "Compare like with like. Choose population or sample standard deviation to match the question, and avoid comparing measurements reported in different units.",
+      "extensions": [
+        {
+          "title": "Comparing standard deviations",
+          "text": "For populations A = 2,4,6 and B = 3,4,5, both means are 4. Their population standard deviations are \\(\\sqrt{8/3}\\) and \\(\\sqrt{2/3}\\), respectively. B is more tightly clustered. On a calculator, select population or sample standard deviation to match the data.",
+          "question": {
+            "prompt": "Which population is more spread out: A = 2,4,6 or B = 3,4,5?",
+            "choices": [
+              "A",
+              "B",
+              "They have equal spread",
+              "The means alone decide"
+            ],
+            "answer": 0,
+            "explanation": "A's deviations from the mean have larger magnitudes."
+          }
+        },
+        {
+          "title": "Standard deviation with digital tools",
+          "text": "Enter a data set into a calculator's one-variable statistics mode. Choose the population standard deviation σ when the observations are the whole population, or sample standard deviation s when using the sample formula with n−1. Verify the mean and number of entries before interpreting the result.",
+          "question": {
+            "prompt": "Which denominator is used in sample variance?",
+            "choices": [
+              "n",
+              "n+1",
+              "The range",
+              "n−1"
+            ],
+            "answer": 3,
+            "explanation": "The sample variance formula divides the squared-deviation sum by n−1."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Compare two data sets",
+          "prompt": "Find the population means and standard deviations for A = 0, 2, 4 and B = 1, 2, 3. Which is more variable? If using a calculator, record whether you selected σ or s.",
+          "solution": "Both means are 2. A has squared-deviation sum 8, so \\(\\sigma_A=\\sqrt{8/3}\\); B has sum 2, so \\(\\sigma_B=\\sqrt{2/3}\\). A is more variable. Use the population setting σ for these complete populations."
+        }
+      ]
     }
   ],
   "review": [

@@ -126,7 +126,39 @@
           "Without 19 the mean is 4 and the range is 2. In the original set, the median better describes the cluster while the range records the extreme value."
         ]
       },
-      "check": "A mean can be a valid calculation without resembling a typical observed value. Explain what caused the difference when reporting it."
+      "check": "A mean can be a valid calculation without resembling a typical observed value. Explain what caused the difference when reporting it.",
+      "extensions": [
+        {
+          "title": "Outliers and skew",
+          "text": "For 2, 3, 4, 5, 26, the median is 4 and the mean is 8. The high outlier pulls the mean to the right, so the median better represents the central cluster. Inspect a distribution's shape, gaps and context as well as its summary.",
+          "question": {
+            "prompt": "Which statistic is least affected by changing only 26 to 100 in 2, 3, 4, 5, 26?",
+            "choices": [
+              "Sum",
+              "Median",
+              "Mean",
+              "Range"
+            ],
+            "answer": 1,
+            "explanation": "The middle ordered value remains 4; the mean, range and sum change."
+          }
+        },
+        {
+          "title": "Data collection and skew",
+          "text": "A sample chosen only from one sports team may not represent the entire school. A right-skewed distribution has a longer tail toward larger values and often has a mean above its median. Compare centre and spread and explain any likely bias in context.",
+          "question": {
+            "prompt": "A distribution has a long tail toward high values. What is its shape?",
+            "choices": [
+              "Uniform by definition",
+              "Positively skewed",
+              "Negatively skewed",
+              "Always symmetric"
+            ],
+            "answer": 1,
+            "explanation": "A high-value or right-hand tail is positive skew."
+          }
+        }
+      ]
     },
     {
       "id": "6-4-6-5-quartiles-and-box-plots",
@@ -249,7 +281,52 @@
           "The summary is \\((2,4.5,7.5,11,15)\\), giving \\(\\mathrm{IQR}=11-4.5=6.5\\). Put the box from 4.5 to 11 and draw the median line at 7.5."
         ]
       },
-      "check": "The IQR measures the width of the box. It is different from the full range \\(15-2=13\\)."
+      "check": "The IQR measures the width of the box. It is different from the full range \\(15-2=13\\).",
+      "extensions": [
+        {
+          "title": "Comparing box plots",
+          "text": "A box plot uses minimum, Q1, median, Q3 and maximum, with the box from Q1 to Q3. Compare medians for centre and IQRs for spread on the same scale. A plot A with Q1 = 3 and Q3 = 9 has IQR 6; B with Q1 = 4 and Q3 = 7 has IQR 3.",
+          "question": {
+            "prompt": "Which data set has the greater IQR, A with Q1=3 Q3=9 or B with Q1=4 Q3=7?",
+            "choices": [
+              "A",
+              "B",
+              "They are equal",
+              "The medians determine IQR"
+            ],
+            "answer": 0,
+            "explanation": "A has IQR 6 and B has IQR 3."
+          }
+        },
+        {
+          "title": "Constructing and interpreting box plots",
+          "text": "Using the median-of-halves convention, 1, 2, 3, 4, 5, 6, 7, 8 has five-number summary 1, 2.5, 4.5, 6.5, 8. Draw the box between 2.5 and 6.5, the median line at 4.5 and whiskers to 1 and 8. Read frequencies from a dot plot before finding quartiles.",
+          "question": {
+            "prompt": "For this set, where is the median line?",
+            "choices": [
+              "6.5",
+              "4.5",
+              "4",
+              "5"
+            ],
+            "answer": 1,
+            "explanation": "The two middle observations are 4 and 5."
+          },
+          "diagram": "box-plot"
+        }
+      ],
+      "activities": [
+        {
+          "title": "Draw and compare box plots",
+          "prompt": "Using median-of-halves quartiles, draw parallel box plots on one scale for A = 1,2,3,4,5,6,7,8 and B = 2,3,4,4,4,5,6,7. Compare centres and IQRs.",
+          "solution": "A has five-number summary (1,2.5,4.5,6.5,8), IQR 4. B has (2,3.5,4,5.5,7), IQR 2. Draw a box between each Q1 and Q3 with a median line and whiskers to its endpoints. A has a slightly higher median and a wider middle half."
+        },
+        {
+          "title": "Read a frequency display",
+          "prompt": "A dot plot has values 1, 2, 3 and 4 with frequencies 2, 2, 2 and 2 respectively. Use the median-of-halves convention to find the five-number summary and IQR.",
+          "solution": "The ordered data are 1,1,2,2,3,3,4,4. The summary is (1,1.5,2.5,3.5,4), and the IQR is 2. Plot the box from 1.5 to 3.5, with median line 2.5."
+        }
+      ]
     }
   ],
   "review": [

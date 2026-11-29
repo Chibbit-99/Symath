@@ -126,7 +126,52 @@
           "At 12 km/h the trip takes \\(30/12=2.5\\) hours, and doubling the speed to 24 km/h halves the time to 1.25 hours. By comparison, distance varies directly with time at a fixed speed."
         ]
       },
-      "check": "Read which quantity is being held fixed. The same three quantities can give a direct or an inverse variation depending on the situation."
+      "check": "Read which quantity is being held fixed. The same three quantities can give a direct or an inverse variation depending on the situation.",
+      "extensions": [
+        {
+          "title": "Inverse variation and conversion graphs",
+          "text": "If \\(y=k/x\\) and \\(y=4\\) at \\(x=3\\), then \\(k=12\\) and at \\(x=6\\), \\(y=2\\). Its graph is a hyperbola, unlike the origin-crossing line \\(y=kx\\). For a conversion graph, read the corresponding value from the other axis using the same point.",
+          "question": {
+            "prompt": "If y varies inversely with x, and y = 4 when x = 3, what is y when x = 6?",
+            "choices": [
+              "6",
+              "4",
+              "2",
+              "8"
+            ],
+            "answer": 2,
+            "explanation": "The product xy stays 12, so y = 12/6 = 2."
+          },
+          "diagram": "variation-graphs"
+        },
+        {
+          "title": "Reading a conversion graph",
+          "text": "If 1 inch equals 2.54 cm, graph \\(y=2.54x\\) with x in inches and y in centimetres. The point (2,5.08) means 2 inches equals 5.08 cm. Read in reverse from the same graph to convert centimetres to inches.",
+          "question": {
+            "prompt": "How many centimetres are in 2 inches at 2.54 cm per inch?",
+            "choices": [
+              "5.08",
+              "2.54",
+              "1.27",
+              "4.54"
+            ],
+            "answer": 0,
+            "explanation": "Multiply 2 by 2.54."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Plot direct and inverse variation",
+          "prompt": "Plot \\(y=12/x\\) for x = 1,2,3,4,6 and 12. On another set of axes plot \\(y=2x\\), then explain the differences and identify where x = 0 is allowed.",
+          "solution": "For the inverse relation the points are (1,12), (2,6), (3,4), (4,3), (6,2), (12,1); join them with a smooth decreasing curve. The direct relation is a straight line through (0,0). The inverse formula is undefined at x = 0."
+        },
+        {
+          "title": "Use a conversion graph in reverse",
+          "prompt": "A line maps miles x to kilometres y by \\(y=1.6x\\). Mark (0,0), (5,8) and (10,16), then use it to convert 12 km to miles.",
+          "solution": "From \\(12=1.6x\\), x = 7.5 miles. On the graph, start at 12 on the kilometres axis, move horizontally to the line and then vertically to the miles axis."
+        }
+      ]
     }
   ],
   "review": [

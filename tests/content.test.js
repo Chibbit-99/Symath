@@ -16,10 +16,16 @@ for (const meta of manifest) {
     assert.ok(lesson.practice.length >= 20, lesson.title);
     assert.equal(lesson.details.length, 2, lesson.title);
     assert.equal(new Set(lesson.practice.map(question => question.prompt)).size, lesson.practice.length, lesson.title);
+    assert.ok(lesson.extensions && lesson.extensions.length > 0, lesson.title + ': missing extension');
+    for (const extension of lesson.extensions) {
+      const question = extension.question;
+      assert.ok(extension.title && extension.text && question.prompt && question.explanation, lesson.title);
+      assert.ok(question.choices.length >= 2 && Number.isInteger(question.answer) && question.answer >= 0 && question.answer < question.choices.length, lesson.title);
+    }
     for (const q of lesson.practice) {
       assert.ok(q.prompt && q.explanation && Number.isFinite(Number(q.answer)), lesson.title);
     }
-    for (const text of [lesson.formula, lesson.example, ...lesson.details, ...lesson.guidedExample.steps, lesson.check, ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
+    for (const text of [lesson.formula, lesson.example, ...lesson.details, ...lesson.guidedExample.steps, lesson.check, ...lesson.extensions.flatMap(e => [e.text, e.question.prompt, e.question.explanation, ...e.question.choices]), ...(lesson.activities || []).flatMap(a => [a.prompt, a.solution]), ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
       for (const match of text.matchAll(/\\\((.*?)\\\)/gs)) {
         katex.renderToString(match[1], { throwOnError: true, trust: false });
         count++;

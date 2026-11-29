@@ -127,7 +127,24 @@
           "Its adjacent angle along the lower line is \\(180^\\circ-68^\\circ=112^\\circ\\), since angles on a straight line are supplementary."
         ]
       },
-      "check": "A pair of angles that looks equal is not evidence by itself. Use the stated parallel lines, a known angle rule, or markings."
+      "check": "A pair of angles that looks equal is not evidence by itself. Use the stated parallel lines, a known angle rule, or markings.",
+      "extensions": [
+        {
+          "title": "Converse angle reasoning",
+          "text": "Equal corresponding angles show lines are parallel. If one corresponding angle is 65° and the other is 65°, the converse of the corresponding-angles theorem establishes parallel lines. Once parallelism is justified, co-interior angles total 180°.",
+          "question": {
+            "prompt": "Which condition establishes that two lines cut by a transversal are parallel?",
+            "choices": [
+              "Any two angles add to 90°",
+              "One line is longer",
+              "Any two angles are different",
+              "A pair of corresponding angles is equal"
+            ],
+            "answer": 3,
+            "explanation": "The converse corresponding-angles theorem establishes parallel lines."
+          }
+        }
+      ]
     },
     {
       "id": "4-3-triangles-and-quadrilaterals",
@@ -251,7 +268,24 @@
           "The interior angle next to the exterior angle is \\(180^\\circ-124^\\circ=56^\\circ\\). Check that \\(49^\\circ+75^\\circ+56^\\circ=180^\\circ\\)."
         ]
       },
-      "check": "Remote angles are the two angles away from the exterior angle's vertex. The adjacent interior angle is supplementary to the exterior angle."
+      "check": "Remote angles are the two angles away from the exterior angle's vertex. The adjacent interior angle is supplementary to the exterior angle.",
+      "extensions": [
+        {
+          "title": "Proving the angle sum",
+          "text": "Draw a line through a triangle vertex parallel to the opposite side. Alternate angles reproduce the other two interior angles along the new line. The three angles form a straight angle, so their sum is 180°. Splitting a quadrilateral by a diagonal gives two triangles and 360°.",
+          "question": {
+            "prompt": "What theorem makes the two remote triangle angles appear at the parallel line?",
+            "choices": [
+              "All sides are equal",
+              "A circle has 360°",
+              "Alternate angles are equal",
+              "All triangles are congruent"
+            ],
+            "answer": 2,
+            "explanation": "The parallel line and each side form alternate-angle pairs."
+          }
+        }
+      ]
     },
     {
       "id": "4-4-4-6-congruence-and-proof",
@@ -375,7 +409,31 @@
           "Write \\(\\triangle ABC\\cong\\triangle DEF\\). The order makes it clear that \\(A\\) matches \\(D\\), \\(B\\) matches \\(E\\), and \\(C\\) matches \\(F\\). In particular, \\(BC=EF\\)."
         ]
       },
-      "check": "Two sides and an angle opposite one of those sides generally leave an ambiguity. For SAS the angle must be included."
+      "check": "Two sides and an angle opposite one of those sides generally leave an ambiguity. For SAS the angle must be included.",
+      "extensions": [
+        {
+          "title": "Formal triangle proof",
+          "text": "In isosceles triangle ABC with AB = AC, draw the angle bisector AD. AB = AC, AD is common and ∠BAD = ∠DAC, so triangles BAD and CAD are congruent by SAS. Corresponding base angles ∠B and ∠C are therefore equal.",
+          "question": {
+            "prompt": "In that proof, why are triangles BAD and CAD congruent?",
+            "choices": [
+              "Equal areas alone",
+              "SAS",
+              "AAA",
+              "One equal side"
+            ],
+            "answer": 1,
+            "explanation": "The equal sides and shared angle-bisector side enclose equal angles."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Write a congruence proof",
+          "prompt": "In triangle ABC, AB = AC and D is the midpoint of BC. Prove \\(\\angle BAD=\\angle DAC\\), listing each equality and the congruence test.",
+          "solution": "AB = AC (given), BD = DC (midpoint) and AD = AD (common side). Therefore triangles ABD and ACD are congruent by SSS. The angles at A correspond, so they are equal."
+        }
+      ]
     },
     {
       "id": "4-7-polygons-and-reasoning",
@@ -499,7 +557,46 @@
           "Each interior angle is \\(180^\\circ-24^\\circ=156^\\circ\\). Check the sum using \\(15(156^\\circ)=(15-2)180^\\circ=2340^\\circ\\)."
         ]
       },
-      "check": "In an irregular polygon the exterior angles still total \\(360^\\circ\\), but a single exterior angle no longer determines the number of sides."
+      "check": "In an irregular polygon the exterior angles still total \\(360^\\circ\\), but a single exterior angle no longer determines the number of sides.",
+      "extensions": [
+        {
+          "title": "Similarity and quadrilaterals",
+          "text": "Similar triangles have equal corresponding angles and proportional sides; AAA determines similarity but not congruence. A parallelogram has two pairs of parallel sides. To prove one, show both pairs of opposite sides are parallel, or use another established test.",
+          "question": {
+            "prompt": "Triangles with matching angles 40°, 60°, 80° must have which relationship?",
+            "choices": [
+              "Similar",
+              "Congruent and same size",
+              "Equal area",
+              "No relationship"
+            ],
+            "answer": 0,
+            "explanation": "Equal corresponding angles establish similarity, not necessarily the same scale."
+          }
+        },
+        {
+          "title": "Proof using diagonals",
+          "text": "Suppose the diagonals of a quadrilateral bisect one another at O. Opposite triangles have equal pairs of half-diagonals and equal vertical angles, so SAS proves corresponding triangles congruent. Their equal alternate angles show both pairs of opposite sides parallel, establishing a parallelogram.",
+          "question": {
+            "prompt": "Which test can prove the opposite triangles congruent when both diagonals bisect each other?",
+            "choices": [
+              "AAA",
+              "One equal angle",
+              "Equal perimeter alone",
+              "SAS"
+            ],
+            "answer": 3,
+            "explanation": "Two pairs of half-diagonals are equal and the included vertical angles are equal."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Prove a quadrilateral is a parallelogram",
+          "prompt": "Quadrilateral ABCD has diagonals that bisect at O. Show that AB is parallel to CD and explain how to establish the remaining pair.",
+          "solution": "AO = OC and BO = OD. The vertically opposite angles at O are equal, so triangles AOB and COD are congruent by SAS. Corresponding alternate angles are equal, giving AB ∥ CD. Apply the same reasoning to triangles AOD and COB for AD ∥ BC."
+        }
+      ]
     }
   ],
   "review": [
