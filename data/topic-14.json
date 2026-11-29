@@ -222,7 +222,8 @@
           "answer": 2,
           "explanation": "The tangent graph repeats after 180°."
         }
-      ]
+      ],
+      "trigExplorer": true
     },
     {
       "id": "14-2-exact-values-and-trig-equations",

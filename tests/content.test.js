@@ -22,6 +22,11 @@ for (const meta of manifest) {
       assert.ok(extension.title && extension.text && question.prompt && question.explanation, lesson.title);
       assert.ok(question.choices.length >= 2 && Number.isInteger(question.answer) && question.answer >= 0 && question.answer < question.choices.length, lesson.title);
     }
+    for (const task of lesson.boxPractice || []) {
+      assert.ok(task.id && task.prompt && task.explanation && task.min < task.max, lesson.title);
+      assert.equal(task.answer.length, 5, lesson.title);
+      assert.ok(task.answer.every((v, i) => Number.isFinite(v) && v >= task.min && v <= task.max && (i === 0 || v >= task.answer[i-1])), lesson.title);
+    }
     const algebra = lesson.algebraPractice || [];
     assert.equal(new Set(algebra.map(a => a.id)).size, algebra.length, lesson.title);
     for (const item of algebra) {
@@ -42,7 +47,7 @@ for (const meta of manifest) {
     for (const q of lesson.practice) {
       assert.ok(q.prompt && q.explanation && Number.isFinite(Number(q.answer)), lesson.title);
     }
-    for (const text of [lesson.formula, lesson.example, ...lesson.details, ...lesson.guidedExample.steps, lesson.check, ...lesson.extensions.flatMap(e => [e.text, e.question.prompt, e.question.explanation, ...e.question.choices]), ...(lesson.activities || []).flatMap(a => [a.prompt, a.solution]), ...mixedQuestions.flatMap(q => [q.prompt, q.explanation, ...q.choices]), ...graphs.flatMap(g => [g.prompt, g.explanation]), ...algebra.flatMap(a => [a.prompt, a.explanation]), ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
+    for (const text of [lesson.formula, lesson.example, ...lesson.details, ...lesson.guidedExample.steps, lesson.check, ...lesson.extensions.flatMap(e => [e.text, e.question.prompt, e.question.explanation, ...e.question.choices]), ...(lesson.activities || []).flatMap(a => [a.prompt, a.solution]), ...mixedQuestions.flatMap(q => [q.prompt, q.explanation, ...q.choices]), ...graphs.flatMap(g => [g.prompt, g.explanation]), ...(lesson.boxPractice || []).flatMap(b => [b.prompt, b.explanation]), ...algebra.flatMap(a => [a.prompt, a.explanation]), ...lesson.practice.flatMap(q => [q.prompt, q.explanation])]) {
       for (const match of text.matchAll(/\\\((.*?)\\\)/gs)) {
         katex.renderToString(match[1], { throwOnError: true, trust: false });
         count++;

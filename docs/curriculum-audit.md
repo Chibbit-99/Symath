@@ -109,3 +109,10 @@ These multiple-choice checks and self-reviewed model solutions improve breadth, 
 - **9.5–9.7, 11.1 and 15.1–15.3:** Added four automatically checked straight-line plotting exercises. Learners select two grid points with a pointer or enter integer coordinates using the keyboard. Lines with positive or negative gradients and vertical lines are supported. The checks do not assess arbitrary curves, full simultaneous-equation graphing, drawn proofs or other graph types.
 
 The graph and expression checks are additional practice and do not alter the existing lesson-completion rules. The first-through-fourth-pass rows remain open where they call for wider coverage or forms of assessment not addressed above. In particular, the audit is **not complete**: open-form work beyond this polynomial subset, proof assessment, histograms/box plots, inverse and trigonometric curve assessment, current PAYG research, and broader topic-specific exercises remain to be addressed.
+
+### Sixth remediation pass
+
+- **6.4–6.5:** Added an integer-valued histogram with explicit frequencies, a worked quartile check and three further questions. Added an automatically checked five-number-summary exercise that previews a box plot using the median-of-halves convention. The example explains that exact quartiles cannot generally be recovered from grouped continuous intervals alone. Further varied displays and assessment of arbitrary plot drawings remain open.
+- **14.1:** Added an interactive sine, cosine and tangent explorer for angles from 0° to 360°. It displays values at the selected angle, separates tangent's branches and marks its vertical asymptotes. Broader trig-equation and curve-drawing assessment remains open.
+
+These activities provide feedback but do not change the existing lesson-completion rules. The audit is **not complete**. Remaining items include broader independently assessed symbolic expressions and proofs, arbitrary graph and curve assessment, additional histogram and topic-specific practice, and a worked PAYG investigation using current official data.

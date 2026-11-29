@@ -370,6 +370,22 @@
             "explanation": "The two middle observations are 4 and 5."
           },
           "diagram": "box-plot"
+        },
+        {
+          "title": "Reading a histogram of integer values",
+          "text": "The histogram below shows eight observations. Each bar is one unit wide and contains exactly the integer shown at its centre: 1, 2, 3 or 4. Each value occurs twice. Order the observations before finding the median and quartiles. For continuous grouped intervals, exact quartiles generally cannot be recovered from bar counts alone.",
+          "diagram": "integer-histogram",
+          "question": {
+            "prompt": "Using the median-of-halves convention, what is Q1 for the data shown?",
+            "choices": [
+              "1.5",
+              "2.5",
+              "3.5",
+              "1"
+            ],
+            "answer": 0,
+            "explanation": "The lower half is 1,1,2,2, so its median is (1+2)/2=1.5."
+          }
         }
       ],
       "activities": [
@@ -437,6 +453,58 @@
           ],
           "answer": 1,
           "explanation": "For eight observations the median is the average of the fourth and fifth values."
+        },
+        {
+          "id": "mixed-05",
+          "prompt": "What is the median for 1,1,2,2,3,3,4,4?",
+          "choices": [
+            "2",
+            "3",
+            "1.5",
+            "2.5"
+          ],
+          "answer": 3,
+          "explanation": "Average the fourth and fifth values, 2 and 3."
+        },
+        {
+          "id": "mixed-06",
+          "prompt": "What is Q3 for 1,1,2,2,3,3,4,4 using median-of-halves?",
+          "choices": [
+            "4",
+            "3",
+            "3.5",
+            "2.5"
+          ],
+          "answer": 2,
+          "explanation": "The upper half is 3,3,4,4, whose middle values average to 3.5."
+        },
+        {
+          "id": "mixed-07",
+          "prompt": "What is the IQR for Q1=1.5 and Q3=3.5?",
+          "choices": [
+            "3.5",
+            "2",
+            "5",
+            "1.5"
+          ],
+          "answer": 1,
+          "explanation": "Subtract Q1 from Q3: 3.5−1.5=2."
+        }
+      ],
+      "boxPractice": [
+        {
+          "id": "eight-integers",
+          "prompt": "Use the median-of-halves convention for \\(1,2,3,4,5,6,7,8\\). Enter the five-number summary to construct the box plot.",
+          "min": 0,
+          "max": 10,
+          "answer": [
+            1,
+            2.5,
+            4.5,
+            6.5,
+            8
+          ],
+          "explanation": "The two halves are 1,2,3,4 and 5,6,7,8, so \\(Q_1=2.5\\), median \\(=4.5\\) and \\(Q_3=6.5\\)."
         }
       ]
     }
