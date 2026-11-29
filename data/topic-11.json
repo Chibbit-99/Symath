@@ -118,7 +118,15 @@
       "details": [
         "A solution is an ordered pair satisfying both equations at once. Graphically it is their intersection. Substitution is convenient when one variable is already isolated; elimination is convenient when coefficients can be made equal and opposite.",
         "For \\(x+y=9\\) and \\(x-y=3\\), adding gives \\(2x=12\\), so \\(x=6\\) and \\(y=3\\). Check both equations. Parallel distinct lines have no common solution; coincident lines represent infinitely many solutions."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Choosing elimination for a word problem",
+        "steps": [
+          "Two adult tickets and one child ticket cost $29. One adult and two child tickets cost $25. Let \\(a\\) and \\(c\\) be their prices, giving \\(2a+c=29\\) and \\(a+2c=25\\).",
+          "Double the second equation, then subtract the first to obtain \\(3c=21\\). Thus \\(c=7\\) and \\(a=11\\), and the prices satisfy both totals."
+        ]
+      },
+      "check": "Multiply every term of an equation, including the constant. Check the resulting pair in both starting equations."
     }
   ],
   "review": [

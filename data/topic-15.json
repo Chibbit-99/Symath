@@ -118,7 +118,15 @@
       "details": [
         "For direct variation, the ratio \\(y/x\\) remains constant for non-zero \\(x\\), and the graph is a straight line through the origin. For inverse variation, the product \\(xy\\) remains constant, and the graph is a curve with excluded zero input.",
         "If \\(y=15\\) when \\(x=3\\) in direct variation, \\(k=5\\) and \\(y=5x\\). If the same values instead describe inverse variation, \\(k=45\\) and \\(y=45/x\\). Use another known pair to decide which relationship fits."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Modelling travel time at different speeds",
+        "steps": [
+          "A cyclist travels a fixed 30 km. Time \\(t\\) in hours and speed \\(v\\) in kilometres per hour satisfy \\(vt=30\\), so time varies inversely with speed.",
+          "At 12 km/h the trip takes \\(30/12=2.5\\) hours, and doubling the speed to 24 km/h halves the time to 1.25 hours. By comparison, distance varies directly with time at a fixed speed."
+        ]
+      },
+      "check": "Read which quantity is being held fixed. The same three quantities can give a direct or an inverse variation depending on the situation."
     }
   ],
   "review": [

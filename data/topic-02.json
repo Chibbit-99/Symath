@@ -119,7 +119,15 @@
         "The hypotenuse is opposite the right angle and is always the longest side. The labels opposite and adjacent depend on the chosen acute angle, so they change if you switch to the other angle. Similar triangles share corresponding angles and proportional sides.",
         "Choose the ratio that uses the two sides you know or need. For sides 3, 4 and 5, relative to the angle opposite 3, \\(\\sin\\theta=3/5\\), \\(\\cos\\theta=4/5\\) and \\(\\tan\\theta=3/4\\). Check that sine and cosine are less than 1 for an acute angle."
       ],
-      "diagram": "triangle"
+      "diagram": "triangle",
+      "guidedExample": {
+        "title": "Finding a ratio after switching angles",
+        "steps": [
+          "A right triangle has legs 5 and 12 and hypotenuse 13. Choose the acute angle \\(\\theta\\) across from the leg of length 5. The opposite side is 5 and the adjacent leg is 12.",
+          "This gives \\(\\sin\\theta=5/13\\) and \\(\\tan\\theta=5/12\\). At the other acute angle, the same 5 is adjacent, so tangent becomes \\(12/5\\)."
+        ]
+      },
+      "check": "Adjacent here means the leg touching the angle. The hypotenuse also touches the angle, but it has its own name."
     },
     {
       "id": "2-2-solving-right-triangles",
@@ -235,7 +243,15 @@
         "Sketch the triangle and label the known angle, sides and the unknown before choosing a formula. Multiplication finds a side when the unknown is in the numerator; rearrangement may be needed when it is in the denominator.",
         "For an unknown angle, divide the appropriate sides first, then apply the inverse function. If opposite is 7 and adjacent is 10, \\(\\theta=\\tan^{-1}(7/10)\\approx35.0^\\circ\\). Set your calculator to degrees, and remember that 30 minutes means half a degree."
       ],
-      "diagram": "triangle"
+      "diagram": "triangle",
+      "guidedExample": {
+        "title": "Finding the original length from a projection",
+        "steps": [
+          "A ladder reaches 4 m up a wall and makes a \\(65^\\circ\\) angle with the ground. The vertical side is opposite and the ladder is the hypotenuse.",
+          "Write \\(\\sin65^\\circ=4/L\\). Multiply by \\(L\\) and divide by \\(\\sin65^\\circ\\) to get \\(L=4/\\sin65^\\circ\\approx4.41\\) m."
+        ]
+      },
+      "check": "Draw the triangle first and label where the angle is given. The ladder length should exceed the 4 m vertical rise."
     },
     {
       "id": "2-3-2-4-elevation-depression-and-bearings",
@@ -351,7 +367,15 @@
         "The angle of elevation is measured upward from a horizontal line of sight; the angle of depression is measured downward from a horizontal. Those horizontals are parallel, which can provide an equal alternate angle inside a triangle.",
         "A true bearing is a three-digit angle measured clockwise from north: east is 090° and south is 180°. A compass bearing such as N30°E begins at north and turns 30° toward east. Draw north lines at the relevant locations before resolving distances."
       ],
-      "diagram": "elevation"
+      "diagram": "elevation",
+      "guidedExample": {
+        "title": "Turning a bearing into east and north components",
+        "steps": [
+          "A walker travels 200 m on a true bearing of \\(030^\\circ\\). The angle is measured from the north line, so the northward component is adjacent and the eastward component is opposite.",
+          "Northward distance is \\(200\\cos30^\\circ\\approx173.2\\) m and eastward distance is \\(200\\sin30^\\circ=100\\) m. The return bearing is \\(210^\\circ\\)."
+        ]
+      },
+      "check": "Adding \\(180^\\circ\\) reverses direction. Subtract \\(360^\\circ\\) if needed to return to the range from \\(000^\\circ\\) through \\(359^\\circ\\)."
     },
     {
       "id": "2-5-three-dimensional-problems",
@@ -467,7 +491,15 @@
         "A space diagonal does not lie on a single face. Find a diagonal in the base first, then combine it with the vertical edge to form a second right triangle. The same reasoning works in a rectangular room or box.",
         "In a prism of length 6, width 8 and height 24, the base diagonal is \\(\\sqrt{6^2+8^2}=10\\), and the space diagonal is \\(\\sqrt{10^2+24^2}=26\\). To find an angle to the floor, use the height and base diagonal with tangent."
       ],
-      "diagram": "prism"
+      "diagram": "prism",
+      "guidedExample": {
+        "title": "Finding the angle of a space diagonal",
+        "steps": [
+          "A box has a 9 m by 12 m floor and height 8 m. The floor diagonal is \\(\\sqrt{9^2+12^2}=15\\) m. Rotate the prism diagram to see how the floor diagonal and vertical edge meet.",
+          "The space diagonal is \\(\\sqrt{15^2+8^2}=17\\) m. Its angle to the floor is \\(\\tan^{-1}(8/15)\\approx28.1^\\circ\\), using the floor diagonal as the adjacent side."
+        ]
+      },
+      "check": "The angle to the floor uses the diagonal's projection onto the floor. A single horizontal edge only works when that edge is the whole projection."
     }
   ],
   "review": [

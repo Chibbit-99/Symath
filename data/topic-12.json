@@ -118,7 +118,15 @@
       "details": [
         "Choose a method suited to the equation: factor when factors are apparent, complete the square to expose a squared expression, or use the quadratic formula for any equation with non-zero leading coefficient. The equation must first be expressed as \\(ax^2+bx+c=0\\).",
         "The discriminant \\(b^2-4ac\\) determines the number of real roots: positive gives two, zero gives one repeated root, and negative gives none. In a context such as length or time, check each algebraic root and reject values that violate the problem's conditions."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Completing the square",
+        "steps": [
+          "To solve \\(x^2+6x-7=0\\), move 7 across, halve the coefficient 6 and add its square, 9, to both sides.",
+          "The result is \\((x+3)^2=16\\), so \\(x+3=\\pm4\\) and the solutions are \\(1\\) and \\(-7\\). The discriminant is positive, in agreement with the two distinct solutions."
+        ]
+      },
+      "check": "When taking a square root of both sides of an equation, include both signs for the unknown unless the context requires one."
     }
   ],
   "review": [

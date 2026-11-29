@@ -118,7 +118,15 @@
       "details": [
         "Clear fractions by multiplying every term on both sides by the lowest common multiple of the denominators. Then expand, gather variable terms on one side and constants on the other, and divide by the variable's coefficient.",
         "In a word problem define the variable before forming the equation. If three tickets and a $5 fee cost $29, \\(3x+5=29\\), giving \\(x=8\\). Substitute 8 back into the original equation and explain that each ticket costs $8."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Clearing two different denominators",
+        "steps": [
+          "Solve \\(\\frac{x+3}{4}+\\frac{x-1}{2}=5\\). Multiply every term by 4 to get \\(x+3+2(x-1)=20\\).",
+          "Expand and collect terms: \\(3x+1=20\\), so \\(x=19/3\\). Substitution gives \\(7/3+8/3=5\\), which checks the result."
+        ]
+      },
+      "check": "Clearing denominators changes both sides. Leaving the 5 unchanged would solve a different equation."
     },
     {
       "id": "7-3-inequalities",
@@ -233,7 +241,15 @@
       "details": [
         "An inequality describes a set of solutions rather than necessarily one value. The same addition or subtraction can be performed on both sides. Multiplying or dividing by a negative reverses the ordering, so the inequality symbol must flip.",
         "For \\(-3x\\le12\\), division by −3 gives \\(x\\ge-4\\). A closed dot at −4 and a ray to the right show all solutions. An open dot is used when the boundary itself is excluded, as with a strict inequality."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Solving and checking an inequality",
+        "steps": [
+          "Start with \\(7-3x\\ge16\\) and subtract 7 on both sides. Then divide \\(-3x\\ge9\\) by \\(-3\\), reversing the sign to get \\(x\\le-3\\).",
+          "Draw a filled point at \\(-3\\) and shade to the left. Test \\(x=-4\\), which gives \\(19\\ge16\\), and \\(x=0\\), which does not satisfy the original inequality."
+        ]
+      },
+      "check": "Subtracting a value from both sides preserves order. Multiplying or dividing both sides by a negative value reverses it."
     },
     {
       "id": "7-4-rearranging-formulas",
@@ -348,7 +364,15 @@
       "details": [
         "Identify the new subject and undo operations in reverse order, applying each step to the entire other side. If a variable occurs in several terms, factor it out before dividing. State any restrictions needed to avoid division by zero.",
         "For \\(A=lw\\), divide both sides by \\(w\\) to obtain \\(l=A/w\\), provided \\(w\\ne0\\). Substituting values into either equivalent form should give the same result. For squared lengths, choose the non-negative root when the context requires it."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Isolating a variable that occurs twice",
+        "steps": [
+          "To make \\(x\\) the subject of \\(ax+b=cx+d\\), subtract \\(cx\\) and \\(b\\) to obtain \\(ax-cx=d-b\\).",
+          "Factor the left side and divide to get \\(x=(d-b)/(a-c)\\) if \\(a\\ne c\\). When \\(a=c\\), the original equation reduces to checking whether \\(b=d\\)."
+        ]
+      },
+      "check": "Never divide by an expression that may be zero without stating the restriction. Address the zero case separately when it is possible."
     },
     {
       "id": "7-5-quadratic-equation-foundations",
@@ -463,7 +487,15 @@
       "details": [
         "An equation such as \\(x^2=25\\) has two real solutions because both 5 and −5 square to 25. If the right side is zero there is one repeated solution; if it is negative there is no real solution.",
         "To solve by factorisation, first write the equation equal to zero. Then use the zero-product rule: if \\((x-4)(x+2)=0\\), either \\(x=4\\) or \\(x=-2\\). Substitute both answers back into the original equation to verify them."
-      ]
+      ],
+      "guidedExample": {
+        "title": "Finding a length with a quadratic equation",
+        "steps": [
+          "A rectangle has length \\(x+3\\), width \\(x\\) and area 40. Write \\(x(x+3)=40\\), then move all terms to one side and factor as \\((x+8)(x-5)=0\\).",
+          "The roots are \\(-8\\) and 5. A width must be positive, so take 5. The corresponding length is 8 and the area checks as \\(8\\times5=40\\)."
+        ]
+      },
+      "check": "You can only apply the zero-product rule when the product equals zero. Explain any restriction that rules out one of the roots."
     }
   ],
   "review": [

@@ -119,7 +119,15 @@
         "On the Cartesian plane, horizontal change is \\(\\Delta x\\) and vertical change is \\(\\Delta y\\). Gradient is rise divided by run, provided the run is not zero. The midpoint averages the coordinates separately, and the distance formula follows from Pythagoras.",
         "For points \\((1,2)\\) and \\((5,5)\\), the changes are 4 and 3, so gradient is \\(3/4\\), midpoint is \\((3,3.5)\\), and distance is 5. A vertical interval has zero run and its gradient is undefined."
       ],
-      "diagram": "coordinates"
+      "diagram": "coordinates",
+      "guidedExample": {
+        "title": "Reading the direction of a slope",
+        "steps": [
+          "From \\(A=(-2,5)\\) to \\(B=(4,2)\\), the horizontal change is 6 and the vertical change is \\(-3\\). The gradient is \\(-3/6=-1/2\\).",
+          "The midpoint is \\((1,3.5)\\) and the distance is \\(\\sqrt{6^2+(-3)^2}=3\\sqrt5\\). The segment goes downhill as you move from left to right."
+        ]
+      },
+      "check": "Subtract the coordinates in the same order for rise and run. Reversing both differences leaves the gradient the same."
     },
     {
       "id": "9-5-9-7-graphing-straight-lines",
@@ -235,7 +243,15 @@
         "In slope-intercept form, the constant is where the graph crosses the vertical axis; the coefficient of \\(x\\) gives the vertical change for each increase of one in \\(x\\). A table of at least two points can be used to draw the line, then a third point can check it.",
         "For \\(y=-2x+4\\), start at \\((0,4)\\), then move right one and down two to \\((1,2)\\). A horizontal line has equation \\(y=c\\), while a vertical line has equation \\(x=c\\) and cannot be written in slope-intercept form."
       ],
-      "diagram": "coordinates"
+      "diagram": "coordinates",
+      "guidedExample": {
+        "title": "Graphing with intercepts",
+        "steps": [
+          "For \\(2x+3y=12\\), set \\(x=0\\) to find the vertical intercept \\((0,4)\\) and set \\(y=0\\) to find the horizontal intercept \\((6,0)\\).",
+          "Join these points. The gradient is \\((0-4)/(6-0)=-2/3\\). Check it by rearranging the original equation to \\(y=-\\frac23x+4\\)."
+        ]
+      },
+      "check": "An \\(x\\)-intercept is on the horizontal axis, so its \\(y\\)-coordinate is zero. Setting \\(x=0\\) instead gives the \\(y\\)-intercept."
     },
     {
       "id": "9-8-9-11-line-equations-and-coordinate-problems",
@@ -351,7 +367,15 @@
         "Parallel non-vertical lines have equal gradients. Perpendicular non-vertical lines have gradients whose product is −1: take the negative reciprocal. Horizontal and vertical lines are perpendicular, but their gradients require special handling.",
         "To find a line through \\((2,3)\\) with gradient 4, substitute into point-slope form: \\(y-3=4(x-2)\\), giving \\(y=4x-5\\). Verify the point satisfies the resulting equation and interpret the intercept in the context."
       ],
-      "diagram": "coordinates"
+      "diagram": "coordinates",
+      "guidedExample": {
+        "title": "Constructing a perpendicular bisector",
+        "steps": [
+          "A segment from \\((0,1)\\) to \\((4,3)\\) has midpoint \\((2,2)\\) and gradient \\(1/2\\). The perpendicular gradient is \\(-2\\).",
+          "Use point-slope form at the midpoint: \\(y-2=-2(x-2)\\), hence \\(y=-2x+6\\). The midpoint satisfies both the original segment's line and the bisector."
+        ]
+      },
+      "check": "Taking the reciprocal alone misses the sign change. For a horizontal segment the bisector is vertical, so write \\(x\\) equal to the midpoint's horizontal coordinate."
     }
   ],
   "review": [
