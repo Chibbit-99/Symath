@@ -199,7 +199,19 @@
         {
           "title": "Prove lines are parallel",
           "prompt": "A transversal crosses lines l and m. A pair of corresponding angles are both 68°. Explain why l and m are parallel, then find the angle adjacent to the 68° angle on line m.",
-          "solution": "Equal corresponding angles imply l ∥ m by the converse corresponding-angles theorem. The adjacent angle forms a straight line with 68°, so it is 180°−68° = 112°."
+          "solution": "Equal corresponding angles imply l ∥ m by the converse corresponding-angles theorem. The adjacent angle forms a straight line with 68°, so it is 180°−68° = 112°.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Equal corresponding angles formed by a transversal establish what?",
+            "choices": [
+              "The lines are perpendicular",
+              "The angles are both 90°",
+              "All four lines have equal lengths",
+              "The two lines are parallel"
+            ],
+            "answer": 3,
+            "explanation": "The converse corresponding-angles theorem establishes parallel lines."
+          }
         }
       ],
       "proofPractice": [
@@ -439,7 +451,19 @@
         {
           "title": "Prove a triangle angle sum",
           "prompt": "Draw a triangle ABC. Through A draw a line parallel to BC. Use alternate angles to explain why angles A, B and C sum to 180°.",
-          "solution": "The angles at B and C equal the alternate angles at A formed by the parallel line. These two angles and angle A lie on a straight line, so their sum is 180°."
+          "solution": "The angles at B and C equal the alternate angles at A formed by the parallel line. These two angles and angle A lie on a straight line, so their sum is 180°.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "In the angle-sum proof, why do the three angles at A total 180°?",
+            "choices": [
+              "The sides are equal",
+              "They are vertically opposite",
+              "They lie adjacent on a straight line",
+              "They are all 60°"
+            ],
+            "answer": 2,
+            "explanation": "The two transferred angles and angle A form a straight angle."
+          }
         }
       ],
       "proofPractice": [
@@ -629,12 +653,36 @@
         {
           "title": "Write a congruence proof",
           "prompt": "In triangle ABC, AB = AC and D is the midpoint of BC. Prove \\(\\angle BAD=\\angle DAC\\), listing each equality and the congruence test.",
-          "solution": "AB = AC (given), BD = DC (midpoint) and AD = AD (common side). Therefore triangles ABD and ACD are congruent by SSS. The angles at A correspond, so they are equal."
+          "solution": "AB = AC (given), BD = DC (midpoint) and AD = AD (common side). Therefore triangles ABD and ACD are congruent by SSS. The angles at A correspond, so they are equal.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "AB=AC, BD=DC and AD is common. Which test shows triangles ABD and ACD are congruent?",
+            "choices": [
+              "Equal area",
+              "SSS",
+              "AAA",
+              "RHS without a right angle"
+            ],
+            "answer": 1,
+            "explanation": "All three pairs of corresponding sides are equal."
+          }
         },
         {
           "title": "Prove the base angles of an isosceles triangle",
           "prompt": "In triangle ABC, AB = AC. D is the midpoint of BC. Prove that angle ABC equals angle BCA and state your congruence test.",
-          "solution": "AB = AC by assumption, BD = DC because D is the midpoint, and AD is common. Triangles ABD and ACD are congruent by SSS. Their corresponding angles at B and C are equal."
+          "solution": "AB = AC by assumption, BD = DC because D is the midpoint, and AD is common. Triangles ABD and ACD are congruent by SSS. Their corresponding angles at B and C are equal.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "For AB=AC and midpoint D of BC, which conclusion follows after proving triangles ABD and ACD congruent?",
+            "choices": [
+              "∠ABC=∠BCA",
+              "AB=BC",
+              "BC=AD",
+              "Every angle is 60°"
+            ],
+            "answer": 0,
+            "explanation": "The two base angles are corresponding angles of congruent triangles."
+          }
         }
       ],
       "mixedPractice": [
@@ -900,12 +948,36 @@
         {
           "title": "Prove a quadrilateral is a parallelogram",
           "prompt": "Quadrilateral ABCD has diagonals that bisect at O. Show that AB is parallel to CD and explain how to establish the remaining pair.",
-          "solution": "AO = OC and BO = OD. The vertically opposite angles at O are equal, so triangles AOB and COD are congruent by SAS. Corresponding alternate angles are equal, giving AB ∥ CD. Apply the same reasoning to triangles AOD and COB for AD ∥ BC."
+          "solution": "AO = OC and BO = OD. The vertically opposite angles at O are equal, so triangles AOB and COD are congruent by SAS. Corresponding alternate angles are equal, giving AB ∥ CD. Apply the same reasoning to triangles AOD and COB for AD ∥ BC.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "If diagonals bisect at O, why can opposite triangles AOB and COD be congruent?",
+            "choices": [
+              "Two pairs of half-diagonals and the included vertical angles are equal",
+              "All angles are right angles",
+              "The quadrilateral has equal area halves by itself",
+              "The sides are all given equal"
+            ],
+            "answer": 0,
+            "explanation": "The half-diagonal pairs and vertically opposite angles satisfy SAS."
+          }
         },
         {
           "title": "Prove a parallelogram property",
           "prompt": "In parallelogram ABCD, prove that opposite sides AB and CD have equal lengths. Draw diagonal AC and justify each angle equality.",
-          "solution": "AB ∥ CD and BC ∥ AD. Therefore ∠BAC = ∠DCA and ∠BCA = ∠DAC by alternate angles. AC is common, so triangles BAC and DCA are congruent by ASA. Corresponding sides AB and CD are equal."
+          "solution": "AB ∥ CD and BC ∥ AD. Therefore ∠BAC = ∠DCA and ∠BCA = ∠DAC by alternate angles. AC is common, so triangles BAC and DCA are congruent by ASA. Corresponding sides AB and CD are equal.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "In the parallelogram proof, what gives AB=CD after the triangles are shown congruent?",
+            "choices": [
+              "All quadrilateral sides are equal",
+              "The diagonals must be equal",
+              "Both sides form 180°",
+              "Corresponding sides of congruent triangles"
+            ],
+            "answer": 3,
+            "explanation": "The established triangle congruence pairs AB with CD."
+          }
         }
       ],
       "mixedPractice": [

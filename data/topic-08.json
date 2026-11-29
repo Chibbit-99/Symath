@@ -164,12 +164,36 @@
         {
           "title": "Design a prism net",
           "prompt": "Draw a net for a 2 × 3 × 4 rectangular prism, label every edge length and calculate its surface area. Explain why your net has no missing or duplicate faces.",
-          "solution": "A valid net contains two 2×3 rectangles, two 2×4 rectangles and two 3×4 rectangles arranged to fold without overlap. The total area is \\(2(6+8+12)=52\\) square units. Several net layouts are possible."
+          "solution": "A valid net contains two 2×3 rectangles, two 2×4 rectangles and two 3×4 rectangles arranged to fold without overlap. The total area is \\(2(6+8+12)=52\\) square units. Several net layouts are possible.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "What is the surface area of a 2 × 3 × 4 rectangular prism?",
+            "choices": [
+              "24 square units",
+              "26 square units",
+              "48 square units",
+              "52 square units"
+            ],
+            "answer": 3,
+            "explanation": "Add both faces of each size: 2(6+8+12)=52."
+          }
         },
         {
           "title": "Draw and assess a prism net",
           "prompt": "Draw a net for a 2 × 3 × 4 rectangular prism, identify each pair of opposite faces, then find the surface area.",
-          "solution": "A valid net contains two 2×3, two 2×4 and two 3×4 rectangles joined so that they fold without overlap. The surface area is 2(6+8+12)=52 square units. More than one net arrangement is possible."
+          "solution": "A valid net contains two 2×3, two 2×4 and two 3×4 rectangles joined so that they fold without overlap. The surface area is 2(6+8+12)=52 square units. More than one net arrangement is possible.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "How many rectangular faces must a net of a rectangular prism contain?",
+            "choices": [
+              "5",
+              "8",
+              "6",
+              "4"
+            ],
+            "answer": 2,
+            "explanation": "The prism has three pairs of opposite faces."
+          }
         }
       ],
       "mixedPractice": [
@@ -417,7 +441,19 @@
         {
           "title": "Surface area of a square pyramid",
           "prompt": "A right square pyramid has base edge 6 cm and perpendicular height 4 cm. Find its slant height and total surface area.",
-          "solution": "Half a base edge is 3 cm, so the slant height is \\(\\sqrt{3^2+4^2}=5\\) cm. Four triangular faces each have area \\(\\frac12(6)(5)=15\\) cm². Add the 36 cm² base for 96 cm²."
+          "solution": "Half a base edge is 3 cm, so the slant height is \\(\\sqrt{3^2+4^2}=5\\) cm. Four triangular faces each have area \\(\\frac12(6)(5)=15\\) cm². Add the 36 cm² base for 96 cm².",
+          "check": {
+            "id": "activity-01",
+            "prompt": "A square pyramid has base edge 6 cm and perpendicular height 4 cm. What is its slant height?",
+            "choices": [
+              "7 cm",
+              "12 cm",
+              "5 cm",
+              "10 cm"
+            ],
+            "answer": 2,
+            "explanation": "Use half the base edge, 3 cm: √(3²+4²)=5 cm."
+          }
         }
       ]
     },
@@ -580,12 +616,36 @@
         {
           "title": "Volume of a semicircular prism",
           "prompt": "A prism has a semicircular cross-section of radius 2 cm and a length of 10 cm. Calculate its exact volume and its volume to one decimal place.",
-          "solution": "The cross-sectional area is \\(\\frac12\\pi(2)^2=2\\pi\\) cm². Multiply by 10 cm to get \\(20\\pi\\) cm³, approximately 62.8 cm³."
+          "solution": "The cross-sectional area is \\(\\frac12\\pi(2)^2=2\\pi\\) cm². Multiply by 10 cm to get \\(20\\pi\\) cm³, approximately 62.8 cm³.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "A semicircular prism has radius 2 cm and length 10 cm. What is its exact volume?",
+            "choices": [
+              "4π cm³",
+              "20π cm³",
+              "40π cm³",
+              "10π cm³"
+            ],
+            "answer": 1,
+            "explanation": "Half the circular cross-section is 2π cm²; multiply by 10 cm."
+          }
         },
         {
           "title": "Calculate a composite volume",
           "prompt": "A solid is a radius-3 cm cylinder of height 4 cm topped by a radius-3 cm hemisphere. Calculate the exact total volume and the volume in millilitres to one decimal place.",
-          "solution": "The cylinder volume is \\(\\pi(3^2)(4)=36\\pi\\) cm³. The hemisphere is \\(\\frac23\\pi(3^3)=18\\pi\\) cm³, giving \\(54\\pi\\approx169.6\\) cm³ or 169.6 mL."
+          "solution": "The cylinder volume is \\(\\pi(3^2)(4)=36\\pi\\) cm³. The hemisphere is \\(\\frac23\\pi(3^3)=18\\pi\\) cm³, giving \\(54\\pi\\approx169.6\\) cm³ or 169.6 mL.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "A cylinder has volume 36π cm³ and its hemispherical top has volume 18π cm³. What is the combined volume?",
+            "choices": [
+              "54π cm³",
+              "18π cm³",
+              "72π cm³",
+              "36π cm³"
+            ],
+            "answer": 0,
+            "explanation": "The non-overlapping volumes add to 54π cm³."
+          }
         }
       ],
       "mixedPractice": [

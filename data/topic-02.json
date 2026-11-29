@@ -561,7 +561,19 @@
         {
           "title": "Clinometer investigation",
           "prompt": "Build the protractor-and-straw clinometer described above. Check it reads zero when sighting horizontally. Measure a target's horizontal distance and angle of elevation, estimate its height above eye level, then add your eye height. Record your diagram, units and assumptions.",
-          "solution": "Example: distance 12 m, angle 30°, eye height 1.5 m. Height is \\(12\\tan30^\\circ+1.5\\approx8.43\\) m. A different real measurement gives a different result."
+          "solution": "Example: distance 12 m, angle 30°, eye height 1.5 m. Height is \\(12\\tan30^\\circ+1.5\\approx8.43\\) m. A different real measurement gives a different result.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "In the clinometer example, distance is 12 m, elevation is 30°, and eye height is 1.5 m. Which expression gives the total height?",
+            "choices": [
+              "12 sin 30° − 1.5",
+              "12/tan 30°",
+              "12 + 1.5 tan 30°",
+              "12 tan 30° + 1.5"
+            ],
+            "answer": 3,
+            "explanation": "The tangent gives height above eye level; add eye height."
+          }
         }
       ],
       "mixedPractice": [
@@ -759,7 +771,19 @@
         {
           "title": "A bearing with elevation in three dimensions",
           "prompt": "From a point, a target is 30 m east, 40 m north and 50 m higher. Find the horizontal distance, true bearing and angle of elevation.",
-          "solution": "The horizontal distance is \\(\\sqrt{30^2+40^2}=50\\) m. The bearing is \\(\\tan^{-1}(30/40)\\approx036.9^\\circ\\). The angle of elevation is \\(\\tan^{-1}(50/50)=45^\\circ\\). The bearing is measured clockwise from north."
+          "solution": "The horizontal distance is \\(\\sqrt{30^2+40^2}=50\\) m. The bearing is \\(\\tan^{-1}(30/40)\\approx036.9^\\circ\\). The angle of elevation is \\(\\tan^{-1}(50/50)=45^\\circ\\). The bearing is measured clockwise from north.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "A target is 30 m east, 40 m north and 50 m higher. What is its angle of elevation?",
+            "choices": [
+              "60°",
+              "90°",
+              "45°",
+              "30°"
+            ],
+            "answer": 2,
+            "explanation": "The horizontal distance is 50 m and tan θ = 50/50 = 1."
+          }
         }
       ],
       "mixedPractice": [

@@ -213,7 +213,19 @@
         {
           "title": "Explain a sampling limitation",
           "prompt": "A school surveys only students in its chess club about their favourite lunchtime activity and uses the result to describe the whole school. Explain one limitation and suggest a better sampling method.",
-          "solution": "Chess-club members may have preferences different from other students, so the sample is likely biased. Randomly select students across relevant year groups or classes and report how many respond."
+          "solution": "Chess-club members may have preferences different from other students, so the sample is likely biased. Randomly select students across relevant year groups or classes and report how many respond.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Why may a survey only of chess-club members misrepresent the whole school?",
+            "choices": [
+              "Chess preferences determine all students' preferences",
+              "The sample may be biased",
+              "A sample always equals the population",
+              "It guarantees every student responds"
+            ],
+            "answer": 1,
+            "explanation": "Club membership can be associated with preferences, so the sample may not be representative."
+          }
         }
       ]
     },
@@ -392,17 +404,53 @@
         {
           "title": "Draw and compare box plots",
           "prompt": "Using median-of-halves quartiles, draw parallel box plots on one scale for A = 1,2,3,4,5,6,7,8 and B = 2,3,4,4,4,5,6,7. Compare centres and IQRs.",
-          "solution": "A has five-number summary (1,2.5,4.5,6.5,8), IQR 4. B has (2,3.5,4,5.5,7), IQR 2. Draw a box between each Q1 and Q3 with a median line and whiskers to its endpoints. A has a slightly higher median and a wider middle half."
+          "solution": "A has five-number summary (1,2.5,4.5,6.5,8), IQR 4. B has (2,3.5,4,5.5,7), IQR 2. Draw a box between each Q1 and Q3 with a median line and whiskers to its endpoints. A has a slightly higher median and a wider middle half.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "For A, Q1=2.5 and Q3=6.5. What is the IQR?",
+            "choices": [
+              "4",
+              "9",
+              "2.5",
+              "6.5"
+            ],
+            "answer": 0,
+            "explanation": "The interquartile range is Q3−Q1=4."
+          }
         },
         {
           "title": "Read a frequency display",
           "prompt": "A dot plot has values 1, 2, 3 and 4 with frequencies 2, 2, 2 and 2 respectively. Use the median-of-halves convention to find the five-number summary and IQR.",
-          "solution": "The ordered data are 1,1,2,2,3,3,4,4. The summary is (1,1.5,2.5,3.5,4), and the IQR is 2. Plot the box from 1.5 to 3.5, with median line 2.5."
+          "solution": "The ordered data are 1,1,2,2,3,3,4,4. The summary is (1,1.5,2.5,3.5,4), and the IQR is 2. Plot the box from 1.5 to 3.5, with median line 2.5.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "For 1,1,2,2,3,3,4,4, what is the median?",
+            "choices": [
+              "2",
+              "3",
+              "1.5",
+              "2.5"
+            ],
+            "answer": 3,
+            "explanation": "Average the fourth and fifth observations: (2+3)/2."
+          }
         },
         {
           "title": "Read quartiles from a frequency table",
           "prompt": "The values 1, 2, 3 and 4 occur with frequencies 2, 2, 2 and 2. Using the median-of-halves convention, find the five-number summary and IQR.",
-          "solution": "The ordered values are 1,1,2,2,3,3,4,4. The five-number summary is (1,1.5,2.5,3.5,4), giving IQR 3.5−1.5=2."
+          "solution": "The ordered values are 1,1,2,2,3,3,4,4. The five-number summary is (1,1.5,2.5,3.5,4), giving IQR 3.5−1.5=2.",
+          "check": {
+            "id": "activity-03",
+            "prompt": "For 1,1,2,2,3,3,4,4 using median-of-halves quartiles, what is Q1?",
+            "choices": [
+              "3.5",
+              "1",
+              "1.5",
+              "2.5"
+            ],
+            "answer": 2,
+            "explanation": "The lower half is 1,1,2,2 and its middle pair averages to 1.5."
+          }
         }
       ],
       "mixedPractice": [

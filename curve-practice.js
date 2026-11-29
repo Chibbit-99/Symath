@@ -3,7 +3,7 @@
 function renderCurvePractice(lesson) {
   if (!lesson.curvePractice?.length) return '';
   return `<section class="curve-practice"><h3>Plot points on an inverse-variation curve</h3>
-    <p>Select three grid intersections or enter coordinates. The app checks the points; sketch the smooth curve separately.</p>
+    <p>Select three grid intersections or enter coordinates. The app checks whether each point lies on the curve.</p>
     ${lesson.curvePractice.map((task,index) => `<section class="curve-task" data-curve-index="${index}"><h4>${mathText(task.prompt)}</h4>
       <svg class="curve-grid" viewBox="0 0 360 360" role="img" aria-label="Grid from zero to six on both axes. Select three points or enter the coordinates below."></svg>
       <form class="curve-form"><div class="curve-fields">${[1,2,3].map(n => `<label>Point ${n}, x <input name="x${n}" type="number" min="0" max="6" step="1" required></label><label>Point ${n}, y <input name="y${n}" type="number" min="0" max="6" step="1" required></label>`).join('')}</div>

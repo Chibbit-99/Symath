@@ -213,7 +213,19 @@
         {
           "title": "Solve a multi-step equation",
           "prompt": "Solve \\(\\frac{x+3}{4}+\\frac{x-1}{2}=5\\) and check the answer in the original equation.",
-          "solution": "Multiply by 4 to get x+3+2x−2=20, so 3x=19 and x=19/3. Substitution gives 7/3+8/3=5."
+          "solution": "Multiply by 4 to get x+3+2x−2=20, so 3x=19 and x=19/3. Substitution gives 7/3+8/3=5.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Solve (x+3)/4+(x−1)/2=5.",
+            "choices": [
+              "x=3",
+              "x=7/3",
+              "x=19/3",
+              "x=19"
+            ],
+            "answer": 2,
+            "explanation": "Multiplying by 4 gives 3x+1=20."
+          }
         }
       ]
     },
@@ -360,12 +372,36 @@
         {
           "title": "Represent an inequality",
           "prompt": "Solve \\(7-3x\\ge16\\), draw its solution on a number line, and verify one value inside and one value outside the solution set.",
-          "solution": "Subtract 7 and divide by −3, reversing the sign: \\(x\\le-3\\). Use a filled point at −3 and shade left. x = −4 satisfies 19 ≥ 16, while x = 0 gives the false statement 7 ≥ 16."
+          "solution": "Subtract 7 and divide by −3, reversing the sign: \\(x\\le-3\\). Use a filled point at −3 and shade left. x = −4 satisfies 19 ≥ 16, while x = 0 gives the false statement 7 ≥ 16.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Which number-line description represents x≤−3?",
+            "choices": [
+              "Open circle at 3 and shade right",
+              "Filled circle at −3 and shade left",
+              "Open circle at −3 and shade left",
+              "Filled circle at −3 and shade right"
+            ],
+            "answer": 1,
+            "explanation": "The inequality includes −3 and values less than it."
+          }
         },
         {
           "title": "Draw and verify an inequality",
           "prompt": "Solve \\(7-3x\\ge16\\), draw its solution on a number line and check one value on each side of the boundary.",
-          "solution": "Subtract 7, then divide by −3 and reverse the sign: x≤−3. Use a closed point at −3 and shade left. x=−4 gives 19≥16; x=0 gives the false statement 7≥16."
+          "solution": "Subtract 7, then divide by −3 and reverse the sign: x≤−3. Use a closed point at −3 and shade left. x=−4 gives 19≥16; x=0 gives the false statement 7≥16.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "Which value satisfies 7−3x≥16?",
+            "choices": [
+              "−4",
+              "0",
+              "2",
+              "4"
+            ],
+            "answer": 0,
+            "explanation": "For x=−4 the left side is 19, which is at least 16."
+          }
         }
       ],
       "mixedPractice": [
@@ -562,12 +598,36 @@
         {
           "title": "Rearrange a formula",
           "prompt": "Make r the subject of \\(V=\\pi r^2h\\), where V ≥ 0 and h > 0, and explain why you chose a particular square root.",
-          "solution": "Divide by \\(\\pi h\\) to get \\(r^2=V/(\\pi h)\\). A radius is non-negative, so \\(r=\\sqrt{V/(\\pi h)}\\)."
+          "solution": "Divide by \\(\\pi h\\) to get \\(r^2=V/(\\pi h)\\). A radius is non-negative, so \\(r=\\sqrt{V/(\\pi h)}\\).",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Given V=πr²h, V≥0 and h>0, what is the non-negative radius?",
+            "choices": [
+              "√(V/(πh))",
+              "V/(πh)",
+              "±V/(πh)",
+              "√(πh/V)"
+            ],
+            "answer": 0,
+            "explanation": "Divide by πh and take the non-negative square root."
+          }
         },
         {
           "title": "Rearrange a formula with repeated variables",
           "prompt": "Make x the subject of \\(ax+b=cx+d\\), giving the restriction needed for your final division.",
-          "solution": "Collect the x terms: ax−cx=d−b. Factor x(a−c)=d−b, so \\(x=(d-b)/(a-c)\\) when a≠c. If a=c, inspect whether b=d to determine whether all or no values work."
+          "solution": "Collect the x terms: ax−cx=d−b. Factor x(a−c)=d−b, so \\(x=(d-b)/(a-c)\\) when a≠c. If a=c, inspect whether b=d to determine whether all or no values work.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "Solving ax+b=cx+d by division gives which expression for x, assuming a≠c?",
+            "choices": [
+              "(d+b)/(a−c)",
+              "(d−b)/(a+c)",
+              "d−b/a−c",
+              "(d−b)/(a−c)"
+            ],
+            "answer": 3,
+            "explanation": "Collect terms and factor x(a−c)=d−b."
+          }
         }
       ],
       "mixedPractice": [
@@ -814,7 +874,19 @@
         {
           "title": "Model and interpret a quadratic",
           "prompt": "A rectangle has width x and length x+3, and its area is 40. Write an equation, solve it and interpret any restrictions.",
-          "solution": "\\(x(x+3)=40\\), so \\(x^2+3x-40=(x+8)(x-5)=0\\). The roots are −8 and 5, but a length must be positive. The dimensions are 5 by 8."
+          "solution": "\\(x(x+3)=40\\), so \\(x^2+3x-40=(x+8)(x-5)=0\\). The roots are −8 and 5, but a length must be positive. The dimensions are 5 by 8.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "A rectangle has width x, length x+3 and area 40. What is its positive width?",
+            "choices": [
+              "−8",
+              "8",
+              "4",
+              "5"
+            ],
+            "answer": 3,
+            "explanation": "The equation factors as (x+8)(x−5)=0; lengths must be positive."
+          }
         }
       ]
     }

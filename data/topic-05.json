@@ -198,7 +198,19 @@
         {
           "title": "Simplify an expression with negative indices",
           "prompt": "Simplify \\(\\frac{6x^{-2}y^3}{3x^2y^{-1}}\\), using positive indices only, and state restrictions on x and y.",
-          "solution": "Divide coefficients and subtract indices: \\(2x^{-4}y^4=\\frac{2y^4}{x^4}\\). The original expression requires x ≠ 0 and y ≠ 0."
+          "solution": "Divide coefficients and subtract indices: \\(2x^{-4}y^4=\\frac{2y^4}{x^4}\\). The original expression requires x ≠ 0 and y ≠ 0.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "Simplify 6x⁻²y³/(3x²y⁻¹), with x and y nonzero.",
+            "choices": [
+              "2y⁴/x⁴",
+              "2y²/x⁴",
+              "2x⁴y⁴",
+              "2y⁴/x²"
+            ],
+            "answer": 0,
+            "explanation": "Divide coefficients and subtract exponents, then use positive indices."
+          }
         }
       ]
     },
@@ -395,7 +407,19 @@
         {
           "title": "Convert a recurring decimal",
           "prompt": "Convert \\(0.\\overline{36}\\) to a fraction in lowest terms. Show the multiplication and subtraction used to cancel the recurring part.",
-          "solution": "Let \\(x=0.363636\\ldots\\). Then \\(100x=36.363636\\ldots\\), so 99x=36 and \\(x=36/99=4/11\\)."
+          "solution": "Let \\(x=0.363636\\ldots\\). Then \\(100x=36.363636\\ldots\\), so 99x=36 and \\(x=36/99=4/11\\).",
+          "check": {
+            "id": "activity-01",
+            "prompt": "What is 0.363636… as a fraction?",
+            "choices": [
+              "36/100",
+              "3/11",
+              "4/9",
+              "4/11"
+            ],
+            "answer": 3,
+            "explanation": "Subtract x from 100x to obtain 99x=36, then simplify."
+          }
         }
       ]
     },
@@ -557,12 +581,36 @@
         {
           "title": "Equate rational and irrational parts",
           "prompt": "Find rational a and b if \\(2/(1+\\sqrt5)=a+b\\sqrt5\\). Show how you rationalise the denominator.",
-          "solution": "Multiply by the conjugate: \\(2(1-\\sqrt5)/(1-5)=(\\sqrt5-1)/2\\). Thus \\(a=-1/2\\) and \\(b=1/2\\)."
+          "solution": "Multiply by the conjugate: \\(2(1-\\sqrt5)/(1-5)=(\\sqrt5-1)/2\\). Thus \\(a=-1/2\\) and \\(b=1/2\\).",
+          "check": {
+            "id": "activity-01",
+            "prompt": "In 2/(1+√5)=a+b√5, with rational a and b, what are a and b?",
+            "choices": [
+              "a=2, b=1",
+              "a=−1, b=1",
+              "a=−1/2, b=1/2",
+              "a=1/2, b=−1/2"
+            ],
+            "answer": 2,
+            "explanation": "Rationalising gives (√5−1)/2."
+          }
         },
         {
           "title": "Simplify and rationalise a surd expression",
           "prompt": "Simplify \\(\\sqrt{12}+\\sqrt{27}\\), then rationalise \\(\\frac{1}{2+\\sqrt3}\\). Check the second result by multiplication.",
-          "solution": "\\(\\sqrt{12}+\\sqrt{27}=2\\sqrt3+3\\sqrt3=5\\sqrt3\\). Multiply by the conjugate to obtain \\(\\frac{2-\\sqrt3}{4-3}=2-\\sqrt3\\); multiplying by \\(2+\\sqrt3\\) gives 1."
+          "solution": "\\(\\sqrt{12}+\\sqrt{27}=2\\sqrt3+3\\sqrt3=5\\sqrt3\\). Multiply by the conjugate to obtain \\(\\frac{2-\\sqrt3}{4-3}=2-\\sqrt3\\); multiplying by \\(2+\\sqrt3\\) gives 1.",
+          "check": {
+            "id": "activity-02",
+            "prompt": "What is √12 + √27?",
+            "choices": [
+              "5√2",
+              "5√3",
+              "√39",
+              "3√3"
+            ],
+            "answer": 1,
+            "explanation": "The two terms simplify to 2√3 and 3√3."
+          }
         }
       ],
       "mixedPractice": [

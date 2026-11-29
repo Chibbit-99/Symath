@@ -938,7 +938,19 @@
         {
           "title": "Interpret a data display",
           "prompt": "A dot plot shows that 1 student read 0 books, 2 students read 1 book, 3 students read 2 books and 2 students read 3 books. Find the number of students and the median number of books, and explain your ordering.",
-          "solution": "There are 8 students. The ordered data are 0,1,1,2,2,2,3,3. The two middle values are 2 and 2, so the median is 2 books. The mode is also 2 books."
+          "solution": "There are 8 students. The ordered data are 0,1,1,2,2,2,3,3. The two middle values are 2 and 2, so the median is 2 books. The mode is also 2 books.",
+          "check": {
+            "id": "activity-01",
+            "prompt": "What is the median number of books in the dot-plot example?",
+            "choices": [
+              "2",
+              "1",
+              "3",
+              "4"
+            ],
+            "answer": 0,
+            "explanation": "Eight values are ordered; the fourth and fifth are both 2."
+          }
         }
       ],
       "mixedPractice": [
