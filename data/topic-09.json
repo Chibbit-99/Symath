@@ -9,25 +9,334 @@
       "id": "9-1-9-4-midpoint-gradient-and-distance",
       "title": "9.1–9.4 Midpoint, gradient and distance",
       "explanation": "For points (x₁,y₁), (x₂,y₂), midpoint is ((x₁+x₂)/2,(y₁+y₂)/2), gradient is (y₂−y₁)/(x₂−x₁), and distance is √((x₂−x₁)²+(y₂−y₁)²). A vertical line has undefined gradient.",
-      "example": "Between (0,0) and (3,4), midpoint is (1.5,2), gradient 4/3 and distance 5.",
+      "example": "Between \\((0,0)\\) and \\((3,4)\\), midpoint is \\((1.5,2)\\), gradient \\(\\frac43\\) and distance \\(5\\).",
       "question": "Find the distance between (0,0) and (6,8).",
-      "answer": "10"
+      "answer": "10",
+      "practice": [
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((6,8)\\).",
+          "answer": "10",
+          "explanation": "\\(d=\\sqrt{(6)^2+(8)^2}=10\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((9,12)\\).",
+          "answer": "15",
+          "explanation": "\\(d=\\sqrt{(9)^2+(12)^2}=15\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((12,16)\\).",
+          "answer": "20",
+          "explanation": "\\(d=\\sqrt{(12)^2+(16)^2}=20\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((15,20)\\).",
+          "answer": "25",
+          "explanation": "\\(d=\\sqrt{(15)^2+(20)^2}=25\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((18,24)\\).",
+          "answer": "30",
+          "explanation": "\\(d=\\sqrt{(18)^2+(24)^2}=30\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((21,28)\\).",
+          "answer": "35",
+          "explanation": "\\(d=\\sqrt{(21)^2+(28)^2}=35\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((24,32)\\).",
+          "answer": "40",
+          "explanation": "\\(d=\\sqrt{(24)^2+(32)^2}=40\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((27,36)\\).",
+          "answer": "45",
+          "explanation": "\\(d=\\sqrt{(27)^2+(36)^2}=45\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((30,40)\\).",
+          "answer": "50",
+          "explanation": "\\(d=\\sqrt{(30)^2+(40)^2}=50\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((33,44)\\).",
+          "answer": "55",
+          "explanation": "\\(d=\\sqrt{(33)^2+(44)^2}=55\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((36,48)\\).",
+          "answer": "60",
+          "explanation": "\\(d=\\sqrt{(36)^2+(48)^2}=60\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((39,52)\\).",
+          "answer": "65",
+          "explanation": "\\(d=\\sqrt{(39)^2+(52)^2}=65\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((42,56)\\).",
+          "answer": "70",
+          "explanation": "\\(d=\\sqrt{(42)^2+(56)^2}=70\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((45,60)\\).",
+          "answer": "75",
+          "explanation": "\\(d=\\sqrt{(45)^2+(60)^2}=75\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((48,64)\\).",
+          "answer": "80",
+          "explanation": "\\(d=\\sqrt{(48)^2+(64)^2}=80\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((51,68)\\).",
+          "answer": "85",
+          "explanation": "\\(d=\\sqrt{(51)^2+(68)^2}=85\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((54,72)\\).",
+          "answer": "90",
+          "explanation": "\\(d=\\sqrt{(54)^2+(72)^2}=90\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((57,76)\\).",
+          "answer": "95",
+          "explanation": "\\(d=\\sqrt{(57)^2+(76)^2}=95\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((60,80)\\).",
+          "answer": "100",
+          "explanation": "\\(d=\\sqrt{(60)^2+(80)^2}=100\\)."
+        },
+        {
+          "prompt": "Find the distance between \\((0,0)\\) and \\((63,84)\\).",
+          "answer": "105",
+          "explanation": "\\(d=\\sqrt{(63)^2+(84)^2}=105\\)."
+        }
+      ],
+      "formula": "\\(m=\\frac{y_2-y_1}{x_2-x_1},\\quad d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)"
     },
     {
       "id": "9-5-9-7-graphing-straight-lines",
       "title": "9.5–9.7 Graphing straight lines",
       "explanation": "Plot coordinate pairs satisfying an equation. In y = mx + b, m is gradient and b is the y-intercept. Horizontal lines have y = c and gradient 0; vertical lines have x = c and undefined gradient. Parallel lines have equal gradients.",
-      "example": "For y = 2x + 3, the line passes through (0,3) and (1,5).",
+      "example": "For \\(y=2x+3\\), the line passes through \\((0,3)\\) and \\((1,5)\\).",
       "question": "What is the gradient of y = 4x − 7?",
-      "answer": "4"
+      "answer": "4",
+      "practice": [
+        {
+          "prompt": "For \\(y=2x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "7",
+          "explanation": "Substitute: \\(y=2(2)+3=7\\)."
+        },
+        {
+          "prompt": "For \\(y=3x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "9",
+          "explanation": "Substitute: \\(y=3(2)+3=9\\)."
+        },
+        {
+          "prompt": "For \\(y=4x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "11",
+          "explanation": "Substitute: \\(y=4(2)+3=11\\)."
+        },
+        {
+          "prompt": "For \\(y=5x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "13",
+          "explanation": "Substitute: \\(y=5(2)+3=13\\)."
+        },
+        {
+          "prompt": "For \\(y=6x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "15",
+          "explanation": "Substitute: \\(y=6(2)+3=15\\)."
+        },
+        {
+          "prompt": "For \\(y=7x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "17",
+          "explanation": "Substitute: \\(y=7(2)+3=17\\)."
+        },
+        {
+          "prompt": "For \\(y=8x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "19",
+          "explanation": "Substitute: \\(y=8(2)+3=19\\)."
+        },
+        {
+          "prompt": "For \\(y=9x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "21",
+          "explanation": "Substitute: \\(y=9(2)+3=21\\)."
+        },
+        {
+          "prompt": "For \\(y=10x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "23",
+          "explanation": "Substitute: \\(y=10(2)+3=23\\)."
+        },
+        {
+          "prompt": "For \\(y=11x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "25",
+          "explanation": "Substitute: \\(y=11(2)+3=25\\)."
+        },
+        {
+          "prompt": "For \\(y=12x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "27",
+          "explanation": "Substitute: \\(y=12(2)+3=27\\)."
+        },
+        {
+          "prompt": "For \\(y=13x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "29",
+          "explanation": "Substitute: \\(y=13(2)+3=29\\)."
+        },
+        {
+          "prompt": "For \\(y=14x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "31",
+          "explanation": "Substitute: \\(y=14(2)+3=31\\)."
+        },
+        {
+          "prompt": "For \\(y=15x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "33",
+          "explanation": "Substitute: \\(y=15(2)+3=33\\)."
+        },
+        {
+          "prompt": "For \\(y=16x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "35",
+          "explanation": "Substitute: \\(y=16(2)+3=35\\)."
+        },
+        {
+          "prompt": "For \\(y=17x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "37",
+          "explanation": "Substitute: \\(y=17(2)+3=37\\)."
+        },
+        {
+          "prompt": "For \\(y=18x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "39",
+          "explanation": "Substitute: \\(y=18(2)+3=39\\)."
+        },
+        {
+          "prompt": "For \\(y=19x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "41",
+          "explanation": "Substitute: \\(y=19(2)+3=41\\)."
+        },
+        {
+          "prompt": "For \\(y=20x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "43",
+          "explanation": "Substitute: \\(y=20(2)+3=43\\)."
+        },
+        {
+          "prompt": "For \\(y=21x+3\\), find \\(y\\) when \\(x=2\\).",
+          "answer": "45",
+          "explanation": "Substitute: \\(y=21(2)+3=45\\)."
+        }
+      ],
+      "formula": "\\(y=mx+b\\)"
     },
     {
       "id": "9-8-9-11-line-equations-and-coordinate-problems",
       "title": "9.8–9.11 Line equations and coordinate problems",
       "explanation": "For nonvertical perpendicular lines m₁m₂ = −1. Use y−y₁ = m(x−x₁) or intercept form to find a line. Interpret intersection and distance in context. The distance from (x₀,y₀) to Ax+By+C=0 is abs(Ax₀+By₀+C)/√(A²+B²).",
-      "example": "A line perpendicular to gradient 2 has gradient −1/2; through (0,3) it is y = −x/2 + 3.",
+      "example": "A line perpendicular to gradient \\(2\\) has gradient \\(-\\frac12\\); through \\((0,3)\\) it is \\(y=-x/2+3\\).",
       "question": "What is the gradient perpendicular to a line with gradient 2?",
-      "answer": "−0.5"
+      "answer": "−0.5",
+      "practice": [
+        {
+          "prompt": "A line has gradient \\(2\\). Write the gradient of a parallel line.",
+          "answer": "2",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(2\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(3\\). Write the gradient of a parallel line.",
+          "answer": "3",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(3\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(4\\). Write the gradient of a parallel line.",
+          "answer": "4",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(4\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(5\\). Write the gradient of a parallel line.",
+          "answer": "5",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(5\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(6\\). Write the gradient of a parallel line.",
+          "answer": "6",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(6\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(7\\). Write the gradient of a parallel line.",
+          "answer": "7",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(7\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(8\\). Write the gradient of a parallel line.",
+          "answer": "8",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(8\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(9\\). Write the gradient of a parallel line.",
+          "answer": "9",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(9\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(10\\). Write the gradient of a parallel line.",
+          "answer": "10",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(10\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(11\\). Write the gradient of a parallel line.",
+          "answer": "11",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(11\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(12\\). Write the gradient of a parallel line.",
+          "answer": "12",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(12\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(13\\). Write the gradient of a parallel line.",
+          "answer": "13",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(13\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(14\\). Write the gradient of a parallel line.",
+          "answer": "14",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(14\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(15\\). Write the gradient of a parallel line.",
+          "answer": "15",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(15\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(16\\). Write the gradient of a parallel line.",
+          "answer": "16",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(16\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(17\\). Write the gradient of a parallel line.",
+          "answer": "17",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(17\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(18\\). Write the gradient of a parallel line.",
+          "answer": "18",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(18\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(19\\). Write the gradient of a parallel line.",
+          "answer": "19",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(19\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(20\\). Write the gradient of a parallel line.",
+          "answer": "20",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(20\\)."
+        },
+        {
+          "prompt": "A line has gradient \\(21\\). Write the gradient of a parallel line.",
+          "answer": "21",
+          "explanation": "Parallel lines have equal gradients, so the gradient is \\(21\\)."
+        }
+      ],
+      "formula": "\\(y-y_1=m(x-x_1),\\quad m_1m_2=-1\\)"
     }
   ],
   "review": [

@@ -9,33 +9,445 @@
       "id": "2-1-trigonometric-ratios",
       "title": "2.1 Trigonometric ratios",
       "explanation": "In similar right triangles, corresponding side ratios are constant for the same angle. Relative to θ, SOH CAH TOA means sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent.",
-      "example": "If opposite = 3 and hypotenuse = 5, sin θ = 0.6 and θ ≈ 36.87° using inverse sine in degree mode.",
+      "example": "If opposite \\(=3\\) and hypotenuse \\(=5\\), then \\(\\sin\\theta=0.6\\) and \\(\\theta\\approx36.87^\\circ\\).",
       "question": "If opposite is 6 and hypotenuse is 10, what is sin θ?",
-      "answer": "0.6"
+      "answer": "0.6",
+      "practice": [
+        {
+          "prompt": "A right triangle has opposite side \\(4\\) and hypotenuse \\(10\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "4",
+          "explanation": "\\(\\sin\\theta=\\frac{2}{5}\\), so \\(10\\sin\\theta=4\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(9\\) and hypotenuse \\(15\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "6",
+          "explanation": "\\(\\sin\\theta=\\frac{3}{5}\\), so \\(10\\sin\\theta=6\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(16\\) and hypotenuse \\(20\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "8",
+          "explanation": "\\(\\sin\\theta=\\frac{4}{5}\\), so \\(10\\sin\\theta=8\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(5\\) and hypotenuse \\(25\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "2",
+          "explanation": "\\(\\sin\\theta=\\frac{1}{5}\\), so \\(10\\sin\\theta=2\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(12\\) and hypotenuse \\(30\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "4",
+          "explanation": "\\(\\sin\\theta=\\frac{2}{5}\\), so \\(10\\sin\\theta=4\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(21\\) and hypotenuse \\(35\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "6",
+          "explanation": "\\(\\sin\\theta=\\frac{3}{5}\\), so \\(10\\sin\\theta=6\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(32\\) and hypotenuse \\(40\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "8",
+          "explanation": "\\(\\sin\\theta=\\frac{4}{5}\\), so \\(10\\sin\\theta=8\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(9\\) and hypotenuse \\(45\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "2",
+          "explanation": "\\(\\sin\\theta=\\frac{1}{5}\\), so \\(10\\sin\\theta=2\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(20\\) and hypotenuse \\(50\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "4",
+          "explanation": "\\(\\sin\\theta=\\frac{2}{5}\\), so \\(10\\sin\\theta=4\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(33\\) and hypotenuse \\(55\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "6",
+          "explanation": "\\(\\sin\\theta=\\frac{3}{5}\\), so \\(10\\sin\\theta=6\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(48\\) and hypotenuse \\(60\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "8",
+          "explanation": "\\(\\sin\\theta=\\frac{4}{5}\\), so \\(10\\sin\\theta=8\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(13\\) and hypotenuse \\(65\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "2",
+          "explanation": "\\(\\sin\\theta=\\frac{1}{5}\\), so \\(10\\sin\\theta=2\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(28\\) and hypotenuse \\(70\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "4",
+          "explanation": "\\(\\sin\\theta=\\frac{2}{5}\\), so \\(10\\sin\\theta=4\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(45\\) and hypotenuse \\(75\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "6",
+          "explanation": "\\(\\sin\\theta=\\frac{3}{5}\\), so \\(10\\sin\\theta=6\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(64\\) and hypotenuse \\(80\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "8",
+          "explanation": "\\(\\sin\\theta=\\frac{4}{5}\\), so \\(10\\sin\\theta=8\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(17\\) and hypotenuse \\(85\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "2",
+          "explanation": "\\(\\sin\\theta=\\frac{1}{5}\\), so \\(10\\sin\\theta=2\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(36\\) and hypotenuse \\(90\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "4",
+          "explanation": "\\(\\sin\\theta=\\frac{2}{5}\\), so \\(10\\sin\\theta=4\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(57\\) and hypotenuse \\(95\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "6",
+          "explanation": "\\(\\sin\\theta=\\frac{3}{5}\\), so \\(10\\sin\\theta=6\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(80\\) and hypotenuse \\(100\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "8",
+          "explanation": "\\(\\sin\\theta=\\frac{4}{5}\\), so \\(10\\sin\\theta=8\\)."
+        },
+        {
+          "prompt": "A right triangle has opposite side \\(21\\) and hypotenuse \\(105\\). What is \\(10\\sin\\theta\\)?",
+          "answer": "2",
+          "explanation": "\\(\\sin\\theta=\\frac{1}{5}\\), so \\(10\\sin\\theta=2\\)."
+        }
+      ],
+      "formula": "\\(\\sin\\theta=\\frac{\\mathrm{opp}}{\\mathrm{hyp}},\\quad\\cos\\theta=\\frac{\\mathrm{adj}}{\\mathrm{hyp}},\\quad\\tan\\theta=\\frac{\\mathrm{opp}}{\\mathrm{adj}}\\)"
     },
     {
       "id": "2-2-solving-right-triangles",
       "title": "2.2 Solving right triangles",
       "explanation": "Choose a ratio containing the known side and unknown side, rearrange, and calculate in degree mode. Use inverse trig for angles. Degrees and minutes use 60 minutes per degree.",
-      "example": "If hypotenuse is 10 and θ = 30°, opposite = 10 sin 30° = 5.",
+      "example": "If hypotenuse is 10 and \\(\\theta=30^\\circ\\), opposite \\(=10\\sin30^\\circ=5\\).",
       "question": "What is the opposite side when hypotenuse is 20 and angle is 30°?",
-      "answer": "10"
+      "answer": "10",
+      "practice": [
+        {
+          "prompt": "The hypotenuse is \\(4\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "2",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(2\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(6\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "3",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(3\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(8\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "4",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(4\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(10\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "5",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(5\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(12\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "6",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(6\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(14\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "7",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(7\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(16\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "8",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(8\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(18\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "9",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(9\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(20\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "10",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(10\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(22\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "11",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(11\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(24\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "12",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(12\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(26\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "13",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(13\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(28\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "14",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(14\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(30\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "15",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(15\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(32\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "16",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(16\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(34\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "17",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(17\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(36\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "18",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(18\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(38\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "19",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(19\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(40\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "20",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(20\\)."
+        },
+        {
+          "prompt": "The hypotenuse is \\(42\\) and an angle is \\(30^\\circ\\). Find the opposite side.",
+          "answer": "21",
+          "explanation": "\\(\\sin 30^\\circ=\\frac12\\), so the opposite side is \\(21\\)."
+        }
+      ],
+      "formula": "\\(\\theta=\\sin^{-1}\\!\\left(\\frac{\\mathrm{opp}}{\\mathrm{hyp}}\\right)\\)"
     },
     {
       "id": "2-3-2-4-elevation-depression-and-bearings",
       "title": "2.3–2.4 Elevation, depression and bearings",
       "explanation": "Elevation and depression are measured from the horizontal. True bearings are clockwise from north using three digits; compass bearings use north or south, an angle, then east or west. Draw and label a triangle.",
-      "example": "A 45° elevation from 20 m away gives height 20 tan 45° = 20 m. N30°E is true bearing 030°.",
+      "example": "A \\(45^\\circ\\) elevation from 20 m away gives height \\(20\\tan45^\\circ=20\\) m. N30°E is true bearing 030°.",
       "question": "What is the true bearing in degrees for east?",
-      "answer": "90"
+      "answer": "90",
+      "practice": [
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(2\\) m. Find the height in metres.",
+          "answer": "2",
+          "explanation": "\\(h=2\\tan45^\\circ=2\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(3\\) m. Find the height in metres.",
+          "answer": "3",
+          "explanation": "\\(h=3\\tan45^\\circ=3\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(4\\) m. Find the height in metres.",
+          "answer": "4",
+          "explanation": "\\(h=4\\tan45^\\circ=4\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(5\\) m. Find the height in metres.",
+          "answer": "5",
+          "explanation": "\\(h=5\\tan45^\\circ=5\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(6\\) m. Find the height in metres.",
+          "answer": "6",
+          "explanation": "\\(h=6\\tan45^\\circ=6\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(7\\) m. Find the height in metres.",
+          "answer": "7",
+          "explanation": "\\(h=7\\tan45^\\circ=7\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(8\\) m. Find the height in metres.",
+          "answer": "8",
+          "explanation": "\\(h=8\\tan45^\\circ=8\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(9\\) m. Find the height in metres.",
+          "answer": "9",
+          "explanation": "\\(h=9\\tan45^\\circ=9\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(10\\) m. Find the height in metres.",
+          "answer": "10",
+          "explanation": "\\(h=10\\tan45^\\circ=10\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(11\\) m. Find the height in metres.",
+          "answer": "11",
+          "explanation": "\\(h=11\\tan45^\\circ=11\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(12\\) m. Find the height in metres.",
+          "answer": "12",
+          "explanation": "\\(h=12\\tan45^\\circ=12\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(13\\) m. Find the height in metres.",
+          "answer": "13",
+          "explanation": "\\(h=13\\tan45^\\circ=13\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(14\\) m. Find the height in metres.",
+          "answer": "14",
+          "explanation": "\\(h=14\\tan45^\\circ=14\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(15\\) m. Find the height in metres.",
+          "answer": "15",
+          "explanation": "\\(h=15\\tan45^\\circ=15\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(16\\) m. Find the height in metres.",
+          "answer": "16",
+          "explanation": "\\(h=16\\tan45^\\circ=16\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(17\\) m. Find the height in metres.",
+          "answer": "17",
+          "explanation": "\\(h=17\\tan45^\\circ=17\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(18\\) m. Find the height in metres.",
+          "answer": "18",
+          "explanation": "\\(h=18\\tan45^\\circ=18\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(19\\) m. Find the height in metres.",
+          "answer": "19",
+          "explanation": "\\(h=19\\tan45^\\circ=19\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(20\\) m. Find the height in metres.",
+          "answer": "20",
+          "explanation": "\\(h=20\\tan45^\\circ=20\\) metres."
+        },
+        {
+          "prompt": "At an angle of elevation \\(45^\\circ\\), the horizontal distance is \\(21\\) m. Find the height in metres.",
+          "answer": "21",
+          "explanation": "\\(h=21\\tan45^\\circ=21\\) metres."
+        }
+      ],
+      "formula": "\\(\\tan\\theta=\\frac{\\text{height}}{\\text{horizontal distance}}\\)"
     },
     {
       "id": "2-5-three-dimensional-problems",
       "title": "2.5 Three-dimensional problems",
       "explanation": "Use Pythagoras on one face, then use that diagonal with the remaining dimension; apply trigonometry to the resulting right triangle. Identify the horizontal plane and vertical height.",
-      "example": "For a 3 × 4 × 12 prism, the base diagonal is 5 and space diagonal is √(5² + 12²) = 13.",
+      "example": "For a \\(3\\times4\\times12\\) prism, the base diagonal is 5 and the space diagonal is \\(\\sqrt{5^2+12^2}=13\\).",
       "question": "Find the space diagonal of a 3 by 4 by 12 prism.",
-      "answer": "13"
+      "answer": "13",
+      "practice": [
+        {
+          "prompt": "A rectangular prism has sides \\(6, 8, 24\\). Find its space diagonal.",
+          "answer": "26",
+          "explanation": "The diagonal is \\(\\sqrt{(6)^2+(8)^2+(24)^2}=26\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(9, 12, 36\\). Find its space diagonal.",
+          "answer": "39",
+          "explanation": "The diagonal is \\(\\sqrt{(9)^2+(12)^2+(36)^2}=39\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(12, 16, 48\\). Find its space diagonal.",
+          "answer": "52",
+          "explanation": "The diagonal is \\(\\sqrt{(12)^2+(16)^2+(48)^2}=52\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(15, 20, 60\\). Find its space diagonal.",
+          "answer": "65",
+          "explanation": "The diagonal is \\(\\sqrt{(15)^2+(20)^2+(60)^2}=65\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(18, 24, 72\\). Find its space diagonal.",
+          "answer": "78",
+          "explanation": "The diagonal is \\(\\sqrt{(18)^2+(24)^2+(72)^2}=78\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(21, 28, 84\\). Find its space diagonal.",
+          "answer": "91",
+          "explanation": "The diagonal is \\(\\sqrt{(21)^2+(28)^2+(84)^2}=91\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(24, 32, 96\\). Find its space diagonal.",
+          "answer": "104",
+          "explanation": "The diagonal is \\(\\sqrt{(24)^2+(32)^2+(96)^2}=104\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(27, 36, 108\\). Find its space diagonal.",
+          "answer": "117",
+          "explanation": "The diagonal is \\(\\sqrt{(27)^2+(36)^2+(108)^2}=117\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(30, 40, 120\\). Find its space diagonal.",
+          "answer": "130",
+          "explanation": "The diagonal is \\(\\sqrt{(30)^2+(40)^2+(120)^2}=130\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(33, 44, 132\\). Find its space diagonal.",
+          "answer": "143",
+          "explanation": "The diagonal is \\(\\sqrt{(33)^2+(44)^2+(132)^2}=143\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(36, 48, 144\\). Find its space diagonal.",
+          "answer": "156",
+          "explanation": "The diagonal is \\(\\sqrt{(36)^2+(48)^2+(144)^2}=156\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(39, 52, 156\\). Find its space diagonal.",
+          "answer": "169",
+          "explanation": "The diagonal is \\(\\sqrt{(39)^2+(52)^2+(156)^2}=169\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(42, 56, 168\\). Find its space diagonal.",
+          "answer": "182",
+          "explanation": "The diagonal is \\(\\sqrt{(42)^2+(56)^2+(168)^2}=182\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(45, 60, 180\\). Find its space diagonal.",
+          "answer": "195",
+          "explanation": "The diagonal is \\(\\sqrt{(45)^2+(60)^2+(180)^2}=195\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(48, 64, 192\\). Find its space diagonal.",
+          "answer": "208",
+          "explanation": "The diagonal is \\(\\sqrt{(48)^2+(64)^2+(192)^2}=208\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(51, 68, 204\\). Find its space diagonal.",
+          "answer": "221",
+          "explanation": "The diagonal is \\(\\sqrt{(51)^2+(68)^2+(204)^2}=221\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(54, 72, 216\\). Find its space diagonal.",
+          "answer": "234",
+          "explanation": "The diagonal is \\(\\sqrt{(54)^2+(72)^2+(216)^2}=234\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(57, 76, 228\\). Find its space diagonal.",
+          "answer": "247",
+          "explanation": "The diagonal is \\(\\sqrt{(57)^2+(76)^2+(228)^2}=247\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(60, 80, 240\\). Find its space diagonal.",
+          "answer": "260",
+          "explanation": "The diagonal is \\(\\sqrt{(60)^2+(80)^2+(240)^2}=260\\)."
+        },
+        {
+          "prompt": "A rectangular prism has sides \\(63, 84, 252\\). Find its space diagonal.",
+          "answer": "273",
+          "explanation": "The diagonal is \\(\\sqrt{(63)^2+(84)^2+(252)^2}=273\\)."
+        }
+      ],
+      "formula": "\\(d=\\sqrt{l^2+w^2+h^2}\\)"
     }
   ],
   "review": [

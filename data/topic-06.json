@@ -11,15 +11,221 @@
       "explanation": "Mean is sum/count, median is the middle of ordered data, mode is most frequent and range is max−min. Describe clusters, gaps, outliers and skew. Compare distributions and choose a robust median when extreme values distort the mean. A census measures a population; a sample measures a subset.",
       "example": "For 1, 2, 2, 7 the mean is 3, median 2, mode 2 and range 6.",
       "question": "What is the mode of 1, 2, 2, 7?",
-      "answer": "2"
+      "answer": "2",
+      "practice": [
+        {
+          "prompt": "Find the mean of \\(2, 4, 6\\).",
+          "answer": "4",
+          "explanation": "The sum is \\(12\\); divide by 3 to obtain \\(4\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(3, 5, 7\\).",
+          "answer": "5",
+          "explanation": "The sum is \\(15\\); divide by 3 to obtain \\(5\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(4, 6, 8\\).",
+          "answer": "6",
+          "explanation": "The sum is \\(18\\); divide by 3 to obtain \\(6\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(5, 7, 9\\).",
+          "answer": "7",
+          "explanation": "The sum is \\(21\\); divide by 3 to obtain \\(7\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(6, 8, 10\\).",
+          "answer": "8",
+          "explanation": "The sum is \\(24\\); divide by 3 to obtain \\(8\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(7, 9, 11\\).",
+          "answer": "9",
+          "explanation": "The sum is \\(27\\); divide by 3 to obtain \\(9\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(8, 10, 12\\).",
+          "answer": "10",
+          "explanation": "The sum is \\(30\\); divide by 3 to obtain \\(10\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(9, 11, 13\\).",
+          "answer": "11",
+          "explanation": "The sum is \\(33\\); divide by 3 to obtain \\(11\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(10, 12, 14\\).",
+          "answer": "12",
+          "explanation": "The sum is \\(36\\); divide by 3 to obtain \\(12\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(11, 13, 15\\).",
+          "answer": "13",
+          "explanation": "The sum is \\(39\\); divide by 3 to obtain \\(13\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(12, 14, 16\\).",
+          "answer": "14",
+          "explanation": "The sum is \\(42\\); divide by 3 to obtain \\(14\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(13, 15, 17\\).",
+          "answer": "15",
+          "explanation": "The sum is \\(45\\); divide by 3 to obtain \\(15\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(14, 16, 18\\).",
+          "answer": "16",
+          "explanation": "The sum is \\(48\\); divide by 3 to obtain \\(16\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(15, 17, 19\\).",
+          "answer": "17",
+          "explanation": "The sum is \\(51\\); divide by 3 to obtain \\(17\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(16, 18, 20\\).",
+          "answer": "18",
+          "explanation": "The sum is \\(54\\); divide by 3 to obtain \\(18\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(17, 19, 21\\).",
+          "answer": "19",
+          "explanation": "The sum is \\(57\\); divide by 3 to obtain \\(19\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(18, 20, 22\\).",
+          "answer": "20",
+          "explanation": "The sum is \\(60\\); divide by 3 to obtain \\(20\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(19, 21, 23\\).",
+          "answer": "21",
+          "explanation": "The sum is \\(63\\); divide by 3 to obtain \\(21\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(20, 22, 24\\).",
+          "answer": "22",
+          "explanation": "The sum is \\(66\\); divide by 3 to obtain \\(22\\)."
+        },
+        {
+          "prompt": "Find the mean of \\(21, 23, 25\\).",
+          "answer": "23",
+          "explanation": "The sum is \\(69\\); divide by 3 to obtain \\(23\\)."
+        }
+      ],
+      "formula": "\\(\\bar x=\\frac{\\sum x_i}{n},\\quad\\text{range}=\\max-\\min\\)"
     },
     {
       "id": "6-4-6-5-quartiles-and-box-plots",
       "title": "6.4–6.5 Quartiles and box plots",
       "explanation": "The five-number summary is minimum, Q1, median, Q3, maximum. IQR = Q3−Q1 describes the middle 50%. Compare parallel box plots on the same scale, discussing centre, spread and skew. Quartile conventions can differ, so state the method.",
-      "example": "For 1, 2, 3, 4, 5, 6, 7, 8, using medians of halves gives Q1 = 2.5, Q3 = 6.5 and IQR = 4.",
+      "example": "For \\(1,2,3,4,5,6,7,8\\), medians of halves give \\(Q_1=2.5\\), \\(Q_3=6.5\\), and \\(\\mathrm{IQR}=4\\).",
       "question": "If Q1 = 3 and Q3 = 11, what is the IQR?",
-      "answer": "8"
+      "answer": "8",
+      "practice": [
+        {
+          "prompt": "If \\(Q_1=2\\) and \\(Q_3=6\\), find the interquartile range.",
+          "answer": "4",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=6-2=4\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=3\\) and \\(Q_3=9\\), find the interquartile range.",
+          "answer": "6",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=9-3=6\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=4\\) and \\(Q_3=12\\), find the interquartile range.",
+          "answer": "8",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=12-4=8\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=5\\) and \\(Q_3=15\\), find the interquartile range.",
+          "answer": "10",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=15-5=10\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=6\\) and \\(Q_3=18\\), find the interquartile range.",
+          "answer": "12",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=18-6=12\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=7\\) and \\(Q_3=21\\), find the interquartile range.",
+          "answer": "14",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=21-7=14\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=8\\) and \\(Q_3=24\\), find the interquartile range.",
+          "answer": "16",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=24-8=16\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=9\\) and \\(Q_3=27\\), find the interquartile range.",
+          "answer": "18",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=27-9=18\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=10\\) and \\(Q_3=30\\), find the interquartile range.",
+          "answer": "20",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=30-10=20\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=11\\) and \\(Q_3=33\\), find the interquartile range.",
+          "answer": "22",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=33-11=22\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=12\\) and \\(Q_3=36\\), find the interquartile range.",
+          "answer": "24",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=36-12=24\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=13\\) and \\(Q_3=39\\), find the interquartile range.",
+          "answer": "26",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=39-13=26\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=14\\) and \\(Q_3=42\\), find the interquartile range.",
+          "answer": "28",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=42-14=28\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=15\\) and \\(Q_3=45\\), find the interquartile range.",
+          "answer": "30",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=45-15=30\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=16\\) and \\(Q_3=48\\), find the interquartile range.",
+          "answer": "32",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=48-16=32\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=17\\) and \\(Q_3=51\\), find the interquartile range.",
+          "answer": "34",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=51-17=34\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=18\\) and \\(Q_3=54\\), find the interquartile range.",
+          "answer": "36",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=54-18=36\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=19\\) and \\(Q_3=57\\), find the interquartile range.",
+          "answer": "38",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=57-19=38\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=20\\) and \\(Q_3=60\\), find the interquartile range.",
+          "answer": "40",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=60-20=40\\)."
+        },
+        {
+          "prompt": "If \\(Q_1=21\\) and \\(Q_3=63\\), find the interquartile range.",
+          "answer": "42",
+          "explanation": "\\(\\mathrm{IQR}=Q_3-Q_1=63-21=42\\)."
+        }
+      ],
+      "formula": "\\(\\mathrm{IQR}=Q_3-Q_1\\)"
     }
   ],
   "review": [

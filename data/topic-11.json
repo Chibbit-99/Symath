@@ -9,9 +9,112 @@
       "id": "11-1-simultaneous-linear-equations",
       "title": "11.1 Simultaneous linear equations",
       "explanation": "A solution satisfies both equations and corresponds to an intersection. Use substitution or elimination; parallel distinct lines have no solution, while coincident lines give infinitely many. Translate word problems and check both equations.",
-      "example": "x+y=7 and x−y=1 add to 2x=8, so (x,y)=(4,3).",
+      "example": "\\(x+y=7\\) and \\(x-y=1\\) add to \\(2x=8\\), so \\((x,y)=(4,3)\\).",
       "question": "For x+y=9 and x−y=3, what is x?",
-      "answer": "6"
+      "answer": "6",
+      "practice": [
+        {
+          "prompt": "Solve \\(x+y=5\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "3",
+          "explanation": "Adding gives \\(2x=6\\), hence \\(x=3\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=7\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "4",
+          "explanation": "Adding gives \\(2x=8\\), hence \\(x=4\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=9\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "5",
+          "explanation": "Adding gives \\(2x=10\\), hence \\(x=5\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=11\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "6",
+          "explanation": "Adding gives \\(2x=12\\), hence \\(x=6\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=13\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "7",
+          "explanation": "Adding gives \\(2x=14\\), hence \\(x=7\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=15\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "8",
+          "explanation": "Adding gives \\(2x=16\\), hence \\(x=8\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=17\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "9",
+          "explanation": "Adding gives \\(2x=18\\), hence \\(x=9\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=19\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "10",
+          "explanation": "Adding gives \\(2x=20\\), hence \\(x=10\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=21\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "11",
+          "explanation": "Adding gives \\(2x=22\\), hence \\(x=11\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=23\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "12",
+          "explanation": "Adding gives \\(2x=24\\), hence \\(x=12\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=25\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "13",
+          "explanation": "Adding gives \\(2x=26\\), hence \\(x=13\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=27\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "14",
+          "explanation": "Adding gives \\(2x=28\\), hence \\(x=14\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=29\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "15",
+          "explanation": "Adding gives \\(2x=30\\), hence \\(x=15\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=31\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "16",
+          "explanation": "Adding gives \\(2x=32\\), hence \\(x=16\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=33\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "17",
+          "explanation": "Adding gives \\(2x=34\\), hence \\(x=17\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=35\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "18",
+          "explanation": "Adding gives \\(2x=36\\), hence \\(x=18\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=37\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "19",
+          "explanation": "Adding gives \\(2x=38\\), hence \\(x=19\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=39\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "20",
+          "explanation": "Adding gives \\(2x=40\\), hence \\(x=20\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=41\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "21",
+          "explanation": "Adding gives \\(2x=42\\), hence \\(x=21\\)."
+        },
+        {
+          "prompt": "Solve \\(x+y=43\\) and \\(x-y=1\\). Find \\(x\\).",
+          "answer": "22",
+          "explanation": "Adding gives \\(2x=44\\), hence \\(x=22\\)."
+        }
+      ],
+      "formula": "\\(\\begin{cases}x+y=7\\\\x-y=1\\end{cases}\\quad\\Longrightarrow\\quad (x,y)=(4,3)\\)"
     }
   ],
   "review": [

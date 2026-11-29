@@ -9,33 +9,445 @@
       "id": "4-1-4-2-angles-and-parallel-lines",
       "title": "4.1–4.2 Angles and parallel lines",
       "explanation": "For parallel lines cut by a transversal, corresponding and alternate angles are equal; co-interior angles sum to 180°. Angles on a line sum to 180° and around a point to 360°. The converse tests establish parallel lines.",
-      "example": "A co-interior angle paired with 65° is 115°.",
+      "example": "A co-interior angle paired with \\(65^\\circ\\) is \\(115^\\circ\\).",
       "question": "What is the co-interior angle paired with 70°?",
-      "answer": "110"
+      "answer": "110",
+      "practice": [
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(32^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "148",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-32=148\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(33^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "147",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-33=147\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(34^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "146",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-34=146\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(35^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "145",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-35=145\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(36^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "144",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-36=144\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(37^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "143",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-37=143\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(38^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "142",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-38=142\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(39^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "141",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-39=141\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(40^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "140",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-40=140\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(41^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "139",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-41=139\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(42^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "138",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-42=138\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(43^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "137",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-43=137\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(44^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "136",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-44=136\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(45^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "135",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-45=135\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(46^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "134",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-46=134\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(47^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "133",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-47=133\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(48^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "132",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-48=132\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(49^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "131",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-49=131\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(50^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "130",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-50=130\\)."
+        },
+        {
+          "prompt": "Two co-interior angles on parallel lines are \\(51^\\circ\\) and \\(x^\\circ\\). Find \\(x\\).",
+          "answer": "129",
+          "explanation": "Co-interior angles total \\(180^\\circ\\), so \\(x=180-51=129\\)."
+        }
+      ],
+      "formula": "\\(\\alpha+\\beta=180^\\circ\\)"
     },
     {
       "id": "4-3-triangles-and-quadrilaterals",
       "title": "4.3 Triangles and quadrilaterals",
       "explanation": "Triangle interior angles sum to 180°, and an exterior angle equals the sum of its two remote interior angles. A quadrilateral splits into two triangles, so its interior angles sum to 360°.",
-      "example": "A triangle with angles 50° and 60° has third angle 70°.",
+      "example": "A triangle with angles \\(50^\\circ\\) and \\(60^\\circ\\) has third angle \\(70^\\circ\\).",
       "question": "A triangle has angles 45° and 65°. What is its third angle?",
-      "answer": "70"
+      "answer": "70",
+      "practice": [
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(42^\\circ\\). Find the third angle in degrees.",
+          "answer": "98",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-42=98\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(43^\\circ\\). Find the third angle in degrees.",
+          "answer": "97",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-43=97\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(44^\\circ\\). Find the third angle in degrees.",
+          "answer": "96",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-44=96\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(45^\\circ\\). Find the third angle in degrees.",
+          "answer": "95",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-45=95\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(46^\\circ\\). Find the third angle in degrees.",
+          "answer": "94",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-46=94\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(47^\\circ\\). Find the third angle in degrees.",
+          "answer": "93",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-47=93\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(48^\\circ\\). Find the third angle in degrees.",
+          "answer": "92",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-48=92\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(49^\\circ\\). Find the third angle in degrees.",
+          "answer": "91",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-49=91\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(50^\\circ\\). Find the third angle in degrees.",
+          "answer": "90",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-50=90\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(51^\\circ\\). Find the third angle in degrees.",
+          "answer": "89",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-51=89\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(52^\\circ\\). Find the third angle in degrees.",
+          "answer": "88",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-52=88\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(53^\\circ\\). Find the third angle in degrees.",
+          "answer": "87",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-53=87\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(54^\\circ\\). Find the third angle in degrees.",
+          "answer": "86",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-54=86\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(55^\\circ\\). Find the third angle in degrees.",
+          "answer": "85",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-55=85\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(56^\\circ\\). Find the third angle in degrees.",
+          "answer": "84",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-56=84\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(57^\\circ\\). Find the third angle in degrees.",
+          "answer": "83",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-57=83\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(58^\\circ\\). Find the third angle in degrees.",
+          "answer": "82",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-58=82\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(59^\\circ\\). Find the third angle in degrees.",
+          "answer": "81",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-59=81\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(60^\\circ\\). Find the third angle in degrees.",
+          "answer": "80",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-60=80\\)."
+        },
+        {
+          "prompt": "Two angles of a triangle are \\(40^\\circ\\) and \\(61^\\circ\\). Find the third angle in degrees.",
+          "answer": "79",
+          "explanation": "The angles sum to \\(180^\\circ\\): \\(180-40-61=79\\)."
+        }
+      ],
+      "formula": "\\(A+B+C=180^\\circ\\)"
     },
     {
       "id": "4-4-4-6-congruence-and-proof",
       "title": "4.4–4.6 Congruence and proof",
       "explanation": "Congruent figures match under rigid transformations. Use SSS, SAS, ASA/AAS or RHS for triangles; equal radii establish congruent circles. Write corresponding vertices in order and justify each step of a proof.",
-      "example": "If AB = DE, BC = EF and AC = DF, triangles ABC and DEF are congruent by SSS.",
+      "example": "If \\(AB=DE\\), \\(BC=EF\\) and \\(AC=DF\\), triangles \\(ABC\\) and \\(DEF\\) are congruent by SSS.",
       "question": "How many corresponding sides are used in the SSS test?",
-      "answer": "3"
+      "answer": "3",
+      "practice": [
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(4\\). Find \\(x\\).",
+          "answer": "2",
+          "explanation": "Corresponding sides are equal: \\(2x=4\\), giving \\(x=2\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(6\\). Find \\(x\\).",
+          "answer": "3",
+          "explanation": "Corresponding sides are equal: \\(2x=6\\), giving \\(x=3\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(8\\). Find \\(x\\).",
+          "answer": "4",
+          "explanation": "Corresponding sides are equal: \\(2x=8\\), giving \\(x=4\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(10\\). Find \\(x\\).",
+          "answer": "5",
+          "explanation": "Corresponding sides are equal: \\(2x=10\\), giving \\(x=5\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(12\\). Find \\(x\\).",
+          "answer": "6",
+          "explanation": "Corresponding sides are equal: \\(2x=12\\), giving \\(x=6\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(14\\). Find \\(x\\).",
+          "answer": "7",
+          "explanation": "Corresponding sides are equal: \\(2x=14\\), giving \\(x=7\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(16\\). Find \\(x\\).",
+          "answer": "8",
+          "explanation": "Corresponding sides are equal: \\(2x=16\\), giving \\(x=8\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(18\\). Find \\(x\\).",
+          "answer": "9",
+          "explanation": "Corresponding sides are equal: \\(2x=18\\), giving \\(x=9\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(20\\). Find \\(x\\).",
+          "answer": "10",
+          "explanation": "Corresponding sides are equal: \\(2x=20\\), giving \\(x=10\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(22\\). Find \\(x\\).",
+          "answer": "11",
+          "explanation": "Corresponding sides are equal: \\(2x=22\\), giving \\(x=11\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(24\\). Find \\(x\\).",
+          "answer": "12",
+          "explanation": "Corresponding sides are equal: \\(2x=24\\), giving \\(x=12\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(26\\). Find \\(x\\).",
+          "answer": "13",
+          "explanation": "Corresponding sides are equal: \\(2x=26\\), giving \\(x=13\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(28\\). Find \\(x\\).",
+          "answer": "14",
+          "explanation": "Corresponding sides are equal: \\(2x=28\\), giving \\(x=14\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(30\\). Find \\(x\\).",
+          "answer": "15",
+          "explanation": "Corresponding sides are equal: \\(2x=30\\), giving \\(x=15\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(32\\). Find \\(x\\).",
+          "answer": "16",
+          "explanation": "Corresponding sides are equal: \\(2x=32\\), giving \\(x=16\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(34\\). Find \\(x\\).",
+          "answer": "17",
+          "explanation": "Corresponding sides are equal: \\(2x=34\\), giving \\(x=17\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(36\\). Find \\(x\\).",
+          "answer": "18",
+          "explanation": "Corresponding sides are equal: \\(2x=36\\), giving \\(x=18\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(38\\). Find \\(x\\).",
+          "answer": "19",
+          "explanation": "Corresponding sides are equal: \\(2x=38\\), giving \\(x=19\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(40\\). Find \\(x\\).",
+          "answer": "20",
+          "explanation": "Corresponding sides are equal: \\(2x=40\\), giving \\(x=20\\)."
+        },
+        {
+          "prompt": "Congruent triangles have corresponding sides \\(2x\\) and \\(42\\). Find \\(x\\).",
+          "answer": "21",
+          "explanation": "Corresponding sides are equal: \\(2x=42\\), giving \\(x=21\\)."
+        }
+      ],
+      "formula": "\\(\\triangle ABC\\cong\\triangle DEF\\)"
     },
     {
       "id": "4-7-polygons-and-reasoning",
       "title": "4.7 Polygons and reasoning",
       "explanation": "A convex n-gon has interior sum (n−2) × 180° and exterior sum 360°. Use definitions and proven properties of isosceles triangles, parallelograms, rectangles, rhombi and other quadrilaterals to justify conclusions.",
-      "example": "A pentagon has interior sum 3 × 180° = 540°; each exterior angle of a regular pentagon is 72°.",
+      "example": "A pentagon has interior sum \\(3\\times180^\\circ=540^\\circ\\); each exterior angle of a regular pentagon is \\(72^\\circ\\).",
       "question": "What is the interior-angle sum of a quadrilateral?",
-      "answer": "360"
+      "answer": "360",
+      "practice": [
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(5\\) sides.",
+          "answer": "540",
+          "explanation": "Use \\((n-2)180^\\circ=(5-2)180^\\circ=540^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(6\\) sides.",
+          "answer": "720",
+          "explanation": "Use \\((n-2)180^\\circ=(6-2)180^\\circ=720^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(7\\) sides.",
+          "answer": "900",
+          "explanation": "Use \\((n-2)180^\\circ=(7-2)180^\\circ=900^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(8\\) sides.",
+          "answer": "1080",
+          "explanation": "Use \\((n-2)180^\\circ=(8-2)180^\\circ=1080^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(9\\) sides.",
+          "answer": "1260",
+          "explanation": "Use \\((n-2)180^\\circ=(9-2)180^\\circ=1260^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(10\\) sides.",
+          "answer": "1440",
+          "explanation": "Use \\((n-2)180^\\circ=(10-2)180^\\circ=1440^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(11\\) sides.",
+          "answer": "1620",
+          "explanation": "Use \\((n-2)180^\\circ=(11-2)180^\\circ=1620^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(12\\) sides.",
+          "answer": "1800",
+          "explanation": "Use \\((n-2)180^\\circ=(12-2)180^\\circ=1800^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(13\\) sides.",
+          "answer": "1980",
+          "explanation": "Use \\((n-2)180^\\circ=(13-2)180^\\circ=1980^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(14\\) sides.",
+          "answer": "2160",
+          "explanation": "Use \\((n-2)180^\\circ=(14-2)180^\\circ=2160^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(15\\) sides.",
+          "answer": "2340",
+          "explanation": "Use \\((n-2)180^\\circ=(15-2)180^\\circ=2340^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(16\\) sides.",
+          "answer": "2520",
+          "explanation": "Use \\((n-2)180^\\circ=(16-2)180^\\circ=2520^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(17\\) sides.",
+          "answer": "2700",
+          "explanation": "Use \\((n-2)180^\\circ=(17-2)180^\\circ=2700^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(18\\) sides.",
+          "answer": "2880",
+          "explanation": "Use \\((n-2)180^\\circ=(18-2)180^\\circ=2880^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(19\\) sides.",
+          "answer": "3060",
+          "explanation": "Use \\((n-2)180^\\circ=(19-2)180^\\circ=3060^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(20\\) sides.",
+          "answer": "3240",
+          "explanation": "Use \\((n-2)180^\\circ=(20-2)180^\\circ=3240^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(21\\) sides.",
+          "answer": "3420",
+          "explanation": "Use \\((n-2)180^\\circ=(21-2)180^\\circ=3420^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(22\\) sides.",
+          "answer": "3600",
+          "explanation": "Use \\((n-2)180^\\circ=(22-2)180^\\circ=3600^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(23\\) sides.",
+          "answer": "3780",
+          "explanation": "Use \\((n-2)180^\\circ=(23-2)180^\\circ=3780^\\circ\\)."
+        },
+        {
+          "prompt": "Find the interior angle sum in degrees of a polygon with \\(24\\) sides.",
+          "answer": "3960",
+          "explanation": "Use \\((n-2)180^\\circ=(24-2)180^\\circ=3960^\\circ\\)."
+        }
+      ],
+      "formula": "\\(\\text{interior sum}=(n-2)180^\\circ\\)"
     }
   ],
   "review": [

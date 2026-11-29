@@ -11,7 +11,110 @@
       "explanation": "Compare wages, salaries, commission, overtime, taxation, discounts and unit prices. Calculate gross pay before deductions and net pay after deductions. Work with a budget and compare credit costs and payment schedules.",
       "example": "A $30 hourly rate for 8 hours gives gross pay $240; after a $40 deduction, net pay is $200.",
       "question": "What is gross pay for 6 hours at $25 per hour?",
-      "answer": "150"
+      "answer": "150",
+      "practice": [
+        {
+          "prompt": "Find gross pay in dollars for \\(2\\) hours at $20 per hour.",
+          "answer": "40",
+          "explanation": "Gross pay is \\(2\\times20=40\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(3\\) hours at $20 per hour.",
+          "answer": "60",
+          "explanation": "Gross pay is \\(3\\times20=60\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(4\\) hours at $20 per hour.",
+          "answer": "80",
+          "explanation": "Gross pay is \\(4\\times20=80\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(5\\) hours at $20 per hour.",
+          "answer": "100",
+          "explanation": "Gross pay is \\(5\\times20=100\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(6\\) hours at $20 per hour.",
+          "answer": "120",
+          "explanation": "Gross pay is \\(6\\times20=120\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(7\\) hours at $20 per hour.",
+          "answer": "140",
+          "explanation": "Gross pay is \\(7\\times20=140\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(8\\) hours at $20 per hour.",
+          "answer": "160",
+          "explanation": "Gross pay is \\(8\\times20=160\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(9\\) hours at $20 per hour.",
+          "answer": "180",
+          "explanation": "Gross pay is \\(9\\times20=180\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(10\\) hours at $20 per hour.",
+          "answer": "200",
+          "explanation": "Gross pay is \\(10\\times20=200\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(11\\) hours at $20 per hour.",
+          "answer": "220",
+          "explanation": "Gross pay is \\(11\\times20=220\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(12\\) hours at $20 per hour.",
+          "answer": "240",
+          "explanation": "Gross pay is \\(12\\times20=240\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(13\\) hours at $20 per hour.",
+          "answer": "260",
+          "explanation": "Gross pay is \\(13\\times20=260\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(14\\) hours at $20 per hour.",
+          "answer": "280",
+          "explanation": "Gross pay is \\(14\\times20=280\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(15\\) hours at $20 per hour.",
+          "answer": "300",
+          "explanation": "Gross pay is \\(15\\times20=300\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(16\\) hours at $20 per hour.",
+          "answer": "320",
+          "explanation": "Gross pay is \\(16\\times20=320\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(17\\) hours at $20 per hour.",
+          "answer": "340",
+          "explanation": "Gross pay is \\(17\\times20=340\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(18\\) hours at $20 per hour.",
+          "answer": "360",
+          "explanation": "Gross pay is \\(18\\times20=360\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(19\\) hours at $20 per hour.",
+          "answer": "380",
+          "explanation": "Gross pay is \\(19\\times20=380\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(20\\) hours at $20 per hour.",
+          "answer": "400",
+          "explanation": "Gross pay is \\(20\\times20=400\\) dollars."
+        },
+        {
+          "prompt": "Find gross pay in dollars for \\(21\\) hours at $20 per hour.",
+          "answer": "420",
+          "explanation": "Gross pay is \\(21\\times20=420\\) dollars."
+        }
+      ],
+      "formula": "\\(\\text{net pay}=\\text{gross pay}-\\text{deductions}\\)"
     },
     {
       "id": "10-3-10-4-simple-and-compound-interest",
@@ -19,7 +122,110 @@
       "explanation": "Simple interest is I = Prn and total A = P(1+rn); compound value is A = P(1+r)ⁿ, with r per period and n matching periods. Compare totals and subtract principal to find interest.",
       "example": "$1000 at 10% for two years becomes $1200 simple or $1210 compounded annually.",
       "question": "What is $100 compounded annually at 10% for two years?",
-      "answer": "121"
+      "answer": "121",
+      "practice": [
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(2\\%\\) per year for two years.",
+          "answer": "40",
+          "explanation": "\\(I=1000\\times\\frac{2}{100}\\times2=40\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(3\\%\\) per year for two years.",
+          "answer": "60",
+          "explanation": "\\(I=1000\\times\\frac{3}{100}\\times2=60\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(4\\%\\) per year for two years.",
+          "answer": "80",
+          "explanation": "\\(I=1000\\times\\frac{4}{100}\\times2=80\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(5\\%\\) per year for two years.",
+          "answer": "100",
+          "explanation": "\\(I=1000\\times\\frac{5}{100}\\times2=100\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(6\\%\\) per year for two years.",
+          "answer": "120",
+          "explanation": "\\(I=1000\\times\\frac{6}{100}\\times2=120\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(7\\%\\) per year for two years.",
+          "answer": "140",
+          "explanation": "\\(I=1000\\times\\frac{7}{100}\\times2=140\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(8\\%\\) per year for two years.",
+          "answer": "160",
+          "explanation": "\\(I=1000\\times\\frac{8}{100}\\times2=160\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(9\\%\\) per year for two years.",
+          "answer": "180",
+          "explanation": "\\(I=1000\\times\\frac{9}{100}\\times2=180\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(10\\%\\) per year for two years.",
+          "answer": "200",
+          "explanation": "\\(I=1000\\times\\frac{10}{100}\\times2=200\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(11\\%\\) per year for two years.",
+          "answer": "220",
+          "explanation": "\\(I=1000\\times\\frac{11}{100}\\times2=220\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(12\\%\\) per year for two years.",
+          "answer": "240",
+          "explanation": "\\(I=1000\\times\\frac{12}{100}\\times2=240\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(13\\%\\) per year for two years.",
+          "answer": "260",
+          "explanation": "\\(I=1000\\times\\frac{13}{100}\\times2=260\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(14\\%\\) per year for two years.",
+          "answer": "280",
+          "explanation": "\\(I=1000\\times\\frac{14}{100}\\times2=280\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(15\\%\\) per year for two years.",
+          "answer": "300",
+          "explanation": "\\(I=1000\\times\\frac{15}{100}\\times2=300\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(16\\%\\) per year for two years.",
+          "answer": "320",
+          "explanation": "\\(I=1000\\times\\frac{16}{100}\\times2=320\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(17\\%\\) per year for two years.",
+          "answer": "340",
+          "explanation": "\\(I=1000\\times\\frac{17}{100}\\times2=340\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(18\\%\\) per year for two years.",
+          "answer": "360",
+          "explanation": "\\(I=1000\\times\\frac{18}{100}\\times2=360\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(19\\%\\) per year for two years.",
+          "answer": "380",
+          "explanation": "\\(I=1000\\times\\frac{19}{100}\\times2=380\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(20\\%\\) per year for two years.",
+          "answer": "400",
+          "explanation": "\\(I=1000\\times\\frac{20}{100}\\times2=400\\)."
+        },
+        {
+          "prompt": "Find the simple interest in dollars on $1000 at \\(21\\%\\) per year for two years.",
+          "answer": "420",
+          "explanation": "\\(I=1000\\times\\frac{21}{100}\\times2=420\\)."
+        }
+      ],
+      "formula": "\\(I=Prn,\\quad A=P(1+r)^n\\)"
     },
     {
       "id": "10-5-10-6-financial-enrichment",
@@ -27,7 +233,110 @@
       "explanation": "Increasing compounding frequency with fixed annual rate leads to the limit (1+1/n)ⁿ → e for a $1 investment at 100% for one year. Average tax rate is total tax divided by taxable income; marginal tax rate applies to the next dollar.",
       "example": "If tax is $12,000 on income $60,000, average tax rate is 20%.",
       "question": "What is the average tax rate as a percentage if tax is 12000 on income 60000?",
-      "answer": "20"
+      "answer": "20",
+      "practice": [
+        {
+          "prompt": "Tax is \\(2\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "20",
+          "explanation": "\\(1000\\times\\frac{2}{100}=20\\)."
+        },
+        {
+          "prompt": "Tax is \\(3\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "30",
+          "explanation": "\\(1000\\times\\frac{3}{100}=30\\)."
+        },
+        {
+          "prompt": "Tax is \\(4\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "40",
+          "explanation": "\\(1000\\times\\frac{4}{100}=40\\)."
+        },
+        {
+          "prompt": "Tax is \\(5\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "50",
+          "explanation": "\\(1000\\times\\frac{5}{100}=50\\)."
+        },
+        {
+          "prompt": "Tax is \\(6\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "60",
+          "explanation": "\\(1000\\times\\frac{6}{100}=60\\)."
+        },
+        {
+          "prompt": "Tax is \\(7\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "70",
+          "explanation": "\\(1000\\times\\frac{7}{100}=70\\)."
+        },
+        {
+          "prompt": "Tax is \\(8\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "80",
+          "explanation": "\\(1000\\times\\frac{8}{100}=80\\)."
+        },
+        {
+          "prompt": "Tax is \\(9\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "90",
+          "explanation": "\\(1000\\times\\frac{9}{100}=90\\)."
+        },
+        {
+          "prompt": "Tax is \\(10\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "100",
+          "explanation": "\\(1000\\times\\frac{10}{100}=100\\)."
+        },
+        {
+          "prompt": "Tax is \\(11\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "110",
+          "explanation": "\\(1000\\times\\frac{11}{100}=110\\)."
+        },
+        {
+          "prompt": "Tax is \\(12\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "120",
+          "explanation": "\\(1000\\times\\frac{12}{100}=120\\)."
+        },
+        {
+          "prompt": "Tax is \\(13\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "130",
+          "explanation": "\\(1000\\times\\frac{13}{100}=130\\)."
+        },
+        {
+          "prompt": "Tax is \\(14\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "140",
+          "explanation": "\\(1000\\times\\frac{14}{100}=140\\)."
+        },
+        {
+          "prompt": "Tax is \\(15\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "150",
+          "explanation": "\\(1000\\times\\frac{15}{100}=150\\)."
+        },
+        {
+          "prompt": "Tax is \\(16\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "160",
+          "explanation": "\\(1000\\times\\frac{16}{100}=160\\)."
+        },
+        {
+          "prompt": "Tax is \\(17\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "170",
+          "explanation": "\\(1000\\times\\frac{17}{100}=170\\)."
+        },
+        {
+          "prompt": "Tax is \\(18\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "180",
+          "explanation": "\\(1000\\times\\frac{18}{100}=180\\)."
+        },
+        {
+          "prompt": "Tax is \\(19\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "190",
+          "explanation": "\\(1000\\times\\frac{19}{100}=190\\)."
+        },
+        {
+          "prompt": "Tax is \\(20\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "200",
+          "explanation": "\\(1000\\times\\frac{20}{100}=200\\)."
+        },
+        {
+          "prompt": "Tax is \\(21\\%\\) of an income of $1000. How many dollars is the tax?",
+          "answer": "210",
+          "explanation": "\\(1000\\times\\frac{21}{100}=210\\)."
+        }
+      ],
+      "formula": "\\(\\text{average tax rate}=\\frac{\\text{total tax}}{\\text{taxable income}}\\)"
     }
   ],
   "review": [

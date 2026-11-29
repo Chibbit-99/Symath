@@ -9,17 +9,223 @@
       "id": "14-1-unit-circle-and-graphs",
       "title": "14.1 Unit circle and graphs",
       "explanation": "On the unit circle (cos θ,sin θ), and tan θ = sin θ/cos θ when cos θ ≠ 0. Sine and cosine have period 360°, tangent has period 180° and vertical asymptotes where cos θ = 0. Use signs by quadrant and allow negative or large angles.",
-      "example": "sin 150° = sin 30° = 1/2; cos 150° = −cos 30° = −√3/2.",
+      "example": "\\(\\sin150^\\circ=\\sin30^\\circ=\\frac12\\); \\(\\cos150^\\circ=-\\cos30^\\circ=-\\frac{\\sqrt3}{2}\\).",
       "question": "What is sin 150° as a decimal?",
-      "answer": "0.5"
+      "answer": "0.5",
+      "practice": [
+        {
+          "prompt": "Find \\(2\\sin(390^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(390^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(750^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(750^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(1110^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(1110^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(1470^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(1470^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(1830^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(1830^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(2190^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(2190^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(2550^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(2550^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(2910^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(2910^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(3270^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(3270^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(3630^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(3630^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(3990^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(3990^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(4350^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(4350^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(4710^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(4710^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(5070^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(5070^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(5430^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(5430^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(5790^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(5790^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(6150^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(6150^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(6510^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(6510^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(6870^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(6870^\\circ)=2\\sin30^\\circ=1\\)."
+        },
+        {
+          "prompt": "Find \\(2\\sin(7230^\\circ)\\).",
+          "answer": "1",
+          "explanation": "Sine has period \\(360^\\circ\\), so \\(2\\sin(7230^\\circ)=2\\sin30^\\circ=1\\)."
+        }
+      ],
+      "formula": "\\((x,y)=(\\cos\\theta,\\sin\\theta),\\quad\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}\\)"
     },
     {
       "id": "14-2-exact-values-and-trig-equations",
       "title": "14.2 Exact values and trig equations",
       "explanation": "Use 30°–60°–90° and 45°–45°–90° triangles for exact values. Complementary angles satisfy sin A = cos(90°−A); supplementary angles satisfy sin A = sin(180°−A). Find all solutions in the specified interval.",
-      "example": "sin θ = 1/2 for 0° ≤ θ ≤ 180° gives θ = 30° or 150°.",
+      "example": "\\(\\sin\\theta=\\frac12\\) for \\(0^\\circ\\le\\theta\\le180^\\circ\\) gives \\(\\theta=30^\\circ\\) or \\(150^\\circ\\).",
       "question": "Besides 30°, what angle between 0° and 180° has sine 1/2?",
-      "answer": "150"
+      "answer": "150",
+      "practice": [
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(360^\\circ\\leq\\theta\\leq 540^\\circ\\), find the larger solution in degrees.",
+          "answer": "510",
+          "explanation": "The solutions are \\(390^\\circ\\) and \\(510^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(720^\\circ\\leq\\theta\\leq 900^\\circ\\), find the larger solution in degrees.",
+          "answer": "870",
+          "explanation": "The solutions are \\(750^\\circ\\) and \\(870^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(1080^\\circ\\leq\\theta\\leq 1260^\\circ\\), find the larger solution in degrees.",
+          "answer": "1230",
+          "explanation": "The solutions are \\(1110^\\circ\\) and \\(1230^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(1440^\\circ\\leq\\theta\\leq 1620^\\circ\\), find the larger solution in degrees.",
+          "answer": "1590",
+          "explanation": "The solutions are \\(1470^\\circ\\) and \\(1590^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(1800^\\circ\\leq\\theta\\leq 1980^\\circ\\), find the larger solution in degrees.",
+          "answer": "1950",
+          "explanation": "The solutions are \\(1830^\\circ\\) and \\(1950^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(2160^\\circ\\leq\\theta\\leq 2340^\\circ\\), find the larger solution in degrees.",
+          "answer": "2310",
+          "explanation": "The solutions are \\(2190^\\circ\\) and \\(2310^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(2520^\\circ\\leq\\theta\\leq 2700^\\circ\\), find the larger solution in degrees.",
+          "answer": "2670",
+          "explanation": "The solutions are \\(2550^\\circ\\) and \\(2670^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(2880^\\circ\\leq\\theta\\leq 3060^\\circ\\), find the larger solution in degrees.",
+          "answer": "3030",
+          "explanation": "The solutions are \\(2910^\\circ\\) and \\(3030^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(3240^\\circ\\leq\\theta\\leq 3420^\\circ\\), find the larger solution in degrees.",
+          "answer": "3390",
+          "explanation": "The solutions are \\(3270^\\circ\\) and \\(3390^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(3600^\\circ\\leq\\theta\\leq 3780^\\circ\\), find the larger solution in degrees.",
+          "answer": "3750",
+          "explanation": "The solutions are \\(3630^\\circ\\) and \\(3750^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(3960^\\circ\\leq\\theta\\leq 4140^\\circ\\), find the larger solution in degrees.",
+          "answer": "4110",
+          "explanation": "The solutions are \\(3990^\\circ\\) and \\(4110^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(4320^\\circ\\leq\\theta\\leq 4500^\\circ\\), find the larger solution in degrees.",
+          "answer": "4470",
+          "explanation": "The solutions are \\(4350^\\circ\\) and \\(4470^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(4680^\\circ\\leq\\theta\\leq 4860^\\circ\\), find the larger solution in degrees.",
+          "answer": "4830",
+          "explanation": "The solutions are \\(4710^\\circ\\) and \\(4830^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(5040^\\circ\\leq\\theta\\leq 5220^\\circ\\), find the larger solution in degrees.",
+          "answer": "5190",
+          "explanation": "The solutions are \\(5070^\\circ\\) and \\(5190^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(5400^\\circ\\leq\\theta\\leq 5580^\\circ\\), find the larger solution in degrees.",
+          "answer": "5550",
+          "explanation": "The solutions are \\(5430^\\circ\\) and \\(5550^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(5760^\\circ\\leq\\theta\\leq 5940^\\circ\\), find the larger solution in degrees.",
+          "answer": "5910",
+          "explanation": "The solutions are \\(5790^\\circ\\) and \\(5910^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(6120^\\circ\\leq\\theta\\leq 6300^\\circ\\), find the larger solution in degrees.",
+          "answer": "6270",
+          "explanation": "The solutions are \\(6150^\\circ\\) and \\(6270^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(6480^\\circ\\leq\\theta\\leq 6660^\\circ\\), find the larger solution in degrees.",
+          "answer": "6630",
+          "explanation": "The solutions are \\(6510^\\circ\\) and \\(6630^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(6840^\\circ\\leq\\theta\\leq 7020^\\circ\\), find the larger solution in degrees.",
+          "answer": "6990",
+          "explanation": "The solutions are \\(6870^\\circ\\) and \\(6990^\\circ\\)."
+        },
+        {
+          "prompt": "If \\(\\sin\\theta=\\frac12\\) and \\(7200^\\circ\\leq\\theta\\leq 7380^\\circ\\), find the larger solution in degrees.",
+          "answer": "7350",
+          "explanation": "The solutions are \\(7230^\\circ\\) and \\(7350^\\circ\\)."
+        }
+      ],
+      "formula": "\\(\\sin\\theta=\\cos(90^\\circ-\\theta)\\)"
     }
   ],
   "review": [
