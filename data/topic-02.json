@@ -127,7 +127,24 @@
           "This gives \\(\\sin\\theta=5/13\\) and \\(\\tan\\theta=5/12\\). At the other acute angle, the same 5 is adjacent, so tangent becomes \\(12/5\\)."
         ]
       },
-      "check": "Adjacent here means the leg touching the angle. The hypotenuse also touches the angle, but it has its own name."
+      "check": "Adjacent here means the leg touching the angle. The hypotenuse also touches the angle, but it has its own name.",
+      "extensions": [
+        {
+          "title": "Finding angles from ratios",
+          "text": "After selecting the correct ratio, apply its inverse to the numerical ratio in degree mode. If opposite and hypotenuse are 3 and 5, \\(\\theta=\\sin^{-1}(3/5)\\approx36.87^\\circ\\). Similar right triangles with the same angle retain the same ratios.",
+          "question": {
+            "prompt": "A triangle has opposite 3 and hypotenuse 5. Which expression finds its angle?",
+            "choices": [
+              "tan⁻¹(3/5)",
+              "sin⁻¹(3/5)",
+              "sin(3/5)",
+              "cos⁻¹(3/5)"
+            ],
+            "answer": 1,
+            "explanation": "Sine is opposite divided by hypotenuse, so inverse sine finds the angle."
+          }
+        }
+      ]
     },
     {
       "id": "2-2-solving-right-triangles",
@@ -251,7 +268,24 @@
           "Write \\(\\sin65^\\circ=4/L\\). Multiply by \\(L\\) and divide by \\(\\sin65^\\circ\\) to get \\(L=4/\\sin65^\\circ\\approx4.41\\) m."
         ]
       },
-      "check": "Draw the triangle first and label where the angle is given. The ladder length should exceed the 4 m vertical rise."
+      "check": "Draw the triangle first and label where the angle is given. The ladder length should exceed the 4 m vertical rise.",
+      "extensions": [
+        {
+          "title": "Degrees and minutes",
+          "text": "Sixty minutes equal one degree. Thus \\(30^\\circ30'=30.5^\\circ\\). With hypotenuse 10, the side opposite that angle is \\(10\\sin30.5^\\circ\\approx5.08\\). Convert back by multiplying the decimal part of degrees by 60.",
+          "question": {
+            "prompt": "What is 30°30′ in decimal degrees?",
+            "choices": [
+              "30.5°",
+              "30.3°",
+              "30.03°",
+              "30.6°"
+            ],
+            "answer": 0,
+            "explanation": "Thirty minutes is half a degree."
+          }
+        }
+      ]
     },
     {
       "id": "2-3-2-4-elevation-depression-and-bearings",
@@ -375,7 +409,61 @@
           "Northward distance is \\(200\\cos30^\\circ\\approx173.2\\) m and eastward distance is \\(200\\sin30^\\circ=100\\) m. The return bearing is \\(210^\\circ\\)."
         ]
       },
-      "check": "Adding \\(180^\\circ\\) reverses direction. Subtract \\(360^\\circ\\) if needed to return to the range from \\(000^\\circ\\) through \\(359^\\circ\\)."
+      "check": "Adding \\(180^\\circ\\) reverses direction. Subtract \\(360^\\circ\\) if needed to return to the range from \\(000^\\circ\\) through \\(359^\\circ\\).",
+      "extensions": [
+        {
+          "title": "Depression and bearings",
+          "text": "The angle of depression is measured below a horizontal; the corresponding angle of elevation at the other end is equal because the horizontal lines are parallel. From a 30 m tower at 45° depression, horizontal distance is 30 m. A true bearing of 135° is S45°E.",
+          "question": {
+            "prompt": "What compass bearing corresponds to true bearing 135°?",
+            "choices": [
+              "N45°E",
+              "S45°W",
+              "N45°W",
+              "S45°E"
+            ],
+            "answer": 3,
+            "explanation": "135° clockwise from north is 45° east of south."
+          }
+        },
+        {
+          "title": "Build and use a clinometer",
+          "text": "Attach a straw along the straight edge of a protractor and suspend a weighted string from its centre. Sight an elevated point through the straw. The hanging string is vertical, so the elevation angle is the difference between 90° and the protractor reading measured from the baseline. Measure the horizontal distance, then use height above eye level = distance × tan(elevation). Add eye height for the total height. Check the reading on a horizontal sight line before measuring.",
+          "question": {
+            "prompt": "At a distance of 10 m, an elevation angle of 45° and eye height of 1.5 m, what is the total height?",
+            "choices": [
+              "11.5 m",
+              "10 m",
+              "8.5 m",
+              "15 m"
+            ],
+            "answer": 0,
+            "explanation": "Height above eye level is 10 × tan 45° = 10 m. Add 1.5 m."
+          }
+        },
+        {
+          "title": "Angles of depression",
+          "text": "A point on the ground is viewed from a 20 m tower at 30° depression. The angle of elevation at the point is also 30°, so \\(\\tan30^\\circ=20/d\\), giving \\(d=20\\sqrt3\\approx34.6\\) m.",
+          "question": {
+            "prompt": "A 20 m tower is viewed at 30° elevation. Which expression gives the horizontal distance?",
+            "choices": [
+              "20 tan 30°",
+              "20 sin 30°",
+              "20 cos 30°",
+              "20/tan 30°"
+            ],
+            "answer": 3,
+            "explanation": "The height is opposite and the horizontal distance is adjacent."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Clinometer investigation",
+          "prompt": "Build the protractor-and-straw clinometer described above. Check it reads zero when sighting horizontally. Measure a target's horizontal distance and angle of elevation, estimate its height above eye level, then add your eye height. Record your diagram, units and assumptions.",
+          "solution": "Example: distance 12 m, angle 30°, eye height 1.5 m. Height is \\(12\\tan30^\\circ+1.5\\approx8.43\\) m. A different real measurement gives a different result."
+        }
+      ]
     },
     {
       "id": "2-5-three-dimensional-problems",
@@ -499,7 +587,31 @@
           "The space diagonal is \\(\\sqrt{15^2+8^2}=17\\) m. Its angle to the floor is \\(\\tan^{-1}(8/15)\\approx28.1^\\circ\\), using the floor diagonal as the adjacent side."
         ]
       },
-      "check": "The angle to the floor uses the diagonal's projection onto the floor. A single horizontal edge only works when that edge is the whole projection."
+      "check": "The angle to the floor uses the diagonal's projection onto the floor. A single horizontal edge only works when that edge is the whole projection.",
+      "extensions": [
+        {
+          "title": "Combining horizontal direction and elevation",
+          "text": "If a target is 40 m north and 30 m east, its horizontal distance is \\(\\sqrt{40^2+30^2}=50\\) m and its bearing is \\(\\tan^{-1}(30/40)\\approx036.9^\\circ\\). If it is 20 m higher, the angle of elevation is \\(\\tan^{-1}(20/50)\\approx21.8^\\circ\\).",
+          "question": {
+            "prompt": "A point is 40 m north and 30 m east. What is its horizontal distance?",
+            "choices": [
+              "35 m",
+              "100 m",
+              "50 m",
+              "70 m"
+            ],
+            "answer": 2,
+            "explanation": "Pythagoras gives √(40²+30²) = 50 m."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "A bearing with elevation in three dimensions",
+          "prompt": "From a point, a target is 30 m east, 40 m north and 50 m higher. Find the horizontal distance, true bearing and angle of elevation.",
+          "solution": "The horizontal distance is \\(\\sqrt{30^2+40^2}=50\\) m. The bearing is \\(\\tan^{-1}(30/40)\\approx036.9^\\circ\\). The angle of elevation is \\(\\tan^{-1}(50/50)=45^\\circ\\). The bearing is measured clockwise from north."
+        }
+      ]
     }
   ],
   "review": [

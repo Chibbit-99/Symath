@@ -126,7 +126,66 @@
           "Another store charges $160 with free shipping. Compare the final costs, including fees, to see that the second store is cheaper by $5."
         ]
       },
-      "check": "A percentage discount applies to its stated base. Check whether other fees are included before applying a multiplier to the total."
+      "check": "A percentage discount applies to its stated base. Check whether other fees are included before applying a multiplier to the total.",
+      "extensions": [
+        {
+          "title": "Earnings and payment plans",
+          "text": "At $25/hour, 4 overtime hours at time-and-a-half pay \\(4\\times25\\times1.5=150\\). Leave loading is a percentage of eligible leave pay. If a $500 item requires a $100 deposit and four $110 repayments, its total cost is $540, excluding any other fees. Use current official PAYG tables for real tax calculations.",
+          "question": {
+            "prompt": "A $500 item has a $100 deposit and four $110 repayments. What is the total paid?",
+            "choices": [
+              "$600",
+              "$540",
+              "$500",
+              "$440"
+            ],
+            "answer": 1,
+            "explanation": "Add the deposit and all four repayments."
+          }
+        },
+        {
+          "title": "Leave loading and pay periods",
+          "text": "At a normal leave pay of $1000, 17.5% leave loading adds $175, making $1175 before deductions. For conversion exercises, a $52,000 annual wage at 52 weeks is $1000 per week. PAYG withholding and allowable deductions should be checked against current Australian Taxation Office guidance.",
+          "question": {
+            "prompt": "What is 17.5% leave loading on $1000?",
+            "choices": [
+              "$175",
+              "$117.50",
+              "$17.50",
+              "$1750"
+            ],
+            "answer": 0,
+            "explanation": "Multiply 1000 by 0.175."
+          }
+        },
+        {
+          "title": "Comparing borrowing costs",
+          "text": "A $500 item may cost $100 deposit plus four $110 repayments, or $540 in total. A $500 loan with a $40 fee and $25 interest costs $565 in total. Include late fees or other charges when they apply and compare equivalent periods.",
+          "question": {
+            "prompt": "What is the total repaid on a $500 loan with $40 fee and $25 interest?",
+            "choices": [
+              "$565",
+              "$540",
+              "$525",
+              "$500"
+            ],
+            "answer": 0,
+            "explanation": "Add the principal, fee and interest."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Research a PAYG withholding example",
+          "prompt": "Use current Australian Taxation Office tax tables or its withholding calculator to find weekly PAYG withholding for a hypothetical wage. Record the tax year, table, assumptions about tax-free threshold and the amount. Explain how withholding differs from final income tax.",
+          "solution": "A valid answer identifies the actual source and tax year, applies the applicable withholding schedule to the hypothetical weekly earnings, and states that final tax liability is assessed using annual circumstances. Rates and thresholds change, so a fixed result should not be assumed."
+        },
+        {
+          "title": "Calculate a royalty",
+          "prompt": "An author earns a 6% royalty on the $25 retail price of each of 800 books. Find the royalty income, then express the average weekly amount over 52 weeks.",
+          "solution": "Income is \\(0.06\\times25\\times800=1200\\) dollars. Averaged over 52 weeks it is \\(1200/52\\approx23.08\\) dollars per week. Real contracts may use a different royalty base."
+        }
+      ]
     },
     {
       "id": "10-3-10-4-simple-and-compound-interest",
@@ -249,7 +308,31 @@
           "The final balance is \\(2400(1.005)^{18}\\), about $2625.43. Subtract $2400 to find the interest and round to cents at the end."
         ]
       },
-      "check": "The annual rate and the monthly period count cannot be plugged directly into the same formula. Convert both to the same time unit."
+      "check": "The annual rate and the monthly period count cannot be plugged directly into the same formula. Convert both to the same time unit.",
+      "extensions": [
+        {
+          "title": "Compound interest and its graph",
+          "text": "With $1000 at 10% annually, simple interest produces balances 1000, 1100, 1200; compound interest produces 1000, 1100, 1210. Simple interest against time is a straight line, while compound growth curves upward. Match the rate period to the number of periods.",
+          "question": {
+            "prompt": "What is the balance after two years at 10% annual compound interest on $1000?",
+            "choices": [
+              "$1210",
+              "$1200",
+              "$1100",
+              "$1220"
+            ],
+            "answer": 0,
+            "explanation": "1000 × 1.1² = 1210."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Graph simple interest",
+          "prompt": "Graph the total balance for $500 invested at 4% simple interest over 0, 1, 2 and 3 years. State the gradient and its meaning.",
+          "solution": "Interest is $20 each year. Plot (0,500), (1,520), (2,540), (3,560). The straight line has gradient 20 dollars per year, the annual simple interest."
+        }
+      ]
     },
     {
       "id": "10-5-10-6-financial-enrichment",
@@ -372,7 +455,46 @@
           "Tax is \\(0+0.20(20000)+0.30(10000)=7000\\). The average rate is \\(7000/40000=17.5\\%\\), and the marginal rate is 30%."
         ]
       },
-      "check": "The highest bracket only applies to income in that bracket. Using 30% on the whole $40,000 would overstate the tax in this example."
+      "check": "The highest bracket only applies to income in that bracket. Using 30% on the whole $40,000 would overstate the tax in this example.",
+      "extensions": [
+        {
+          "title": "Average tax and compounding",
+          "text": "For a hypothetical tax of $7000 on income $40,000, the average rate is \\(7000/40000=17.5\\%\\). Calculate this ratio for several income levels to plot average rate against income. The repeated-compounding limit \\((1+1/n)^n\\) tends to e as n grows.",
+          "question": {
+            "prompt": "What is the average tax rate for $7000 tax on $40,000 income?",
+            "choices": [
+              "30%",
+              "7%",
+              "40%",
+              "17.5%"
+            ],
+            "answer": 3,
+            "explanation": "Divide tax by income and multiply by 100."
+          }
+        },
+        {
+          "title": "History of Australian income tax",
+          "text": "Australia introduced federal income tax in 1915. States also collected income tax until wartime arrangements in 1942 made income tax effectively a federal responsibility. Tax rates and thresholds change, so historical comparisons need the relevant year's official tax tables.",
+          "question": {
+            "prompt": "In which year was federal income tax introduced in Australia?",
+            "choices": [
+              "1901",
+              "1942",
+              "2000",
+              "1915"
+            ],
+            "answer": 3,
+            "explanation": "Federal income tax began in 1915; 1942 marks a later change to state taxation."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Investigate average tax rates",
+          "prompt": "Using the hypothetical schedule above, calculate average tax rates for incomes $10,000, $20,000, $30,000 and $40,000. Plot income on the horizontal axis and average tax rate on the vertical axis.",
+          "solution": "The tax amounts are $0, $2000, $4000 and $7000, giving average rates 0%, 10%, approximately 13.33% and 17.5%. Plot (10000,0), (20000,10), (30000,13.33) and (40000,17.5). These are illustrative, not current Australian tax rates."
+        }
+      ]
     }
   ],
   "review": [

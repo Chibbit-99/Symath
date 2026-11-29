@@ -126,7 +126,39 @@
           "Expand and collect terms: \\(3x+1=20\\), so \\(x=19/3\\). Substitution gives \\(7/3+8/3=5\\), which checks the result."
         ]
       },
-      "check": "Clearing denominators changes both sides. Leaving the 5 unchanged would solve a different equation."
+      "check": "Clearing denominators changes both sides. Leaving the 5 unchanged would solve a different equation.",
+      "extensions": [
+        {
+          "title": "Equations with fractions",
+          "text": "For \\(\\frac{x+1}{2}+\\frac{x-1}{3}=5\\), multiply every term by 6: \\(3(x+1)+2(x-1)=30\\). Thus \\(5x+1=30\\) and \\(x=29/5\\). Check in the original fractions.",
+          "question": {
+            "prompt": "Which equation follows after multiplying (x+1)/2 + (x−1)/3 = 5 by 6?",
+            "choices": [
+              "x+1+x−1=30",
+              "6x=5",
+              "3(x+1)+2(x−1)=30",
+              "3(x+1)+2(x−1)=5"
+            ],
+            "answer": 2,
+            "explanation": "Multiply both sides and every term by the common denominator 6."
+          }
+        },
+        {
+          "title": "Modelling a word problem",
+          "text": "Three identical tickets and a $5 booking fee cost $29. Let x be one ticket price. Form \\(3x+5=29\\), solve \\(x=8\\), then check that \\(3(8)+5=29\\). State that each ticket costs $8.",
+          "question": {
+            "prompt": "Which equation models three $x tickets plus a $5 fee totaling $29?",
+            "choices": [
+              "x + 5 = 29",
+              "3x = 5",
+              "3x + 5 = 29",
+              "3(x+5) = 29"
+            ],
+            "answer": 2,
+            "explanation": "The fee is added once to the price of three tickets."
+          }
+        }
+      ]
     },
     {
       "id": "7-3-inequalities",
@@ -249,7 +281,31 @@
           "Draw a filled point at \\(-3\\) and shade to the left. Test \\(x=-4\\), which gives \\(19\\ge16\\), and \\(x=0\\), which does not satisfy the original inequality."
         ]
       },
-      "check": "Subtracting a value from both sides preserves order. Multiplying or dividing both sides by a negative value reverses it."
+      "check": "Subtracting a value from both sides preserves order. Multiplying or dividing both sides by a negative value reverses it.",
+      "extensions": [
+        {
+          "title": "Inequality direction and graph",
+          "text": "Solving \\(-2x<6\\) gives \\(x>-3\\) because division by a negative reverses the inequality. The number line has an open circle at −3 and a ray to the right. Check a point such as 0 in the original inequality.",
+          "question": {
+            "prompt": "Which graph represents −2x < 6?",
+            "choices": [
+              "Closed circle at 3, ray left",
+              "Open circle at −3, ray right",
+              "Closed circle at −3, ray right",
+              "Open circle at −3, ray left"
+            ],
+            "answer": 1,
+            "explanation": "The solution is x > −3 and the boundary is excluded."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Represent an inequality",
+          "prompt": "Solve \\(7-3x\\ge16\\), draw its solution on a number line, and verify one value inside and one value outside the solution set.",
+          "solution": "Subtract 7 and divide by −3, reversing the sign: \\(x\\le-3\\). Use a filled point at −3 and shade left. x = −4 satisfies 19 ≥ 16, while x = 0 gives the false statement 7 ≥ 16."
+        }
+      ]
     },
     {
       "id": "7-4-rearranging-formulas",
@@ -372,7 +428,31 @@
           "Factor the left side and divide to get \\(x=(d-b)/(a-c)\\) if \\(a\\ne c\\). When \\(a=c\\), the original equation reduces to checking whether \\(b=d\\)."
         ]
       },
-      "check": "Never divide by an expression that may be zero without stating the restriction. Address the zero case separately when it is possible."
+      "check": "Never divide by an expression that may be zero without stating the restriction. Address the zero case separately when it is possible.",
+      "extensions": [
+        {
+          "title": "Changing the subject",
+          "text": "From \\(v=u+at\\), subtract u and divide by a to get \\(t=(v-u)/a\\) for non-zero a. For \\(P=2l+2w\\), subtract 2w and divide by 2 to obtain \\(l=(P-2w)/2\\).",
+          "question": {
+            "prompt": "Make t the subject of v = u + at, where a ≠ 0.",
+            "choices": [
+              "t = (v−u)/a",
+              "t = v−u/a",
+              "t = (v+u)/a",
+              "t = a(v−u)"
+            ],
+            "answer": 0,
+            "explanation": "Subtract u from both sides before dividing the whole result by a."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Rearrange a formula",
+          "prompt": "Make r the subject of \\(V=\\pi r^2h\\), where V ≥ 0 and h > 0, and explain why you chose a particular square root.",
+          "solution": "Divide by \\(\\pi h\\) to get \\(r^2=V/(\\pi h)\\). A radius is non-negative, so \\(r=\\sqrt{V/(\\pi h)}\\)."
+        }
+      ]
     },
     {
       "id": "7-5-quadratic-equation-foundations",
@@ -495,7 +575,24 @@
           "The roots are \\(-8\\) and 5. A width must be positive, so take 5. The corresponding length is 8 and the area checks as \\(8\\times5=40\\)."
         ]
       },
-      "check": "You can only apply the zero-product rule when the product equals zero. Explain any restriction that rules out one of the roots."
+      "check": "You can only apply the zero-product rule when the product equals zero. Explain any restriction that rules out one of the roots.",
+      "extensions": [
+        {
+          "title": "Both roots of a quadratic",
+          "text": "When \\(x^2=49\\), both \\(x=7\\) and \\(x=-7\\) satisfy the equation. For \\(x^2-5x+6=0\\), factor as \\((x-2)(x-3)=0\\), then set each factor to zero.",
+          "question": {
+            "prompt": "What are all real solutions of x² = 49?",
+            "choices": [
+              "x = 7 only",
+              "x = −7 only",
+              "x = 49 or −49",
+              "x = −7 or 7"
+            ],
+            "answer": 3,
+            "explanation": "Both 7² and (−7)² equal 49."
+          }
+        }
+      ]
     }
   ],
   "review": [

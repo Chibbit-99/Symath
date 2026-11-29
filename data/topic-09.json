@@ -127,7 +127,31 @@
           "The midpoint is \\((1,3.5)\\) and the distance is \\(\\sqrt{6^2+(-3)^2}=3\\sqrt5\\). The segment goes downhill as you move from left to right."
         ]
       },
-      "check": "Subtract the coordinates in the same order for rise and run. Reversing both differences leaves the gradient the same."
+      "check": "Subtract the coordinates in the same order for rise and run. Reversing both differences leaves the gradient the same.",
+      "extensions": [
+        {
+          "title": "Midpoints and gradients",
+          "text": "For A(1,2) and B(5,5), average coordinates to find midpoint (3,3.5), and divide rise by run to find gradient \\(3/4\\). Distance is \\(\\sqrt{4^2+3^2}=5\\). Subtract coordinates in the same order for rise and run.",
+          "question": {
+            "prompt": "What is the midpoint of (1,2) and (5,5)?",
+            "choices": [
+              "(3, 3.5)",
+              "(4, 3)",
+              "(2, 7)",
+              "(3, 7)"
+            ],
+            "answer": 0,
+            "explanation": "Average the x coordinates and y coordinates separately."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Coordinate geometry of a quadrilateral",
+          "prompt": "For A(0,0), B(4,0), C(5,3), D(1,3), find the gradients of opposite sides and decide whether ABCD is a parallelogram.",
+          "solution": "AB and CD both have gradient 0. BC and AD both have gradient 3. Both pairs of opposite sides are parallel, so ABCD is a parallelogram."
+        }
+      ]
     },
     {
       "id": "9-5-9-7-graphing-straight-lines",
@@ -251,7 +275,46 @@
           "Join these points. The gradient is \\((0-4)/(6-0)=-2/3\\). Check it by rearranging the original equation to \\(y=-\\frac23x+4\\)."
         ]
       },
-      "check": "An \\(x\\)-intercept is on the horizontal axis, so its \\(y\\)-coordinate is zero. Setting \\(x=0\\) instead gives the \\(y\\)-intercept."
+      "check": "An \\(x\\)-intercept is on the horizontal axis, so its \\(y\\)-coordinate is zero. Setting \\(x=0\\) instead gives the \\(y\\)-intercept.",
+      "extensions": [
+        {
+          "title": "Intercepts and lines",
+          "text": "For \\(2x+3y=12\\), the intercepts are (6,0) and (0,4). Rearranging gives \\(y=-2x/3+4\\). Plotting these two points determines the line. A line x = 2 is vertical and y = 2 is horizontal.",
+          "question": {
+            "prompt": "What is the x-intercept of 2x + 3y = 12?",
+            "choices": [
+              "(0, 4)",
+              "(0, 6)",
+              "(4, 0)",
+              "(6, 0)"
+            ],
+            "answer": 3,
+            "explanation": "Set y to zero, giving 2x = 12."
+          }
+        },
+        {
+          "title": "Graphing and slope from a table",
+          "text": "For \\(y=-2x+4\\), the points (0,4), (1,2) and (2,0) lie on a line. Plot them on the same scale and join them. Increasing the gradient makes a line rise more steeply for increasing x; x = 3 is vertical and y = 3 is horizontal.",
+          "question": {
+            "prompt": "Which point is on y = −2x + 4?",
+            "choices": [
+              "(1, 2)",
+              "(1, 4)",
+              "(2, 2)",
+              "(0, 2)"
+            ],
+            "answer": 0,
+            "explanation": "Substitute x = 1 to obtain y = 2."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Draw a straight-line graph",
+          "prompt": "Make a value table and graph \\(y=-2x+4\\). Mark both intercepts and describe how the graph changes if the gradient becomes −1 while the intercept remains 4.",
+          "solution": "Points include (0,4), (1,2), (2,0). The intercepts are (0,4) and (2,0). The line y = −x + 4 keeps the vertical intercept but slopes downward less steeply, with x-intercept (4,0)."
+        }
+      ]
     },
     {
       "id": "9-8-9-11-line-equations-and-coordinate-problems",
@@ -375,7 +438,39 @@
           "Use point-slope form at the midpoint: \\(y-2=-2(x-2)\\), hence \\(y=-2x+6\\). The midpoint satisfies both the original segment's line and the bisector."
         ]
       },
-      "check": "Taking the reciprocal alone misses the sign change. For a horizontal segment the bisector is vertical, so write \\(x\\) equal to the midpoint's horizontal coordinate."
+      "check": "Taking the reciprocal alone misses the sign change. For a horizontal segment the bisector is vertical, so write \\(x\\) equal to the midpoint's horizontal coordinate.",
+      "extensions": [
+        {
+          "title": "Perpendicular distance and equations",
+          "text": "The distance from (1,2) to \\(3x+4y-1=0\\) is \\(\\frac{\\lvert 3+8-1\\rvert}{\\sqrt{3^2+4^2}}=2\\). Parallel lines have equal gradients; perpendicular non-vertical lines have gradients with product −1. Rearrange to compare gradients when lines are in general form.",
+          "question": {
+            "prompt": "What is the distance from (1,2) to 3x + 4y − 1 = 0?",
+            "choices": [
+              "5",
+              "1",
+              "2",
+              "10"
+            ],
+            "answer": 2,
+            "explanation": "The numerator is 10 and √(3²+4²) is 5."
+          }
+        },
+        {
+          "title": "Equation of a line through two points",
+          "text": "Through (1,2) and (3,6), gradient is \\(m=(6-2)/(3-1)=2\\). Point-gradient form gives \\(y-2=2(x-1)\\), hence \\(y=2x\\), or \\(2x-y=0\\) in general form. Verify both points by substitution.",
+          "question": {
+            "prompt": "Which line goes through (1,2) and (3,6)?",
+            "choices": [
+              "y = −2x",
+              "y = 2x",
+              "y = x + 2",
+              "y = 2x + 1"
+            ],
+            "answer": 1,
+            "explanation": "The gradient is 2 and the y-intercept is 0."
+          }
+        }
+      ]
     }
   ],
   "review": [

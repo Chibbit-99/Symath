@@ -127,7 +127,46 @@
           "The wall area is \\(2\\pi(3)(8)=48\\pi\\), and the bottom is \\(9\\pi\\). The total is \\(57\\pi\\,\\mathrm{cm}^2\\), about \\(179.1\\,\\mathrm{cm}^2\\)."
         ]
       },
-      "check": "The rectangular wall in the net is as wide as the full circumference \\(2\\pi r\\), not the diameter \\(2r\\)."
+      "check": "The rectangular wall in the net is as wide as the full circumference \\(2\\pi r\\), not the diameter \\(2r\\).",
+      "extensions": [
+        {
+          "title": "Prism nets and composite areas",
+          "text": "A rectangular prism of dimensions 2, 3 and 4 has surface area \\(2(2\\cdot3+2\\cdot4+3\\cdot4)=52\\). A net must fold to cover all faces exactly once without overlap. For a composite plane shape, add non-overlapping areas or subtract the missing part.",
+          "question": {
+            "prompt": "What is the total surface area of a 2 × 3 × 4 rectangular prism?",
+            "choices": [
+              "24",
+              "26",
+              "48",
+              "52"
+            ],
+            "answer": 3,
+            "explanation": "Add two faces of each size: 2(6+8+12) = 52."
+          }
+        },
+        {
+          "title": "Composite plane areas and nets",
+          "text": "An L shape made from a 6-by-4 rectangle with a 2-by-3 corner removed has area \\(24-6=18\\) square units. A net for a rectangular prism has six faces in matching opposite pairs and must fold without overlapping; total surface counts each exposed face once.",
+          "question": {
+            "prompt": "What is the L-shape area in this example?",
+            "choices": [
+              "6",
+              "18",
+              "24",
+              "30"
+            ],
+            "answer": 1,
+            "explanation": "Subtract the removed area 2 × 3 from 6 × 4."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Design a prism net",
+          "prompt": "Draw a net for a 2 × 3 × 4 rectangular prism, label every edge length and calculate its surface area. Explain why your net has no missing or duplicate faces.",
+          "solution": "A valid net contains two 2×3 rectangles, two 2×4 rectangles and two 3×4 rectangles arranged to fold without overlap. The total area is \\(2(6+8+12)=52\\) square units. Several net layouts are possible."
+        }
+      ]
     },
     {
       "id": "8-4-pyramids-cones-and-spheres",
@@ -251,7 +290,24 @@
           "Each triangular face has area \\(\\frac12(6)(5)=15\\). Four faces plus a square base give \\(60+36=96\\,\\mathrm{cm}^2\\)."
         ]
       },
-      "check": "The altitude of a triangular face goes to the midpoint of its base edge. It is neither the vertical height nor the corner-to-apex edge."
+      "check": "The altitude of a triangular face goes to the midpoint of its base edge. It is neither the vertical height nor the corner-to-apex edge.",
+      "extensions": [
+        {
+          "title": "Pyramid and cone surface area",
+          "text": "A square pyramid with base side 6 and perpendicular height 4 has slant height 5. Its four triangular faces total \\(4(\\frac12\\cdot6\\cdot5)=60\\), and the base adds 36, giving 96 square units. A cone uses \\(\\pi r\\ell\\) for its curved area.",
+          "question": {
+            "prompt": "What is the slant height when half a square pyramid's base side is 3 and its perpendicular height is 4?",
+            "choices": [
+              "12",
+              "1",
+              "5",
+              "7"
+            ],
+            "answer": 2,
+            "explanation": "Pythagoras gives √(3²+4²) = 5."
+          }
+        }
+      ]
     },
     {
       "id": "8-5-8-7-volumes-and-capacity",
@@ -375,7 +431,46 @@
           "Dividing by 1000 gives \\(12\\pi\\) litres, about 37.7 L. If you need the space left, calculate the tank's full volume and subtract the water volume in the same units."
         ]
       },
-      "check": "Cubed units scale in all three dimensions. One cubic metre contains \\(100^3=10^6\\) cubic centimetres."
+      "check": "Cubed units scale in all three dimensions. One cubic metre contains \\(100^3=10^6\\) cubic centimetres.",
+      "extensions": [
+        {
+          "title": "Composite volumes and units",
+          "text": "A hemisphere has half the volume of a sphere, \\(2\\pi r^3/3\\). A cylinder with a hemispherical top can be evaluated by adding the two non-overlapping volumes. A semicircular prism has half the cross-sectional area of a cylinder. Also \\(1\\mathrm{m}^3=1000\\mathrm{L}\\).",
+          "question": {
+            "prompt": "How many litres equal 1 m³?",
+            "choices": [
+              "1",
+              "1000",
+              "100",
+              "10"
+            ],
+            "answer": 1,
+            "explanation": "One cubic metre equals 1000 litres."
+          }
+        },
+        {
+          "title": "Composite solids with hemispheres",
+          "text": "A solid consists of a radius-3 cylinder of height 4 with a radius-3 hemisphere on top. The volumes are \\(36\\pi\\) and \\(18\\pi\\), giving \\(54\\pi\\) cubic units. Do not add the shared circular face when calculating its exterior area.",
+          "question": {
+            "prompt": "What is the total volume of that cylinder and hemisphere?",
+            "choices": [
+              "54π",
+              "36π",
+              "72π",
+              "90π"
+            ],
+            "answer": 0,
+            "explanation": "The cylinder volume is 36π and the hemisphere volume is 18π."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "title": "Volume of a semicircular prism",
+          "prompt": "A prism has a semicircular cross-section of radius 2 cm and a length of 10 cm. Calculate its exact volume and its volume to one decimal place.",
+          "solution": "The cross-sectional area is \\(\\frac12\\pi(2)^2=2\\pi\\) cm². Multiply by 10 cm to get \\(20\\pi\\) cm³, approximately 62.8 cm³."
+        }
+      ]
     }
   ],
   "review": [

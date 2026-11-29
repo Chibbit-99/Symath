@@ -125,10 +125,57 @@ function renderGuidedExample(lesson) {
 }
 
 function normal(s){return String(s).trim().toLowerCase().replace(/[−–]/g,'-').replace(/\s/g,'').replace(/°/g,'')}
+function renderExtensions(lesson) {
+  return (lesson.extensions || []).map((extension, index) => `
+    <section class="extension" aria-labelledby="extension-title-${index}">
+      <h3 id="extension-title-${index}">${esc(extension.title)}</h3>
+      <p>${mathText(extension.text)}</p>
+      ${diagramMarkup(extension.diagram)}
+      <fieldset class="extension-question" data-extension="${index}">
+        <legend>${mathText(extension.question.prompt)}</legend>
+        <div class="choices">${extension.question.choices.map((choice, choiceIndex) => `
+          <button class="choice" type="button" data-choice="${choiceIndex}">${mathText(choice)}</button>
+        `).join('')}</div>
+        <div class="feedback" role="status" aria-live="polite"></div>
+      </fieldset>
+    </section>`).join('');
+}
+
+function initializeExtensions(lesson) {
+  document.querySelectorAll('.extension-question').forEach(fieldset => {
+    const question = lesson.extensions[Number(fieldset.dataset.extension)].question;
+    fieldset.querySelectorAll('[data-choice]').forEach(button => {
+      button.addEventListener('click', () => {
+        const correct = Number(button.dataset.choice) === question.answer;
+        const result = fieldset.querySelector('.feedback');
+        fieldset.querySelectorAll('[data-choice]').forEach(choice => choice.classList.remove('selected'));
+        button.classList.add('selected');
+        result.className = 'feedback ' + (correct ? 'good' : 'bad');
+        result.innerHTML = correct
+          ? 'Correct. ' + mathText(question.explanation)
+          : 'Not quite. Try again after reviewing the example.';
+      });
+    });
+  });
+}
+
+function renderActivities(lesson) {
+  return (lesson.activities || []).map(activity => `
+    <section class="extension">
+      <h3>${esc(activity.title)}</h3>
+      <p>${mathText(activity.prompt)}</p>
+      <details class="model-solution">
+        <summary>Show a model solution</summary>
+        <p>${mathText(activity.solution)}</p>
+      </details>
+    </section>`).join('');
+}
+
 function renderLesson(){
  const l=course.lessons[lessonIndex],key=course.id+':'+l.id,completed=!!done[key],answered=practiceDone[key]||{};
- app.innerHTML=`<div class="lesson"><a class="back route-link" id="back" href="#/courses">‹ &nbsp; Back to courses</a><div class="lesson-header"><span class="pill">${esc(course.category).toUpperCase()} · ${lessonIndex+1} OF ${course.lessons.length}</span><h1>${esc(course.title)}</h1><p>${esc(course.description)}</p></div><section class="lesson-body"><label for="lessonSelect"><strong>Choose a lesson</strong></label><select id="lessonSelect" style="display:block;width:100%;margin-top:10px;padding:12px;border:1px solid #ddd;border-radius:10px;font:inherit">${course.lessons.map((item,i)=>`<option value="${i}" ${i===lessonIndex?'selected':''}>${esc(item.title)}${done[course.id+':'+item.id]?' ✓':''}</option>`).join('')}</select><div class="eyebrow" style="margin:25px 0 8px">THE BIG IDEA</div><h2>${esc(l.title)}</h2><p>${mathText(l.explanation)}</p>${l.details?.[0]?`<p>${mathText(l.details[0])}</p>`:''}<div class="example math-formula">${mathText(l.formula||'')}</div>${diagramMarkup(l.diagram)}<h3>First worked example</h3><div class="example">${mathText(l.example)}</div>${l.details?.[1]?`<p>${mathText(l.details[1])}</p>`:''}${renderGuidedExample(l)}</section><section class="quiz"><div class="eyebrow" style="margin-left:0">YOUR TURN</div><h2>Lesson practice</h2><p>Answer all ${l.practice.length} questions to complete this lesson. Enter a number or fraction; you can retry each question.</p><p id="practiceProgress" role="status">${Object.keys(answered).length} of ${l.practice.length} correct${completed?' · Lesson complete':''}</p>${l.practice.map((q,i)=>`<div class="question" id="question-${i}"><strong>${i+1}. ${mathText(q.prompt)}</strong><form class="practice-form" data-index="${i}"><label for="answer-${i}" class="notice">Your answer</label><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px"><input id="answer-${i}" inputmode="decimal" autocomplete="off" style="font:inherit;padding:10px;border:1px solid #d9dbe5;border-radius:9px;max-width:180px" required ${answered[i]?'disabled':''}><button class="primary" type="submit" ${answered[i]?'disabled':''}>${answered[i]?'Correct ✓':'Check answer'}</button></div></form><div class="feedback ${answered[i]?'good':''}" role="status">${answered[i]?'Correct. '+mathText(q.explanation):''}</div></div>`).join('')}<div style="display:flex;gap:12px;margin-top:22px"><button class="back" id="prev" ${lessonIndex===0?'disabled':''}>Previous lesson</button><button class="primary" id="next">${lessonIndex===course.lessons.length-1?'Course review':'Next lesson'}</button></div></section></div>`;
+ app.innerHTML=`<div class="lesson"><a class="back route-link" id="back" href="#/courses">‹ &nbsp; Back to courses</a><div class="lesson-header"><span class="pill">${esc(course.category).toUpperCase()} · ${lessonIndex+1} OF ${course.lessons.length}</span><h1>${esc(course.title)}</h1><p>${esc(course.description)}</p></div><section class="lesson-body"><label for="lessonSelect"><strong>Choose a lesson</strong></label><select id="lessonSelect" style="display:block;width:100%;margin-top:10px;padding:12px;border:1px solid #ddd;border-radius:10px;font:inherit">${course.lessons.map((item,i)=>`<option value="${i}" ${i===lessonIndex?'selected':''}>${esc(item.title)}${done[course.id+':'+item.id]?' ✓':''}</option>`).join('')}</select><div class="eyebrow" style="margin:25px 0 8px">THE BIG IDEA</div><h2>${esc(l.title)}</h2><p>${mathText(l.explanation)}</p>${l.details?.[0]?`<p>${mathText(l.details[0])}</p>`:''}<div class="example math-formula">${mathText(l.formula||'')}</div>${diagramMarkup(l.diagram)}<h3>First worked example</h3><div class="example">${mathText(l.example)}</div>${l.details?.[1]?`<p>${mathText(l.details[1])}</p>`:''}${renderGuidedExample(l)}${renderExtensions(l)}${renderActivities(l)}</section><section class="quiz"><div class="eyebrow" style="margin-left:0">YOUR TURN</div><h2>Lesson practice</h2><p>Answer all ${l.practice.length} questions to complete this lesson. Enter a number or fraction; you can retry each question.</p><p id="practiceProgress" role="status">${Object.keys(answered).length} of ${l.practice.length} correct${completed?' · Lesson complete':''}</p>${l.practice.map((q,i)=>`<div class="question" id="question-${i}"><strong>${i+1}. ${mathText(q.prompt)}</strong><form class="practice-form" data-index="${i}"><label for="answer-${i}" class="notice">Your answer</label><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px"><input id="answer-${i}" inputmode="decimal" autocomplete="off" style="font:inherit;padding:10px;border:1px solid #d9dbe5;border-radius:9px;max-width:180px" required ${answered[i]?'disabled':''}><button class="primary" type="submit" ${answered[i]?'disabled':''}>${answered[i]?'Correct ✓':'Check answer'}</button></div></form><div class="feedback ${answered[i]?'good':''}" role="status">${answered[i]?'Correct. '+mathText(q.explanation):''}</div></div>`).join('')}<div style="display:flex;gap:12px;margin-top:22px"><button class="back" id="prev" ${lessonIndex===0?'disabled':''}>Previous lesson</button><button class="primary" id="next">${lessonIndex===course.lessons.length-1?'Course review':'Next lesson'}</button></div></section></div>`;
  initializeDiagram(l.diagram);
+ initializeExtensions(l);
  document.getElementById('lessonSelect').onchange = event => {
    navigate(coursePath(course.id, course.lessons[Number(event.target.value)].id));
  };

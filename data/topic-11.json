@@ -126,7 +126,52 @@
           "Double the second equation, then subtract the first to obtain \\(3c=21\\). Thus \\(c=7\\) and \\(a=11\\), and the prices satisfy both totals."
         ]
       },
-      "check": "Multiply every term of an equation, including the constant. Check the resulting pair in both starting equations."
+      "check": "Multiply every term of an equation, including the constant. Check the resulting pair in both starting equations.",
+      "extensions": [
+        {
+          "title": "Substitution and graphical solutions",
+          "text": "For \\(y=2x+1\\) and \\(x+y=10\\), substitute to get \\(3x+1=10\\), so \\(x=3,y=7\\). Graphing both lines gives the same intersection (3,7). Distinct parallel lines have no intersection; coincident lines have infinitely many.",
+          "question": {
+            "prompt": "Where do y = 2x + 1 and x + y = 10 intersect?",
+            "choices": [
+              "(2, 5)",
+              "(4, 6)",
+              "(3, 7)",
+              "(7, 3)"
+            ],
+            "answer": 2,
+            "explanation": "Substitution gives x = 3 and then y = 7."
+          }
+        },
+        {
+          "title": "Graphical simultaneous equations",
+          "text": "Graph \\(y=x+1\\) and \\(y=-x+5\\). Both lines pass through (2,3), the intersection and the solution. Verify by substituting x = 2 into both equations; each gives y = 3. Parallel distinct lines have no intersection.",
+          "question": {
+            "prompt": "Where do y = x + 1 and y = −x + 5 intersect?",
+            "choices": [
+              "(0, 1)",
+              "(5, 0)",
+              "(2, 3)",
+              "(3, 2)"
+            ],
+            "answer": 2,
+            "explanation": "Both equations give y = 3 when x = 2."
+          },
+          "diagram": "simultaneous-graph"
+        }
+      ],
+      "activities": [
+        {
+          "title": "Graph two simultaneous equations",
+          "prompt": "Graph \\(y=x+1\\) and \\(y=-x+5\\) on the same axes. Label their intersection, then solve the system by substitution to verify it.",
+          "solution": "Both lines meet at (2,3). Substitution gives \\(x+1=-x+5\\), so x = 2 and y = 3. A correct graph uses a consistent scale and shows both equations through the intersection."
+        },
+        {
+          "title": "No solution or infinitely many",
+          "prompt": "Classify \\(y=2x+1\\) with \\(y=2x-3\\), then classify \\(y=2x+1\\) with \\(2y=4x+2\\). Explain using graphs.",
+          "solution": "The first pair has equal gradients but different intercepts, so the parallel lines have no intersection. The second pair simplifies to the same equation, so the lines coincide and every point on the line is a solution."
+        }
+      ]
     }
   ],
   "review": [
